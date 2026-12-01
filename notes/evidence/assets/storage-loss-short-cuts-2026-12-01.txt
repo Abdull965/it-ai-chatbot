@@ -1,0 +1,45 @@
+﻿00:07:14  === Storage power cut of 30 s
+00:09:09  00:07:45  POWER CUT: turning storage-1 off without warning. It stays off for 30 s.
+00:09:09  00:08:37  REPAIR: switching storage-1 back on. Nothing else is touched for up to 10 minutes.
+00:09:09  00:08:56  CAME BACK BY ITSELF: everything healthy 19 s after the storage machine was switched on.
+00:09:09  Events: E:\Project\infra\proxmox\tests\..\..\..\notes\evidence\assets\storage-loss-2026-12-01-0007-events.txt
+00:09:09  Measurements: E:\Project\infra\proxmox\tests\..\..\..\notes\evidence\assets\storage-loss-2026-12-01-0007.csv
+00:09:09  === Storage power cut of 60 s
+00:09:10  Resetting the three Kubernetes machines through Proxmox, then running Start-Cluster.ps1 (the fixed version) and timing it.
+00:13:49  Start-Cluster exit 0 after 279 s from the reset: Cluster is up after 277 s: 3 nodes Ready, 6 volumes in use and healthy, 1 not in use, the chatbot answering.
+00:13:49  Database copies ready: 3, 279 s after the reset
+00:13:49  DONE
+00:14:06  NOTE: the 60 s cut above did not happen. The exercise refused to start because not everything was healthy 13 s after the first recovery, and the wrapper then reset the machines anyway. That reset is a real timing of the fixed Start-Cluster.ps1 (277 s). The 60 s cut is run again here.
+00:14:06  === Storage power cut of 60 s (second attempt)
+00:17:47  00:14:38  POWER CUT: turning storage-1 off without warning. It stays off for 60 s.
+00:17:47  00:16:00  REPAIR: switching storage-1 back on. Nothing else is touched for up to 10 minutes.
+00:17:47  00:17:34  CAME BACK BY ITSELF: everything healthy 94 s after the storage machine was switched on.
+00:17:47  Events: E:\Project\infra\proxmox\tests\..\..\..\notes\evidence\assets\storage-loss-2026-12-01-0014-events.txt
+00:17:47  Database copies ready: 3; nodes: Ready,Ready,Ready
+00:17:47  DONE
+01:18:44  REVIEW: the 52 s result above is not confirmed. The exercise called it healthy at the first healthy-looking answer, and the next exercise refused to start seconds later. The exercise now requires the healthy picture to hold for 120 s. The short cut is run again here.
+01:32:04  01:19:15  POWER CUT: turning storage-1 off without warning. It stays off for 30 s.
+01:32:04  01:19:48  REPAIR: switching storage-1 back on. Nothing else is touched for up to 12 minutes.
+01:32:04  01:31:51  DID NOT COME BACK BY ITSELF within 12 minutes of the storage machine returning. Last seen: Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready: 2 | Chat /readyz: 200
+01:32:04  Events: E:\Project\infra\proxmox\tests\..\..\..\notes\evidence\assets\storage-loss-2026-12-01-0118-events.txt
+01:32:04  DONE (third run)
+01:32:41  After the third run: database 2 of 3 ready, phase Failing over, Failing over from chatbot-db-1 to chatbot-db-2. chatbot-db-1 (the copy that was primary before the cut) has said 'Switchover completed / Waiting for the new primary to be available' since 22:22:59 UTC and its startup check has failed since.
+01:32:41  Restarting that one copy by hand: kubectl delete pod chatbot-db-1 -n chatbot
+01:40:19  Database copies ready: 2, 457 s after the restart; phase: Waiting for the instances to become active; primary: chatbot-db-2
+01:40:19  TICKETS 259
+01:40:19  TICKETS_MD5 4cfa39722ed38dbfff365296e9c30139
+01:40:19  PASSAGES 859
+01:41:10  Cause: on the new primary's log, 56 times in four minutes: 'permission denied for database "postgres" User does not have CONNECT privilege'. Before the fix: streaming_replica may connect to postgres: false
+01:41:20  Granted. Database copies ready: 3, 10 s after the grant; phase: Cluster in healthy state
+01:46:51  === Storage power cut of 30 s, after the database rejoin fix, healthy must hold 120 s
+01:53:09  01:47:22  POWER CUT: turning storage-1 off without warning. It stays off for 30 s.
+01:53:09  01:48:14  REPAIR: switching storage-1 back on. Nothing else is touched for up to 12 minutes.
+01:53:09  01:52:56  CAME BACK BY ITSELF: everything healthy 161 s after the storage machine was switched on, and it stayed healthy for the next 120 s.
+01:53:09  Events: E:\Project\infra\proxmox\tests\..\..\..\notes\evidence\assets\storage-loss-2026-12-01-0146-events.txt
+01:53:09  === Storage power cut of 60 s, after the database rejoin fix, healthy must hold 120 s
+01:59:02  01:53:41  POWER CUT: turning storage-1 off without warning. It stays off for 60 s.
+01:59:02  01:54:53  REPAIR: switching storage-1 back on. Nothing else is touched for up to 12 minutes.
+01:59:02  01:58:49  CAME BACK BY ITSELF: everything healthy 115 s after the storage machine was switched on, and it stayed healthy for the next 120 s.
+01:59:02  Events: E:\Project\infra\proxmox\tests\..\..\..\notes\evidence\assets\storage-loss-2026-12-01-0153-events.txt
+01:59:02  End state: database 3 of 3 ready, Cluster in healthy state, primary chatbot-db-3; nodes Ready,Ready,Ready
+01:59:02  DONE (final runs)

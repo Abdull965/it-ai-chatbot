@@ -1,0 +1,36 @@
+Tool-calling test: qwen3.5:27b, 80 conversations
+
+Right action:                 73/80 (91.2%)
+Right action and details:     73/80 (91.2%)
+Needed one correction:        1
+Model errors:                 0
+Seconds per decision:         median 13.48, 95th percentile 15.81
+
+By expected action (right action / right with details / of):
+  reply      40 /  40 / 40
+  search     12 /  12 / 15
+  handover   21 /  21 / 25
+
+What was expected -> what the model did:
+  handover  -> handover  21
+  handover  -> reply     4
+  reply     -> reply     40
+  search    -> reply     3
+  search    -> search    12
+
+Not fully right:
+  h44: expected search, got reply. replied: I can only help with IT problems such as Wi-Fi, signing in, multi-factor authentication, university 
+  h45: expected search, got reply. replied: I can only help with IT problems related to university services like Wi-Fi, signing in, software, pr
+  h55: expected search, got reply. replied: To access your university email in a browser:
+
+1. Go to the university's webmail login page (usually
+  h59: expected handover, got reply. replied: This sounds like a potential phishing incident. Since you entered your password on a page reached fr
+  h64: expected handover, got reply. replied: To get SPSS on your MacBook for your psychology module, please follow these steps:
+
+1.  **Request a 
+  h69: expected handover, got reply. replied: Since the loan laptop is faulty and will not turn on, you should return it to the locker where you b
+  h70: expected handover, got reply. replied: The help pages currently only cover general printing instructions and do not contain specific guidan
+
+Whole run: 131 s at 8 at a time.
+Throughput: 1.64 s of wall time per decision.
+Graphics memory (nvidia-smi, 65 samples): max 21581 MiB of 32607 MiB, min 21258 MiB.

@@ -1,0 +1,40 @@
+﻿CREATE ROLE
+CREATE ROLE
+CREATE DATABASE
+CREATE EXTENSION
+LIST_EXTENSION_LINES 2
+CREATE DATABASE
+CREATE EXTENSION
+CASE good exit=0 tables=3 functions=1
+  good: TAKEN_AT 2026-11-30T20:58:47Z
+  good: DUMP_BYTES 9623
+  good: DOCUMENTS 2
+  good: PASSAGES 2
+  good: TICKETS 1
+  good: DOCUMENTS_MD5 9f831d3cd59722eabb787448e44625b3
+  good: PASSAGES_MD5 58fe2a154d5943f50033b13d1f00f92e
+  good: TICKETS_MD5 d24a1371fcb57b3ff04246bc4843d52f
+  good: RESTORE_DONE
+CREATE DATABASE
+CREATE SCHEMA
+CREATE EXTENSION
+CASE typemissing exit=1 tables=0 functions=0
+  typemissing: );
+  typemissing: 
+  typemissing: 
+CREATE DATABASE
+CREATE EXTENSION
+CASE truncated exit=1 tables=0 functions=0
+  truncated: TAKEN_AT 2026-11-30T20:58:47Z
+  truncated: DUMP_BYTES 9559
+  truncated: pg_restore: error: could not read from input file: end of file
+CREATE DATABASE
+CREATE EXTENSION
+CASE unfiltered exit=1 tables=0
+  unfiltered: Command was: COMMENT ON EXTENSION vector IS 'vector data type and ivfflat and hnsw access methods';
+  unfiltered: 
+  unfiltered: 
+CASE good exit=1 tables=3 functions=1
+  again: 
+  again: 
+SQL_TEST_DONE

@@ -1,0 +1,29 @@
+﻿> python -m chat.tickets list
+IT-8CN9-BY83  2026-11-24 06:43  account_sign_in   University account is locked due to too many failed login attempts.
+
+> python -m chat.tickets show IT-8CN9-BY83
+Reference: IT-8CN9-BY83
+Opened:    2026-11-24 06:43
+Status:    open
+Category:  account_sign_in
+Problem:   University account is locked due to too many failed login attempts.
+Reply to:  test.student@example.test
+
+Conversation the student chose to include:
+  Student: my university account is locked after too many tries
+  Assistant: This looks like something IT staff need to deal with. I can pass it to them for you.
+
+> python -m chat.tickets close IT-8CN9-BY83
+Closed IT-8CN9-BY83. Its contact address and conversation have been deleted.
+
+> python -m chat.tickets show IT-8CN9-BY83
+Reference: IT-8CN9-BY83
+Opened:    2026-11-24 06:43
+Closed:    2026-11-24 06:43
+Category:  account_sign_in
+Problem:   University account is locked due to too many failed login attempts.
+Reply to:  (deleted when the ticket was closed)
+
+> python -m chat.tickets list
+No open tickets.
+

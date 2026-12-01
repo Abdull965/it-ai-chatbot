@@ -1,0 +1,14 @@
+{
+ "requests": 58,
+ "conversations": 52,
+ "statuses": {
+  "200": 58
+ },
+ "median_s": 3.48,
+ "fastest_s": 1.44,
+ "slowest_s": 18.77,
+ "slowest_at": "a01-pw-manager t1",
+ "over_10s": 1,
+ "p90_s": 5.2,
+ "p90_method": "nearest rank over HTTP 200 replies"
+}

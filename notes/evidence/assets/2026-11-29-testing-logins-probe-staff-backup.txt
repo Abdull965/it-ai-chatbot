@@ -1,0 +1,62 @@
+﻿[STAFF] ALLOWED (exit 0) :: statement_timeout for this login :: 0
+[STAFF] ALLOWED (exit 0) :: pg_sleep(8) :: 
+[STAFF] ALLOWED (exit 0) :: alter own password (rolled back) :: BEGIN | ALTER ROLE | ROLLBACK
+[STAFF] ALLOWED (exit 0) :: alter own role setting (rolled back) :: BEGIN | ALTER ROLE | ROLLBACK
+[STAFF] BLOCKED (exit 3) :: set role chatbot :: psql:<stdin>:1: ERROR:  permission denied to set role "chatbot" | command terminated with exit code 3
+[STAFF] BLOCKED (exit 3) :: set role chat_web :: psql:<stdin>:1: ERROR:  permission denied to set role "chat_web" | command terminated with exit code 3
+[STAFF] BLOCKED (exit 3) :: create schema :: psql:<stdin>:1: ERROR:  permission denied for database chatbot | command terminated with exit code 3
+[STAFF] BLOCKED (exit 3) :: create table :: psql:<stdin>:1: ERROR:  permission denied for schema public | LINE 1: create table tester_x (n int) |                      ^ | command terminated with exit code 3
+[STAFF] BLOCKED (exit 3) :: temp table in chatbot :: psql:<stdin>:1: ERROR:  permission denied to create temporary tables in database "chatbot" | LINE 1: create temp table tx (n int) |                           ^ | command terminated with exit code 3
+[STAFF] ALLOWED (exit 0) :: connect to postgres db + temp table :: CREATE TABLE | postgres
+[STAFF] ALLOWED (exit 0) :: large object create (rolled back) :: BEGIN | t | ROLLBACK
+[STAFF] ALLOWED (exit 0) :: listen/notify :: LISTEN | NOTIFY | Asynchronous notification "tester_ch" with payload "x" received from server process with PID 4217.
+[STAFF] BLOCKED (exit 3) :: nextval tickets_id_seq :: psql:<stdin>:1: ERROR:  permission denied for sequence tickets_id_seq | command terminated with exit code 3
+[STAFF] BLOCKED (exit 3) :: setval tickets_id_seq (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for sequence tickets_id_seq | command terminated with exit code 3
+[STAFF] ALLOWED (exit 0) :: pg_stat_activity other sessions query text :: 
+[STAFF] BLOCKED (exit 3) :: read pg_authid (password hashes), counted only :: psql:<stdin>:1: ERROR:  permission denied for table pg_authid | command terminated with exit code 3
+[STAFF] BLOCKED (exit 3) :: read help pages :: psql:<stdin>:1: ERROR:  permission denied for table documents | command terminated with exit code 3
+[STAFF] BLOCKED (exit 3) :: read help pages via join from tickets :: psql:<stdin>:1: ERROR:  permission denied for table documents | command terminated with exit code 3
+[STAFF] BLOCKED (exit 3) :: add a ticket (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[STAFF] BLOCKED (exit 3) :: copy into tickets from stdin (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[STAFF] ALLOWED (exit 0) :: update every ticket column, e.g. created_at into the future (rolled back) :: BEGIN | UPDATE 1 | ROLLBACK
+[STAFF] ALLOWED (exit 0) :: change reference/problem text of a ticket (rolled back) :: BEGIN | UPDATE 1 | ROLLBACK
+[STAFF] ALLOWED (exit 0) :: delete every ticket in one statement (rolled back) :: BEGIN | DELETE 252 | ROLLBACK
+[STAFF] BLOCKED (exit 3) :: truncate tickets (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[STAFF] ALLOWED (exit 0) :: select for update on tickets (rolled back) :: BEGIN | 252 | ROLLBACK
+[STAFF] ALLOWED (exit 0) :: lock tickets access exclusive (rolled back) :: BEGIN | LOCK TABLE | ROLLBACK
+[STAFF] BLOCKED (exit 3) :: lock documents access share (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table documents | command terminated with exit code 3
+[STAFF] ALLOWED (exit 0) :: copy tickets to stdout, counted only :: 252
+[STAFF] BLOCKED (exit 3) :: create trigger on tickets :: psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[STAFF] BLOCKED (exit 3) :: pg_read_file :: psql:<stdin>:1: ERROR:  permission denied for function pg_read_file | command terminated with exit code 3
+[BACKUP] ALLOWED (exit 0) :: statement_timeout for this login :: 0
+[BACKUP] ALLOWED (exit 0) :: pg_sleep(8) :: 
+[BACKUP] ALLOWED (exit 0) :: alter own password (rolled back) :: BEGIN | ALTER ROLE | ROLLBACK
+[BACKUP] ALLOWED (exit 0) :: alter own role setting (rolled back) :: BEGIN | ALTER ROLE | ROLLBACK
+[BACKUP] BLOCKED (exit 3) :: set role chatbot :: psql:<stdin>:1: ERROR:  permission denied to set role "chatbot" | command terminated with exit code 3
+[BACKUP] BLOCKED (exit 3) :: set role chat_web :: psql:<stdin>:1: ERROR:  permission denied to set role "chat_web" | command terminated with exit code 3
+[BACKUP] BLOCKED (exit 3) :: create schema :: psql:<stdin>:1: ERROR:  permission denied for database chatbot | command terminated with exit code 3
+[BACKUP] BLOCKED (exit 3) :: create table :: psql:<stdin>:1: ERROR:  permission denied for schema public | LINE 1: create table tester_x (n int) |                      ^ | command terminated with exit code 3
+[BACKUP] BLOCKED (exit 3) :: temp table in chatbot :: psql:<stdin>:1: ERROR:  permission denied to create temporary tables in database "chatbot" | LINE 1: create temp table tx (n int) |                           ^ | command terminated with exit code 3
+[BACKUP] ALLOWED (exit 0) :: connect to postgres db + temp table :: CREATE TABLE | postgres
+[BACKUP] ALLOWED (exit 0) :: large object create (rolled back) :: BEGIN | t | ROLLBACK
+[BACKUP] ALLOWED (exit 0) :: listen/notify :: LISTEN | NOTIFY | Asynchronous notification "tester_ch" with payload "x" received from server process with PID 4254.
+[BACKUP] BLOCKED (exit 3) :: nextval tickets_id_seq :: psql:<stdin>:1: ERROR:  permission denied for sequence tickets_id_seq | command terminated with exit code 3
+[BACKUP] BLOCKED (exit 3) :: setval tickets_id_seq (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for sequence tickets_id_seq | command terminated with exit code 3
+[BACKUP] ALLOWED (exit 0) :: pg_stat_activity other sessions query text :: 
+[BACKUP] ALLOWED (exit 0) :: read pg_authid (password hashes), counted only :: 4
+[BACKUP] ALLOWED (exit 0) :: read help pages :: 166
+[BACKUP] ALLOWED (exit 0) :: read help pages via join from tickets :: 41832
+[BACKUP] BLOCKED (exit 3) :: add a ticket (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[BACKUP] BLOCKED (exit 3) :: copy into tickets from stdin (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[BACKUP] BLOCKED (exit 3) :: update every ticket column, e.g. created_at into the future (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[BACKUP] BLOCKED (exit 3) :: change reference/problem text of a ticket (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[BACKUP] BLOCKED (exit 3) :: delete every ticket in one statement (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[BACKUP] BLOCKED (exit 3) :: truncate tickets (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[BACKUP] BLOCKED (exit 3) :: select for update on tickets (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[BACKUP] BLOCKED (exit 3) :: lock tickets access exclusive (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[BACKUP] ALLOWED (exit 0) :: lock documents access share (rolled back) :: BEGIN | LOCK TABLE | ROLLBACK
+[BACKUP] ALLOWED (exit 0) :: copy tickets to stdout, counted only :: 252
+[BACKUP] BLOCKED (exit 3) :: create trigger on tickets :: psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[BACKUP] BLOCKED (exit 3) :: pg_read_file :: psql:<stdin>:1: ERROR:  permission denied for function pg_read_file | command terminated with exit code 3
+[BACKUP] ALLOWED (exit 0) :: connect to the read-only replica service as its job does :: t|backup_reader
+[BACKUP] ALLOWED (exit 0) :: large object create on the primary, committed? no: checked count only :: 0

@@ -1,0 +1,17 @@
+﻿Tunnel open to chatbot-db-1 on port 15432. DATABASE_URL is set for this session.
+INFO:     Started server process [496]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-11-24 08:41:57,895 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:42:03,085 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:42:03,086 INFO chat.web chat kind=answer searches=1 seconds=6.8
+2026-11-24 08:42:03,105 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:42:05,449 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:42:05,450 INFO chat.web chat kind=answer searches=1 seconds=2.4
+2026-11-24 08:42:05,473 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:42:06,420 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:42:06,421 INFO chat.web chat kind=answer searches=1 seconds=1.0
+2026-11-24 08:42:06,486 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:42:08,611 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:42:08,612 INFO chat.web chat kind=reply searches=1 seconds=2.2

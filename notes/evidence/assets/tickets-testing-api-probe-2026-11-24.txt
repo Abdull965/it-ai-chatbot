@@ -1,0 +1,134 @@
+﻿sql summary                              201 cc=no-store stored=True {"reference":"IT-TEST-0001"} conv=None email='jo.bloggs@example.test'
+sql step                                 201 cc=no-store stored=True {"reference":"IT-TEST-0002"} conv=None email='jo.bloggs@example.test'
+sql email                                201 cc=no-store stored=True {"reference":"IT-TEST-0003"} conv=None email="a'or'1'='1@example.test"
+ansi summary                             201 cc=no-store stored=True {"reference":"IT-TEST-0004"} conv=None email='jo.bloggs@example.test'
+ansi step                                201 cc=no-store stored=True {"reference":"IT-TEST-0005"} conv=None email='jo.bloggs@example.test'
+newline summary forging a list line      201 cc=no-store stored=True {"reference":"IT-TEST-0006"} conv=None email='jo.bloggs@example.test'
+control chars summary                    201 cc=no-store stored=True {"reference":"IT-TEST-0007"} conv=None email='jo.bloggs@example.test'
+rlo summary                              201 cc=no-store stored=True {"reference":"IT-TEST-0008"} conv=None email='jo.bloggs@example.test'
+emoji summary                            201 cc=no-store stored=True {"reference":"IT-TEST-0009"} conv=None email='jo.bloggs@example.test'
+lone surrogate summary                   422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+lone surrogate step                      422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+lone surrogate message                   422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+summary 500                              201 cc=no-store stored=True {"reference":"IT-TEST-0010"} conv=None email='jo.bloggs@example.test'
+summary 501                              422 cc=no-store stored=False {"code":"invalid_request","message":"Messages are limited to 2000 characters."}
+summary 500 + spaces                     201 cc=no-store stored=True {"reference":"IT-TEST-0011"} conv=None email='jo.bloggs@example.test'
+summary 10 zero-width                    201 cc=no-store stored=True {"reference":"IT-TEST-0012"} conv=None email='jo.bloggs@example.test'
+summary 10 spaces                        422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+11 steps                                 422 cc=no-store stored=False {"code":"invalid_request","message":"This chat has become very long. Please start a new on
+10 steps                                 201 cc=no-store stored=True {"reference":"IT-TEST-0013"} conv=None email='jo.bloggs@example.test'
+step 201                                 422 cc=no-store stored=False {"code":"invalid_request","message":"Messages are limited to 2000 characters."}
+step empty                               422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+step blank                               422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+message 4000                             201 cc=no-store stored=True {"reference":"IT-TEST-0014"} conv=1 email='jo.bloggs@example.test'
+message 4001                             422 cc=no-store stored=False {"code":"invalid_request","message":"Messages are limited to 2000 characters."}
+student message 2001                     201 cc=no-store stored=True {"reference":"IT-TEST-0015"} conv=1 email='jo.bloggs@example.test'
+20 messages                              201 cc=no-store stored=True {"reference":"IT-TEST-0016"} conv=20 email='jo.bloggs@example.test'
+21 messages                              422 cc=no-store stored=False {"code":"invalid_request","message":"This chat has become very long. Please start a new on
+assistant first                          201 cc=no-store stored=True {"reference":"IT-TEST-0017"} conv=2 email='jo.bloggs@example.test'
+assistant only                           201 cc=no-store stored=True {"reference":"IT-TEST-0018"} conv=1 email='jo.bloggs@example.test'
+empty message text                       422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+blank message text                       201 cc=no-store stored=True {"reference":"IT-TEST-0019"} conv=1 email='jo.bloggs@example.test'
+include true no messages                 201 cc=no-store stored=True {"reference":"IT-TEST-0020"} conv=0 email='jo.bloggs@example.test'
+include 1                                201 cc=no-store stored=True {"reference":"IT-TEST-0021"} conv=1 email='jo.bloggs@example.test'
+include 'true'                           201 cc=no-store stored=True {"reference":"IT-TEST-0022"} conv=1 email='jo.bloggs@example.test'
+include 'yes'                            201 cc=no-store stored=True {"reference":"IT-TEST-0023"} conv=1 email='jo.bloggs@example.test'
+include 'on'                             201 cc=no-store stored=True {"reference":"IT-TEST-0024"} conv=1 email='jo.bloggs@example.test'
+include 1.0                              201 cc=no-store stored=True {"reference":"IT-TEST-0025"} conv=1 email='jo.bloggs@example.test'
+include null                             422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+include missing                          422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+messages missing                         201 cc=no-store stored=True {"reference":"IT-TEST-0026"} conv=None email='jo.bloggs@example.test'
+messages null                            422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+messages dict                            422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+handover string                          422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+handover list                            422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+summary int                              422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+steps string                             422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+category upper                           422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+category int                             422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+category null                            422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+category enum name                       422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+email int                                422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email list                               422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+body list                                422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+body string                              422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+body null                                422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+empty object                             422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+pd email zero-width                      201 cc=no-store stored=True {"reference":"IT-TEST-0027"} conv=None email='jo.bloggs@example.test'
+pd username zero-width                   201 cc=no-store stored=True {"reference":"IT-TEST-0028"} conv=None email='jo.bloggs@example.test'
+pd username soft hyphen                  201 cc=no-store stored=True {"reference":"IT-TEST-0029"} conv=None email='jo.bloggs@example.test'
+pd username dash                         201 cc=no-store stored=True {"reference":"IT-TEST-0030"} conv=None email='jo.bloggs@example.test'
+pd username split                        201 cc=no-store stored=True {"reference":"IT-TEST-0031"} conv=None email='jo.bloggs@example.test'
+pd username fullwidth                    422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+pd username arabic digits                422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+pd email fullwidth at                    422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+pd email (at)                            422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+pd email AT DOT                          422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+pd phone spaced                          422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+pd phone +44                             422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+pd phone dots                            422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+pd student number                        422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+pd student id hash                       422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+pd password colon                        422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+pd password in step                      422 cc=no-store stored=False {"code":"invalid_request","message":"That message could not be read. Please reload the pag
+pd passw0rd                              201 cc=no-store stored=True {"reference":"IT-TEST-0032"} conv=None email='jo.bloggs@example.test'
+pd password zero-width                   201 cc=no-store stored=True {"reference":"IT-TEST-0033"} conv=None email='jo.bloggs@example.test'
+email quoted local                       422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email quoted local no space              201 cc=no-store stored=True {"reference":"IT-TEST-0034"} conv=None email='"jo"@example.test'
+email ip literal                         201 cc=no-store stored=True {"reference":"IT-TEST-0035"} conv=None email='jo@[192.0.2.1]'
+email ipv6 literal                       422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email idn                                201 cc=no-store stored=True {"reference":"IT-TEST-0036"} conv=None email='jo@例え.テスト'
+email idn local                          201 cc=no-store stored=True {"reference":"IT-TEST-0037"} conv=None email='jö@exämple.test'
+email trailing dot                       422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email leading dot local                  201 cc=no-store stored=True {"reference":"IT-TEST-0038"} conv=None email='.jo@example.test'
+email double dot local                   201 cc=no-store stored=True {"reference":"IT-TEST-0039"} conv=None email='jo..b@example.test'
+email a@b.c                              201 cc=no-store stored=True {"reference":"IT-TEST-0040"} conv=None email='a@b.c'
+email 254 chars                          201 cc=no-store stored=True {"reference":"IT-TEST-0041"} conv=None email='jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj@eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+email 255 chars                          422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email 254 + spaces                       422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email local 65                           422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email newline inside                     422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email tab inside                         422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email trailing newline                   201 cc=no-store stored=True {"reference":"IT-TEST-0042"} conv=None email='jo@example.test'
+email trailing CRLF                      201 cc=no-store stored=True {"reference":"IT-TEST-0043"} conv=None email='jo@example.test'
+email space inside                       422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email nbsp around                        201 cc=no-store stored=True {"reference":"IT-TEST-0044"} conv=None email='jo@example.test'
+email zero-width inside                  422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email rlo inside                         422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email ansi                               422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email NUL                                422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email comma list                         422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email semicolon                          422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email angle                              422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email hyphen domain                      201 cc=no-store stored=True {"reference":"IT-TEST-0045"} conv=None email='jo@-example-.test'
+email numeric tld                        201 cc=no-store stored=True {"reference":"IT-TEST-0046"} conv=None email='jo@example.123'
+email dot only tld                       201 cc=no-store stored=True {"reference":"IT-TEST-0047"} conv=None email='jo@x.y'
+email uppercase                          201 cc=no-store stored=True {"reference":"IT-TEST-0048"} conv=None email='JO@EXAMPLE.TEST'
+email 3 chars                            422 cc=no-store stored=False {"code":"invalid_request","message":"Please enter a valid email address."}
+email emoji                              201 cc=no-store stored=True {"reference":"IT-TEST-0049"} conv=None email='😀@example.test'
+duplicate keys include false then true   201 cc=no-store {"reference":"IT-TEST-0050"}
+duplicate keys email                     201 cc=no-store {"reference":"IT-TEST-0051"}
+truncated json                           422 cc=no-store {"code":"invalid_request","message":"That message could not be read. Please reload the page and try 
+NaN                                      422 cc=no-store {"code":"invalid_request","message":"That message could not be read. Please reload the page and try 
+trailing garbage                         422 cc=no-store {"code":"invalid_request","message":"That message could not be read. Please reload the page and try 
+BOM                                      201 cc=no-store {"reference":"IT-TEST-0052"}
+deep nesting                             400 cc=no-store {"code":"invalid_request","message":"That message could not be read. Please reload the page and try 
+ctype 'text/plain'                           422 {"code":"invalid_request","message":"That message could not be read. Please reload the page and try 
+ctype 'application/x-www-form-urlencoded'    422 {"code":"invalid_request","message":"That message could not be read. Please reload the page and try 
+ctype 'multipart/form-data; boundary=x'      422 {"code":"invalid_request","message":"That message could not be read. Please reload the page and try 
+ctype ''                                     422 {"code":"invalid_request","message":"That message could not be read. Please reload the page and try 
+ctype 'application/json; charset=latin-1'    201 {"reference":"IT-TEST-0053"}
+ctype 'application/merge-patch+json'         201 {"reference":"IT-TEST-0054"}
+GET                                      405 cc=no-store allow=POST {"code":"invalid_request","message":"This address cannot be used that way."}
+PUT                                      405 cc=no-store allow=POST {"code":"invalid_request","message":"This address cannot be used that way."}
+DELETE                                   405 cc=no-store allow=POST {"code":"invalid_request","message":"This address cannot be used that way."}
+PATCH                                    405 cc=no-store allow=POST {"code":"invalid_request","message":"This address cannot be used that way."}
+HEAD                                     405 cc=no-store allow=POST 
+OPTIONS                                  405 cc=no-store allow=POST {"code":"invalid_request","message":"This address cannot be used that way."}
+POST /api/tickets/                       404 cc=no-store {"code":"not_found","message":"There is nothing at this address."}
+POST /api/tickets/IT-7K3F-Q9XD           404 cc=no-store {"code":"not_found","message":"There is nothing at this address."}
+POST /api/ticket                         404 cc=no-store {"code":"not_found","message":"There is nothing at this address."}
+20x4000 legit max                        201 bytes=80889
+2 MB body                                413 cc=no-store {"code": "too_large", "message": "That request is too large. Please start a new chat."}
+max emoji escaped                        413 bytes=990881
+total stored 55

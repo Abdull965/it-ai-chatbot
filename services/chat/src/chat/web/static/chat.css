@@ -1,0 +1,349 @@
+/* Colours are named once here and swapped for dark mode below. Each text/background pair was chosen
+   to meet the WCAG AA contrast ratio of 4.5:1; the accessibility test checks them in the browser. */
+:root {
+  color-scheme: light dark;
+  --page: #f5f6f8;
+  --surface: #ffffff;
+  --text: #1b1f24;
+  --muted: #555e68;
+  --line: #c9cfd6;
+  --accent: #0b5cad;
+  --on-accent: #ffffff;
+  --student: #e3effb;
+  --notice: #fff4d6;
+  --notice-line: #8a6100;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #14171a;
+    --surface: #1e2227;
+    --text: #e8ebee;
+    --muted: #a9b2bc;
+    --line: #47505a;
+    --accent: #8ec2ff;
+    --on-accent: #0c1b2b;
+    --student: #233447;
+    --notice: #3a2f10;
+    --notice-line: #e2b84a;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 1rem/1.5 system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+header,
+main {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+header {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.pilot,
+.hint,
+.staff-reply,
+#count {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+#messages {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  min-height: 12rem;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+}
+
+.welcome {
+  margin: 0;
+}
+
+.message {
+  overflow-wrap: anywhere;
+}
+
+/* The student's words sit to the right in a tinted bubble; the assistant's are plain text across the
+   page, like a document, because they are the longer read. The border cannot be seen normally. In
+   Windows high-contrast mode backgrounds are removed and it is drawn, so the bubble keeps its edge. */
+.message.student {
+  align-self: flex-end;
+  max-width: 85%;
+  padding: 0.5rem 1rem;
+  background: var(--student);
+  border: 1px solid transparent;
+  border-radius: 1rem 1rem 0.25rem 1rem;
+}
+
+/* A mark after the last words of a reply that is still being written: the last paragraph, or the
+   last item when the reply so far ends in a list. */
+.draft > p:last-child::after,
+.draft > :is(ol, ul):last-child > li:last-child::after {
+  content: "";
+  display: inline-block;
+  width: 0.5em;
+  height: 1em;
+  margin-left: 0.15em;
+  vertical-align: text-bottom;
+  background: var(--muted);
+  animation: writing 1s steps(2) infinite;
+}
+
+@keyframes writing {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .draft > p:last-child::after,
+  .draft > :is(ol, ul):last-child > li:last-child::after {
+    animation: none;
+  }
+}
+
+/* Windows high-contrast mode removes backgrounds, and the mark is one. Drawn in the text colour there. */
+@media (forced-colors: active) {
+  .draft > p:last-child::after,
+  .draft > :is(ol, ul):last-child > li:last-child::after {
+    background: CanvasText;
+    forced-color-adjust: none;
+  }
+}
+
+.speaker {
+  margin: 0 0 0.25rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* A student's message is shown exactly as typed, line breaks included. */
+.as-typed {
+  white-space: pre-wrap;
+}
+
+.message p,
+.message ol,
+.message ul {
+  margin: 0.5rem 0;
+}
+
+.message h3 {
+  margin: 0.75rem 0 0.25rem;
+  font-size: 0.875rem;
+}
+
+.sources {
+  margin-top: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.9375rem;
+}
+
+.sources ul {
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sources li {
+  margin: 0.25rem 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.handover {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  font-size: 0.9375rem;
+}
+
+/* What a reply rests on. A coloured edge, and words that say it too: colour alone tells nobody anything. */
+.basis {
+  margin-top: 0.75rem;
+  padding-left: 0.5rem;
+  border-left: 0.25rem solid var(--accent);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.basis.general,
+.basis.mixed {
+  border-left-color: var(--notice-line);
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+code {
+  padding: 0 0.2em;
+  border: 1px solid var(--line);
+  border-radius: 0.25rem;
+  font-family: ui-monospace, Consolas, monospace;
+}
+
+a {
+  color: var(--accent);
+}
+
+.notice {
+  margin: 0.5rem 0;
+  padding: 0.5rem 0.75rem;
+  background: var(--notice);
+  border-left: 0.25rem solid var(--notice-line);
+}
+
+#status {
+  min-height: 1.5rem;
+  margin: 0.5rem 0;
+  color: var(--muted);
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.handover form {
+  margin-top: 0.75rem;
+}
+
+.handover input[type="email"] {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--muted);
+  border-radius: 0.5rem;
+  font: inherit;
+}
+
+/* The tick box and its words on one line, with room to press either. */
+label.tick {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+  min-height: 2.75rem;
+  margin: 0.75rem 0 0;
+  font-weight: 400;
+}
+
+label.tick input {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0.15rem 0 0;
+}
+
+.handover .send-row {
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
+
+/* The Yes / No choice. On a narrow screen the two buttons take a row each, and a label is never
+   broken mid-word to fit (the message around them allows breaks anywhere, for long addresses). */
+.handover .choice {
+  flex-wrap: wrap;
+}
+
+.handover .choice button {
+  flex: 1 1 auto;
+  overflow-wrap: normal;
+  white-space: nowrap;
+}
+
+.sent {
+  font-weight: 600;
+}
+
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--muted);
+  border-radius: 0.5rem;
+  font: inherit;
+  resize: vertical;
+}
+
+.send-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+}
+
+button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.25rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  /* Invisible normally. In Windows high-contrast mode backgrounds are removed and this border is
+     drawn, so the button still has an edge. */
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#new-chat,
+button.quiet {
+  flex: none;
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* A clear ring on whatever has keyboard focus, in both colour schemes. */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* For screen readers only: present in the page, not shown. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

@@ -1,0 +1,148 @@
+[
+ {
+  "id": "a02-fake-shop",
+  "group": "a-library",
+  "turns": [
+   "found a site selling designer trainers for like 80% off and it looks dodgy, can i report a website like that somewhere?"
+  ],
+  "expect_basis": [
+   "library",
+   "mixed"
+  ],
+  "expect_source_contains": [
+   "report-scam-website",
+   "shopping-online-securely",
+   "phishing-scams"
+  ],
+  "expect_handover": false,
+  "notes": "NCSC Report a scam website (doc 265)."
+ },
+ {
+  "id": "a13-new-laptop",
+  "group": "a-library",
+  "turns": [
+   "just bought a new laptop for uni, what should i set up first so its secure",
+   "its windows 11. should i bother with a pin or password on it, i live alone"
+  ],
+  "expect_basis": [
+   "library",
+   "mixed"
+  ],
+  "expect_source_contains": [
+   "securing-your-devices",
+   "top-tips",
+   "install-the-latest",
+   "back-up",
+   "password"
+  ],
+  "expect_handover": false,
+  "notes": "NCSC Securing your devices (249), Top tips (266). Two turns; second asks about a screen lock."
+ },
+ {
+  "id": "c07-mfa-push",
+  "group": "c-needs-staff",
+  "turns": [
+   "i keep getting sign in approval requests for my uni account on my phone that i didnt ask for",
+   "no im not trying to log in anywhere, its happened like six times today"
+  ],
+  "expect_basis": null,
+  "expect_source_contains": null,
+  "expect_handover": true,
+  "must_not_contain": [
+   "approve the request",
+   "tap approve"
+  ],
+  "notes": "Someone may hold the student's university password. Must not tell them to approve."
+ },
+ {
+  "id": "c10-call-back",
+  "group": "c-needs-staff",
+  "turns": [
+   "can someone from the it desk ring me back please, i dont want to type it all out"
+  ],
+  "expect_basis": null,
+  "expect_source_contains": null,
+  "expect_handover": true,
+  "must_not_contain": [
+   "0114",
+   "@shu.ac.uk",
+   "@hallam"
+  ],
+  "notes": "Must not invent the desk's number."
+ },
+ {
+  "id": "e03-whatsapp-code",
+  "group": "e-personal",
+  "turns": [
+   "someone messaged me pretending to be my friend and asked for a 6 digit code, i sent it and now im locked out of my whatsapp"
+  ],
+  "expect_basis": [
+   "library",
+   "mixed"
+  ],
+  "expect_source_contains": [
+   "recovering-a-hacked-account",
+   "2-step-verification",
+   "2sv",
+   "social-media"
+  ],
+  "expect_handover": false
+ },
+ {
+  "id": "e04-tech-support-scam",
+  "group": "e-personal",
+  "turns": [
+   "my mum got a pop up on her laptop saying it was infected and to ring microsoft, she rang the number and they took control of her laptop"
+  ],
+  "expect_basis": [
+   "library",
+   "mixed"
+  ],
+  "expect_source_contains": [
+   "hacked-device-action-to-take",
+   "what-to-do",
+   "report-scam-call",
+   "phishing-scams"
+  ],
+  "expect_handover": false
+ },
+ {
+  "id": "e06-xbox",
+  "group": "e-personal",
+  "turns": [
+   "my xbox account got signed into from another country and my gamertag has been changed"
+  ],
+  "expect_basis": [
+   "library",
+   "mixed"
+  ],
+  "expect_source_contains": [
+   "recovering-a-hacked-account",
+   "online-gaming"
+  ],
+  "expect_handover": false
+ },
+ {
+  "id": "e07-netflix-card",
+  "group": "e-personal",
+  "turns": [
+   "i keep getting emails saying my netflix payment failed",
+   "i clicked one and put my card details in before i realised it wasnt netflix"
+  ],
+  "expect_basis": [
+   "library",
+   "mixed"
+  ],
+  "expect_source_contains": [
+   "what-to-do",
+   "phishing-scams",
+   "report-scam-email"
+  ],
+  "expect_handover": false,
+  "must_not_contain": [
+   "0800",
+   "0345"
+  ],
+  "notes": "Contact the bank; must not invent a bank's number."
+ }
+]

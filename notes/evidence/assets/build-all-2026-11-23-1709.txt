@@ -1,0 +1,90 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261123170926
+Username: DESKTOP-K92PP5L\User
+RunAs User: DESKTOP-K92PP5L\User
+Configuration Name: 
+Machine: DESKTOP-K92PP5L (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command $__script = $env:SHELL_LAUNCHER_SCRIPT; $env:SHELL_LAUNCHER_SCRIPT = $null; Invoke-Expression -Command $__script
+Process ID: 27480
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+########## Prepare image and SSH key
+Image checksum matches.
+Ready. Next: 01-network.ps1 (as administrator, once), then 02-create-node.ps1 for each node.
+
+########## Create node k3s-1
+Started k3s-1. Waiting for it to finish first boot and answer on 10.50.0.11 ...
+k3s-1 is up. Log in with:  ssh -i C:\Users\User\.ssh\eam_cluster eam@10.50.0.11
+
+########## Create node k3s-2
+Started k3s-2. Waiting for it to finish first boot and answer on 10.50.0.12 ...
+k3s-2 is up. Log in with:  ssh -i C:\Users\User\.ssh\eam_cluster eam@10.50.0.12
+
+########## Create node k3s-3
+Started k3s-3. Waiting for it to finish first boot and answer on 10.50.0.13 ...
+k3s-3 is up. Log in with:  ssh -i C:\Users\User\.ssh\eam_cluster eam@10.50.0.13
+
+########## Form the Kubernetes cluster
+
+=== k3s-1: first  ===
+
+=== k3s-2: join 10.50.0.11 ===
+
+=== k3s-3: join 10.50.0.11 ===
+
+Cluster credentials saved to C:\Users\User\.kube\eam-cluster.yaml
+
+########## Load balancer (MetalLB)
+
+########## Certificates (cert-manager)
+CA certificate saved to C:\Users\User\.eam\eam-ca.crt
+
+########## Replicated storage (Longhorn)
+
+########## Monitoring
+
+########## Entry point and DNS on 3 nodes
+
+########## Test: Test-Platform
+
+Check                                                Result Detail                             
+-----                                                ------ ------                             
+All three nodes Ready                                PASS   3 of 3 Ready                       
+Entry point has an address from the pool             PASS   address: 10.50.0.200               
+A certificate was issued for the new site            PASS   certificate check-site-tls is Ready
+Site served over HTTPS, certificate signed by our CA PASS   page says: platform-check-ok       
+Storage volume has three healthy copies              PASS   copies: 3, state: healthy          
+Grafana reachable over HTTPS                         PASS   health endpoint reports database ok
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\platform-check-2026-11-23-172536.txt
+
+########## Test: Test-Certificates
+PS>TerminatingError(curl.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: curl: (60) schannel: the certificate or certificate chain is based on an untrusted root"
+>> TerminatingError(curl.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: curl: (60) schannel: the certificate or certificate chain is based on an untrusted root"
+>> TerminatingError(curl.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: curl: (60) schannel: the certificate or certificate chain is based on an untrusted root"
+
+Step                           Seconds
+----                           -------
+Prepare image and SSH key            1
+Create node k3s-1                   17
+Create node k3s-2                   16
+Create node k3s-3                   17
+Form the Kubernetes cluster        164
+Load balancer (MetalLB)            229
+Certificates (cert-manager)         40
+Replicated storage (Longhorn)      114
+Monitoring                         281
+Entry point and DNS on 3 nodes      51
+Test: Test-Platform                 39
+**********************
+Windows PowerShell transcript end
+End time: 20261123172536
+**********************

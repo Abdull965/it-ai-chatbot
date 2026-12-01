@@ -1,0 +1,2 @@
+﻿{"num_ctx": 8192, "messages": 20, "prompt_chars": 40841, "prompt_eval_count": 7974, "error": null}
+{"num_ctx": 32768, "messages": 20, "prompt_chars": 40841, "prompt_eval_count": 9714, "error": null}

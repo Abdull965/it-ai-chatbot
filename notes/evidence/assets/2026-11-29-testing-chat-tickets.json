@@ -1,0 +1,17 @@
+[
+  {
+    "case": "tampered",
+    "status": 422,
+    "body": {
+      "code": "invalid_request",
+      "message": "That message could not be read. Please reload the page and try again."
+    }
+  },
+  {
+    "case": "genuine",
+    "status": 201,
+    "body": {
+      "reference": "IT-V4SQ-2R45"
+    }
+  }
+]

@@ -1,0 +1,61 @@
+# A tiny website with three copies, one per node, used to watch availability while a node is lost.
+# It keeps no data, so it stands in for the chatbot's stateless parts (web page and API).
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: probe-site
+spec:
+  replicas: 3
+  selector:
+    matchLabels: { app: probe-site }
+  template:
+    metadata:
+      labels: { app: probe-site }
+    spec:
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: DoNotSchedule
+          labelSelector:
+            matchLabels: { app: probe-site }
+      containers:
+        - name: web
+          image: nginx:1.29-alpine
+          ports:
+            - containerPort: 80
+          # Traffic is only sent to a copy that answers, and a copy that stops answering is taken out quickly.
+          readinessProbe:
+            httpGet: { path: /, port: 80 }
+            periodSeconds: 2
+            failureThreshold: 2
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: probe-site
+spec:
+  selector: { app: probe-site }
+  ports:
+    - port: 80
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: probe-site
+  annotations:
+    cert-manager.io/cluster-issuer: eam-ca
+spec:
+  ingressClassName: traefik
+  tls:
+    - secretName: probe-site-tls
+      hosts: [probe.eam.test]
+  rules:
+    - host: probe.eam.test
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: probe-site
+                port: { number: 80 }

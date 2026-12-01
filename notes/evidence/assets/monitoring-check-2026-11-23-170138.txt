@@ -1,0 +1,13 @@
+﻿
+Check                                                     Result Detail                                                                                 
+-----                                                     ------ ------                                                                                 
+Prometheus answers                                        PASS   25 active targets                                                                      
+node-exporter scraped on every node                       PASS   up on: 10.50.0.11, 10.50.0.12, 10.50.0.13; expected: 10.50.0.11, 10.50.0.12, 10.50.0.13
+kubelet scraped on every node                             PASS   up on: 10.50.0.11, 10.50.0.12, 10.50.0.13; expected: 10.50.0.11, 10.50.0.12, 10.50.0.13
+No scrape target is down                                  PASS   all up                                                                                 
+Free-memory figure arrives for every node                 PASS   3 series with a value                                                                  
+No warning or critical alert firing                       PASS   firing: Watchdog                                                                       
+metrics-server reports usage for every node (kubectl top) PASS   3 nodes reported                                                                       
+
+
+

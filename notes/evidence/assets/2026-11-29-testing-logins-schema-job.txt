@@ -1,0 +1,36 @@
+﻿image localhost/eam/chat:2fbedb1f45c2
+secret refs in web variant: secretKeyRef: { name: chatbot-db-chat-web
+psql:<stdin>:1: ERROR:  operator is not unique: text || "char"
+LINE 1: select string_agg(relname || ':' || relkind, ' ' order by re...
+                                         ^
+HINT:  Could not choose a best candidate operator. You might need to add explicit type casts.
+before: 166 402 253
+== rerun as owner
+job.batch/tester-chat-schema-rerun created
+job.batch/tester-chat-schema-rerun condition met
+waited 3.1 s
+tester-chat-schema-rerun-kdx9s   0/1   Completed   0     3s
+The help page and ticket tables exist.
+== run as chat_web
+job.batch/tester-chat-schema-as-web created
+tester-chat-schema-as-web-b5hdp   0/1   Error   2 (23s ago)   25s
+The tables could not be created: The database request failed: permission denied for schema public
+LINE 4: create table if not exists documents (
+                                   ^
+unable to retrieve container logs for containerd://6391e5eba00dedb64fef44dd271c0adfa4c59a2244acdf2cf03e9d546dd5306b
+psql:<stdin>:1: ERROR:  operator is not unique: text || "char"
+LINE 1: select string_agg(relname || ':' || relkind, ' ' order by re...
+                                         ^
+HINT:  Could not choose a best candidate operator. You might need to add explicit type casts.
+after: 166 402 253
+== db log lines for chat_web errors in last 2 min
+"message":"permission denied for schema public" "query":"-- Where the help pages live once loaded. Safe to run again: nothing is recreated if it already exists.\n-- The \
+"message":"permission denied for schema public" "query":"-- Where the help pages live once loaded. Safe to run again: nothing is recreated if it already exists.\n-- The \
+"message":"permission denied for schema public" "query":"-- Where the help pages live once loaded. Safe to run again: nothing is recreated if it already exists.\n-- The \
+== 2 min later
+FailureTarget Failed=BackoffLimitExceeded BackoffLimitExceeded failed=1
+
+No resources found in chatbot namespace.
+objects now: documents:r documents_id_seq:S documents_pkey:i documents_url_key:i passages:r passages_document_id_position_key:i passages_embedding_idx:i passages_id_seq:S passages_pkey:i tickets:r tickets_id_seq:S tickets_open_idx:i tickets_pkey:i tickets_reference_key:i
+job.batch "tester-chat-schema-rerun" deleted from chatbot namespace
+job.batch "tester-chat-schema-as-web" deleted from chatbot namespace

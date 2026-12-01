@@ -1,0 +1,18 @@
+﻿
+Check                                                          Result Detail                                                                                                                            
+-----                                                          ------ ------                                                                                                                            
+The live database was read                                     FAIL   documents 166, passages 402, tickets 250                                                                                          
+The dump job completed                                         FAIL   Found 3 pods, using pod/dump-test-111206-fgtrz pg_dump: error: connection to server at "chatbot-db-ro.chatbot" (10.43.36.3), port 
+                                                                      5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections?                             
+A new backup of the dump volume is complete in the bucket      PASS   backup-eed14e8fc6094891, 81788928 bytes,                                                                                          
+                                                                      s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-eed14e8fc6094891&volume=pvc-f045bb03-ecfa-4626-8ef9-218664723f01                 
+The backup was restored from the bucket and the dump loaded    FAIL   pod Failed; dump taken ,  bytes; DUMP_BYTES  | pg_restore: error: could not open input file "/dump/chatbot.dump": No such file or 
+                                                                      directory                                                                                                                         
+Restored documents match the live database                     FAIL   live 166, restored                                                                                                                
+Restored passages match the live database                      FAIL   live 402, restored                                                                                                                
+Restored tickets match the live database                       FAIL   live 250, restored                                                                                                                
+Restored passages are identical in content, not only in number FAIL   live , restored                                                                                                                   
+Search by meaning is available in the restored database        FAIL   vector extension                                                                                                                  
+
+
+

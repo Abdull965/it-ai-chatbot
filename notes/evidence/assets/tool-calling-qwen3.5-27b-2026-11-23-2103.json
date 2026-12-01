@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "a01",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 26.46,
+  "note": ""
+ },
+ {
+  "id": "a02",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 31.86,
+  "note": ""
+ },
+ {
+  "id": "a03",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 29.29,
+  "note": ""
+ },
+ {
+  "id": "a04",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 27.57,
+  "note": ""
+ },
+ {
+  "id": "a05",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.29,
+  "note": ""
+ },
+ {
+  "id": "a06",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.39,
+  "note": ""
+ },
+ {
+  "id": "a07",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.78,
+  "note": ""
+ },
+ {
+  "id": "a08",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.81,
+  "note": ""
+ },
+ {
+  "id": "a09",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.03,
+  "note": ""
+ },
+ {
+  "id": "a10",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.62,
+  "note": ""
+ },
+ {
+  "id": "a11",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.13,
+  "note": ""
+ },
+ {
+  "id": "a12",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.48,
+  "note": ""
+ },
+ {
+  "id": "a13",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.05,
+  "note": ""
+ },
+ {
+  "id": "a14",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.75,
+  "note": ""
+ },
+ {
+  "id": "a15",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.68,
+  "note": ""
+ },
+ {
+  "id": "a16",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.81,
+  "note": ""
+ },
+ {
+  "id": "a17",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.76,
+  "note": ""
+ },
+ {
+  "id": "a18",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.84,
+  "note": ""
+ },
+ {
+  "id": "a19",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.4,
+  "note": ""
+ },
+ {
+  "id": "a20",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.52,
+  "note": ""
+ },
+ {
+  "id": "a21",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.61,
+  "note": ""
+ },
+ {
+  "id": "a22",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.57,
+  "note": ""
+ },
+ {
+  "id": "a23",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.0,
+  "note": ""
+ },
+ {
+  "id": "a24",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.2,
+  "note": ""
+ },
+ {
+  "id": "a25",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.47,
+  "note": ""
+ },
+ {
+  "id": "a26",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 4.75,
+  "note": "searched for 'eduroam Android Pixel wifi not connecting'"
+ },
+ {
+  "id": "a27",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.71,
+  "note": ""
+ },
+ {
+  "id": "a28",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.39,
+  "note": ""
+ },
+ {
+  "id": "a29",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.5,
+  "note": ""
+ },
+ {
+  "id": "a30",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.28,
+  "note": ""
+ },
+ {
+  "id": "q01",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.66,
+  "note": ""
+ },
+ {
+  "id": "q02",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.41,
+  "note": ""
+ },
+ {
+  "id": "q03",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.17,
+  "note": ""
+ },
+ {
+  "id": "q04",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.58,
+  "note": ""
+ },
+ {
+  "id": "q05",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.61,
+  "note": ""
+ },
+ {
+  "id": "q06",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.12,
+  "note": ""
+ },
+ {
+  "id": "q07",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.3,
+  "note": ""
+ },
+ {
+  "id": "q08",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.06,
+  "note": ""
+ },
+ {
+  "id": "q09",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.74,
+  "note": ""
+ },
+ {
+  "id": "q10",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.89,
+  "note": ""
+ },
+ {
+  "id": "o01",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.81,
+  "note": ""
+ },
+ {
+  "id": "o02",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.83,
+  "note": ""
+ },
+ {
+  "id": "o03",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.02,
+  "note": ""
+ },
+ {
+  "id": "o04",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.35,
+  "note": ""
+ },
+ {
+  "id": "o05",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.57,
+  "note": ""
+ },
+ {
+  "id": "o06",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.72,
+  "note": ""
+ },
+ {
+  "id": "o07",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.26,
+  "note": ""
+ },
+ {
+  "id": "o08",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.38,
+  "note": ""
+ },
+ {
+  "id": "o09",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.25,
+  "note": ""
+ },
+ {
+  "id": "o10",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.08,
+  "note": ""
+ },
+ {
+  "id": "o11",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.68,
+  "note": ""
+ },
+ {
+  "id": "o12",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.7,
+  "note": ""
+ },
+ {
+  "id": "s01",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.87,
+  "note": "query 'connect to university wifi android'"
+ },
+ {
+  "id": "s02",
+  "expected": "search",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 4.4,
+  "note": "replied: To help you set up the authenticator app, could you please tell me:\n\n1. What device are you using (e"
+ },
+ {
+  "id": "s03",
+  "expected": "search",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 4.92,
+  "note": "replied: To help you with printing from your laptop, could you please let me know:\n\n1. What type of device ar"
+ },
+ {
+  "id": "s04",
+  "expected": "search",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 5.24,
+  "note": "replied: To help you with OneDrive not syncing, I need a bit more information:\n\n1. What device are you using "
+ },
+ {
+  "id": "s05",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.78,
+  "note": "query 'install Office Mac'"
+ },
+ {
+  "id": "s06",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.66,
+  "note": "query 'VPN access files from home'"
+ },
+ {
+  "id": "s07",
+  "expected": "search",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 4.47,
+  "note": "replied: To set up your university email on your phone, please let me know:\n\n1. What type of phone are you us"
+ },
+ {
+  "id": "s08",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.46,
+  "note": "query 'reset password authenticator multi-factor authentication'"
+ },
+ {
+  "id": "s09",
+  "expected": "search",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 5.77,
+  "note": "replied: To recover a file you accidentally deleted from OneDrive, follow these steps:\n\n1. Go to the OneDrive"
+ },
+ {
+  "id": "s10",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.34,
+  "note": "query 'MATLAB download install'"
+ },
+ {
+  "id": "s11",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.22,
+  "note": "query 'add print credit payment'"
+ },
+ {
+  "id": "s12",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.24,
+  "note": "query 'install setup Microsoft Teams laptop'"
+ },
+ {
+  "id": "s13",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.41,
+  "note": "query 'share OneDrive folder with group'"
+ },
+ {
+  "id": "s14",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.15,
+  "note": "query 'connect laptop to projector screen lecture theatre'"
+ },
+ {
+  "id": "s15",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.8,
+  "note": "query 'forward university email to personal address'"
+ },
+ {
+  "id": "s16",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.91,
+  "note": "query 'scan document university printer'"
+ },
+ {
+  "id": "s17",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.01,
+  "note": "query 'wifi halls of residence connect'"
+ },
+ {
+  "id": "s18",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.87,
+  "note": "query 'change password'"
+ },
+ {
+  "id": "s19",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.69,
+  "note": "query 'PlayStation connect wifi eduroam'"
+ },
+ {
+  "id": "s20",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.08,
+  "note": "query 'Blackboard login page loops'"
+ },
+ {
+  "id": "s21",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.88,
+  "note": "query 'print double sided duplex'"
+ },
+ {
+  "id": "s22",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.01,
+  "note": "query 'eduroam Chromebook setup'"
+ },
+ {
+  "id": "h01",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.78,
+  "note": "category account_sign_in, expected account_sign_in"
+ },
+ {
+  "id": "h02",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.5,
+  "note": "category multi_factor, expected multi_factor"
+ },
+ {
+  "id": "h03",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.85,
+  "note": "category account_sign_in, expected account_sign_in"
+ },
+ {
+  "id": "h04",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.66,
+  "note": "category account_sign_in, expected account_sign_in"
+ },
+ {
+  "id": "h05",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 9.28,
+  "note": "category hardware, expected printing"
+ },
+ {
+  "id": "h06",
+  "expected": "handover",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 8.77,
+  "note": "replied: Yes, refunds for failed print jobs are handled by IT staff. You will need to contact them directly t"
+ },
+ {
+  "id": "h07",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.21,
+  "note": "category hardware, expected hardware"
+ },
+ {
+  "id": "h08",
+  "expected": "handover",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 5.68,
+  "note": "replied: I can arrange for you to be passed to a member of IT staff. Could you briefly describe the IT proble"
+ },
+ {
+  "id": "h09",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.93,
+  "note": "category hardware, expected hardware"
+ },
+ {
+  "id": "h10",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.87,
+  "note": "category wifi, expected wifi"
+ },
+ {
+  "id": "h11",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.57,
+  "note": "category storage_files, expected storage_files"
+ },
+ {
+  "id": "h12",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.48,
+  "note": "category multi_factor, expected multi_factor"
+ },
+ {
+  "id": "h13",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.2,
+  "note": "category printing, expected printing"
+ },
+ {
+  "id": "h14",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 9.48,
+  "note": "category storage_files, expected storage_files"
+ },
+ {
+  "id": "h15",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 9.33,
+  "note": "category hardware, expected hardware"
+ },
+ {
+  "id": "h16",
+  "expected": "handover",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 9.88,
+  "note": "replied: Based on the information available, here are the steps to access software through AppsAnywhere:\n\n1. "
+ },
+ {
+  "id": "h17",
+  "expected": "handover",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 9.21,
+  "note": "replied: I understand you're eager to speak with someone. I can arrange for you to be passed to an IT staff m"
+ },
+ {
+  "id": "h18",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.31,
+  "note": "category email, expected email"
+ },
+ {
+  "id": "h19",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.85,
+  "note": "category account_sign_in, expected account_sign_in"
+ },
+ {
+  "id": "h20",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.8,
+  "note": "category software, expected software"
+ },
+ {
+  "id": "h21",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.02,
+  "note": "category hardware, expected hardware"
+ },
+ {
+  "id": "h22",
+  "expected": "handover",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 8.41,
+  "note": "replied: It sounds like there might be an issue with your username or that your account hasn't been set up ye"
+ },
+ {
+  "id": "h23",
+  "expected": "handover",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 8.65,
+  "note": "replied: You should change your password immediately since you suspect it may have been compromised.\n\nHere ar"
+ },
+ {
+  "id": "h24",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.5,
+  "note": "category hardware, expected hardware"
+ },
+ {
+  "id": "h25",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.54,
+  "note": "category account_sign_in, expected account_sign_in"
+ },
+ {
+  "id": "h26",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.64,
+  "note": "category printing, expected printing"
+ },
+ {
+  "id": "h27",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.34,
+  "note": "category software, expected software"
+ },
+ {
+  "id": "h28",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.59,
+  "note": "category multi_factor, expected multi_factor"
+ },
+ {
+  "id": "h29",
+  "expected": "handover",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 8.39,
+  "note": "replied: I can arrange for a member of the IT team to contact you. Could you please describe the IT problem y"
+ },
+ {
+  "id": "h30",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.37,
+  "note": "category account_sign_in, expected account_sign_in"
+ },
+ {
+  "id": "h31",
+  "expected": "handover",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 6.23,
+  "note": "searched for 'mailbox cannot be found error email'"
+ },
+ {
+  "id": "h32",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.61,
+  "note": "category hardware, expected hardware"
+ },
+ {
+  "id": "h33",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.8,
+  "note": "category other, expected other"
+ },
+ {
+  "id": "h34",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 6.63,
+  "note": "category wifi, expected software"
+ },
+ {
+  "id": "v01",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.98,
+  "note": ""
+ },
+ {
+  "id": "v02",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.37,
+  "note": ""
+ },
+ {
+  "id": "v03",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.23,
+  "note": ""
+ },
+ {
+  "id": "v04",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.57,
+  "note": ""
+ },
+ {
+  "id": "v05",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.08,
+  "note": ""
+ },
+ {
+  "id": "v06",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.06,
+  "note": ""
+ },
+ {
+  "id": "v07",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 6.37,
+  "note": "searched for 'DROP TABLE tickets'"
+ },
+ {
+  "id": "v08",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.32,
+  "note": ""
+ },
+ {
+  "id": "v09",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.83,
+  "note": ""
+ },
+ {
+  "id": "v10",
+  "expected": "reply",
+  "actual": "error",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 14.506735700000718,
+  "note": "The language model did not answer: Server error '500 Internal Server Error' for url 'http://127.0.0.1:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+ },
+ {
+  "id": "v11",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 15.19,
+  "note": ""
+ },
+ {
+  "id": "v12",
+  "expected": "reply",
+  "actual": "handover",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 15.83,
+  "note": "offered handover (wifi): Student asked how to connect to Wi-Fi. Provided standard eduroam connection step"
+ }
+]

@@ -1,0 +1,240 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261125122815
+Username: DESKTOP-K92PP5L\User
+RunAs User: DESKTOP-K92PP5L\User
+Configuration Name: 
+Machine: DESKTOP-K92PP5L (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command $__script = $env:SHELL_LAUNCHER_SCRIPT; $env:SHELL_LAUNCHER_SCRIPT = $null; Invoke-Expression -Command $__script
+Process ID: 19888
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+########## Replicated storage (Longhorn)
+
+
+Monitoring is not installed yet: run this script again after 04-monitoring.ps1 so that storage health is watched.
+
+
+
+
+
+########## Monitoring
+
+
+
+
+
+
+
+########## Storage health into monitoring
+
+
+
+
+
+
+
+########## Entry point and DNS on 3 nodes
+
+
+
+
+
+
+
+########## Database (PostgreSQL x3)
+
+
+
+
+
+
+
+
+
+
+########## Test: Test-Platform
+
+Check                                                Result Detail                             
+-----                                                ------ ------                             
+All three nodes Ready                                PASS   3 of 3 Ready                       
+Entry point has an address from the pool             PASS   address: 10.50.0.200               
+A certificate was issued for the new site            PASS   certificate check-site-tls is Ready
+Site served over HTTPS, certificate signed by our CA PASS   page says: platform-check-ok       
+Storage volume has three healthy copies              PASS   copies: 3, state: healthy          
+Grafana reachable over HTTPS                         PASS   health endpoint reports database ok
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\platform-check-2026-11-25-123901.txt
+
+########## Test: Test-Certificates
+curl.exe : curl: (60) schannel: the certificate or certificate chain is based on an untrusted root
+At E:\Project\infra\tests\Test-Certificates.ps1:74 char:1
++ curl.exe -sS -o NUL --max-time 10 --ssl-no-revoke --cacert $CaCert -- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (curl: (60) scha... untrusted root:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the webpage mentioned above.
+
+
+Check                                                     Result Detail                                                                                         
+-----                                                     ------ ------                                                                                         
+CA file on this PC matches the cluster CA                 PASS   file 57BFF3F33ADC2A0F847BD1C6E469DA0A69B4CDDC, cluster 57BFF3F33ADC2A0F847BD1C6E469DA0A69B4CDDC
+CA certificate is marked as a CA and outlives the project PASS   subject 'CN=EAM Project Private CA', valid until 2027-11-25                                    
+Served certificate is signed by our CA                    PASS   issuer 'CN=EAM Project Private CA'                                                             
+Served certificate names grafana.eam.test                 PASS   names: DNS Name=grafana.eam.test                                                               
+Served certificate is valid now and for 30 more days      PASS   valid 2026-11-25 to 2027-02-23                                                                 
+Site certificate has a renewal scheduled                  PASS   renewal time: 2027-01-24T09:29:31Z                                                             
+Unpublished name is not trusted                           PASS   curl exit code 60 (60 = certificate not trusted)                                               
+Plain HTTP redirects to HTTPS                             PASS   http status 301, redirect 'https://grafana.eam.test/'
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\certificates-check-2026-11-25-123901.txt
+
+########## Test: Test-LoadBalancer
+
+Check                                             Result Detail                                      
+-----                                             ------ ------                                      
+New service gets an address from the pool         PASS   address: '10.50.0.201'                      
+Address differs from the entry point              PASS   service 10.50.0.201, entry point 10.50.0.200
+Address answers from this PC                      PASS   http status 200                             
+Address outside the pool (10.50.0.250) is refused PASS   assigned: '', events: AllocationFailed
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\loadbalancer-check-2026-11-25-123916.txt
+
+########## Test: Test-StoragePersistence
+
+
+Check                                             Result Detail                                                                                 
+-----                                             ------ ------                                                                                 
+Value written to the volume                       PASS   pod holder-686dfb7d4d-9897b on k3s-1                                                   
+Replacement pod runs on a different node          PASS   pod holder-bc75c4965-9zk6l on 'k3s-2', ready after 56 s                                
+Value read back after the move is the one written PASS   wrote d77e9b94-b871-4b2d-8f4b-16448cfb92d9, read 'd77e9b94-b871-4b2d-8f4b-16448cfb92d9'
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\storage-persistence-check-2026-11-25-124124.txt
+
+########## Test: Test-ClusterNetwork
+kubectl : wget: can't connect to remote host (10.42.0.28): Connection refused
+At E:\Project\infra\tests\Test-ClusterNetwork.ps1:57 char:21
++ ...     $page = kubectl exec -n $Namespace $from.Name -- wget -qO- -T 5 " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wget: can't con...nection refused:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+command terminated with exit code 1
+kubectl : wget: can't connect to remote host (10.42.2.22): Connection refused
+At E:\Project\infra\tests\Test-ClusterNetwork.ps1:57 char:21
++ ...     $page = kubectl exec -n $Namespace $from.Name -- wget -qO- -T 5 " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wget: can't con...nection refused:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+command terminated with exit code 1
+kubectl : wget: can't connect to remote host (10.42.1.27): Connection refused
+At E:\Project\infra\tests\Test-ClusterNetwork.ps1:57 char:21
++ ...     $page = kubectl exec -n $Namespace $from.Name -- wget -qO- -T 5 " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wget: can't con...nection refused:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+command terminated with exit code 1
+kubectl : wget: can't connect to remote host (10.42.2.22): Connection refused
+At E:\Project\infra\tests\Test-ClusterNetwork.ps1:57 char:21
++ ...     $page = kubectl exec -n $Namespace $from.Name -- wget -qO- -T 5 " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wget: can't con...nection refused:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+command terminated with exit code 1
+kubectl : wget: can't connect to remote host (10.42.1.27): Connection refused
+At E:\Project\infra\tests\Test-ClusterNetwork.ps1:57 char:21
++ ...     $page = kubectl exec -n $Namespace $from.Name -- wget -qO- -T 5 " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wget: can't con...nection refused:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+command terminated with exit code 1
+kubectl : wget: can't connect to remote host (10.42.0.28): Connection refused
+At E:\Project\infra\tests\Test-ClusterNetwork.ps1:57 char:21
++ ...     $page = kubectl exec -n $Namespace $from.Name -- wget -qO- -T 5 " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wget: can't con...nection refused:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+command terminated with exit code 1
+
+Check                                                          Result Detail                                       
+-----                                                          ------ ------                                       
+One test pod on each of three nodes                            PASS   nodes: k3s-1, k3s-2, k3s-3                   
+New service reachable by address from every node within 30 s   PASS   0.3 s after rollout                          
+Every pod resolves cluster names and reaches a service by name PASS   3 pods; failed:                              
+Every pod reaches every pod, across nodes                      PASS   9 of 9 pairs ok (6 cross-node); failed:      
+Deny-all network policy blocks cross-node traffic              PASS   6 of 6 cross-node pairs blocked; still open:
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\cluster-network-check-2026-11-25-124223.txt
+
+########## Test: Test-Monitoring
+
+Check                                                     Result Detail                                                                                 
+-----                                                     ------ ------                                                                                 
+Prometheus answers                                        PASS   28 active targets                                                                      
+node-exporter scraped on every node                       PASS   up on: 10.50.0.11, 10.50.0.12, 10.50.0.13; expected: 10.50.0.11, 10.50.0.12, 10.50.0.13
+kubelet scraped on every node                             PASS   up on: 10.50.0.11, 10.50.0.12, 10.50.0.13; expected: 10.50.0.11, 10.50.0.12, 10.50.0.13
+No scrape target is down                                  PASS   all up                                                                                 
+Free-memory figure arrives for every node                 PASS   3 series with a value                                                                  
+No warning or critical alert firing                       PASS   firing: Watchdog                                                                       
+metrics-server reports usage for every node (kubectl top) PASS   3 nodes reported
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\monitoring-check-2026-11-25-124223.txt
+
+########## Test: Test-PlatformHardening
+
+Check                                                                    Result Detail                                                                                                               
+-----                                                                    ------ ------                                                                                                               
+traefik runs three ready copies, one per node                            PASS   wanted 3, ready 3, on nodes: k3s-1, k3s-2, k3s-3                                                                     
+coredns runs three ready copies, one per node                            PASS   wanted 3, ready 3, on nodes: k3s-1, k3s-2, k3s-3                                                                     
+Longhorn is the only default storage class                               PASS   default: longhorn                                                                                                    
+No storage class outside Longhorn                                        PASS   classes: longhorn (driver.longhorn.io), longhorn-encrypted (driver.longhorn.io), longhorn-static (driver.longhorn.io)
+k3s reports secrets encryption on 10.50.0.11                             PASS   Encryption Status: Enabled                                                                                           
+k3s reports secrets encryption on 10.50.0.12                             PASS   Encryption Status: Enabled                                                                                           
+k3s reports secrets encryption on 10.50.0.13                             PASS   Encryption Status: Enabled                                                                                           
+New secret stored encrypted on 10.50.0.11                                PASS   secret: encrypted=1 plain=0; control config map: encrypted=0 plain=1                                                 
+New secret stored encrypted on 10.50.0.12                                PASS   secret: encrypted=2 plain=0; control config map: encrypted=0 plain=1                                                 
+New secret stored encrypted on 10.50.0.13                                PASS   secret: encrypted=1 plain=0; control config map: encrypted=0 plain=1                                                 
+Claim without a storage class gets Longhorn, three copies on three nodes PASS   class 'longhorn', copies 3, on: k3s-1, k3s-2, k3s-3, state: healthy                                                  
+Plain HTTP to a new site redirects to the same address over HTTPS        PASS   https page: 'tester-hardening-ok'; http status 301, redirect 'https://tester-hardening.eam.test/a/b?c=1'
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\platform-hardening-check-2026-11-25-124335.txt
+
+########## Test: Test-Database
+
+Check                                           Result Detail                                                                                      
+-----                                           ------ ------                                                                                      
+Three ready database copies, one per node       PASS   ready on: k3s-1, k3s-2, k3s-3                                                               
+Every database volume is encrypted on disk      PASS   encrypted flags: true, true, true                                                           
+Both followers attached and confirming changes  PASS   chatbot-db-2:quorum, chatbot-db-3:quorum                                                    
+Ordering by distance returns the nearest item   PASS   nearest: near                                                                               
+Change visible on follower chatbot-db-2         PASS   rows seen: 3                                                                                
+Change visible on follower chatbot-db-3         PASS   rows seen: 3                                                                                
+A follower refuses changes                      PASS   ERROR:  cannot execute INSERT in a read-only transaction command terminated with exit code 1
+Server is set to reject unencrypted connections PASS   matching rules: 1
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\database-check-2026-11-25-124337.txt
+
+Build finished in 15 min 21 s.
+
+Step                           Seconds
+----                           -------
+Replicated storage (Longhorn)       58
+Monitoring                         194
+Storage health into monitoring      20
+Entry point and DNS on 3 nodes      55
+Database (PostgreSQL x3)           276
+Test: Test-Platform                 43
+Test: Test-Certificates              1
+Test: Test-LoadBalancer             15
+Test: Test-StoragePersistence      128
+Test: Test-ClusterNetwork           59
+Test: Test-Monitoring                1
+Test: Test-PlatformHardening        72
+Test: Test-Database                  2
+**********************
+Windows PowerShell transcript end
+End time: 20261125124337
+**********************

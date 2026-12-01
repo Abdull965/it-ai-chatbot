@@ -1,0 +1,14 @@
+﻿18:48:17  Watching availability. Baseline for 30 s with all three nodes up.
+18:48:47  POWER CUT: turning k3s-3 off without warning.
+18:48:48  k3s-3 is off. Leaving the cluster one node short for 90 s.
+18:50:18  Cluster view: k3s-1=Ready  k3s-2=Ready  k3s-3=NotReady
+18:50:18  Volumes not fully healthy: 2
+18:50:18  REPAIR: replacing k3s-3 with a fresh machine.
+
+Site    Requests Failed LongestOutage              MedianMillis
+----    -------- ------ -------------              ------------
+site         107     13 7 s (18:49:11 to 18:49:18)           19
+grafana      107      0 none                                 18
+
+
+

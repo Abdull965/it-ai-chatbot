@@ -1,0 +1,29 @@
+﻿Taken 2026-11-29T11:40:55.3319125+03:00
+NAME      URL                                  CREDENTIAL           LASTBACKUPAT   AVAILABLE   LASTSYNCEDAT
+default   s3://eam-backup-7k3q9x@eu-north-1/   offsite-backup-key   5m0s           true        2026-11-29T08:36:06Z
+s3://eam-backup-7k3q9x@eu-north-1/ offsite-backup-key
+
+secret offsite-backup-key resourceVersion: 151238
+storage classes:
+storageclass.storage.k8s.io/longhorn
+storageclass.storage.k8s.io/longhorn-encrypted
+storageclass.storage.k8s.io/longhorn-static
+pods/jobs named tester* in chatbot:
+jobs in longhorn-system:
+NAME                      SNAPSHOTNAME                                    SNAPSHOTSIZE   SNAPSHOTCREATEDAT      BACKUPTARGET   STATE       LASTSYNCEDAT
+backup-2d241c13dcd343c2   offsite--04124e5d-dd4c-4413-a84b-7343f5e7f31b   98566144       2026-11-29T08:23:13Z   default        Completed   2026-11-29T08:23:31Z
+backup-37e792425c684451   offsite--d9ea5be3-9894-4ab5-9e5a-728ff929c87b   92274688       2026-11-29T08:20:33Z   default        Completed   2026-11-29T08:20:52Z
+backup-c93be3ca7b724a2b   offsite--dc823293-c00d-4dd3-bfd5-b5c12312ad1d   98566144       2026-11-29T08:27:20Z   default        Completed   2026-11-29T08:27:38Z
+backup-eed14e8fc6094891   offsite--bdd3f67c-f792-4e1f-8718-b29d18e5ccd5   81788928       2026-11-29T08:17:24Z   default        Completed   2026-11-29T08:17:59Z
+longhorn volumes:
+NAME                                       STATE      SIZE
+pvc-4e81bf03-296a-446d-aa3e-99f063e8234b   attached   2147483648
+pvc-54172fdd-78ad-49c4-a4d4-2929f8f30051   attached   8589934592
+pvc-83c9ce98-b17f-44b0-b40b-1ceda90ea404   attached   2147483648
+pvc-a43943b2-ec75-4662-b790-cf4690cf548c   attached   5368709120
+pvc-d17667e9-1dc8-4afd-825b-a1e3c0037af6   attached   2147483648
+pvc-ed2f5729-d30a-45e5-ae0a-be37b2429597   attached   2147483648
+pvc-f045bb03-ecfa-4626-8ef9-218664723f01   detached   1073741824
+NAME            STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS         VOLUMEATTRIBUTESCLASS   AGE
+database-dump   Bound    pvc-f045bb03-ecfa-4626-8ef9-218664723f01   1Gi        RWO            longhorn-encrypted   <unset>                 29m
+PrometheusRules mentioning dump/backup:

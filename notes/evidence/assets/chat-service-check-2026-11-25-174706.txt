@@ -1,0 +1,23 @@
+﻿
+Check                                                                    Result Detail                                                                      
+-----                                                                    ------ ------                                                                      
+Three copies are ready, one on each node                                 PASS   ready: 3, nodes: k3s-1, k3s-2, k3s-3                                        
+The chat page is served over HTTPS with a certificate from our CA        PASS   curl exit 0, status 200                                                     
+The service reports it can reach the database                            PASS   {"status":"ready"}                                                          
+Plain HTTP redirects to HTTPS                                            PASS   301 https://chat.eam.test/                                                  
+The site tells browsers to keep using HTTPS                              PASS   Strict-Transport-Security: max-age=31536000                                 
+A question gets an answer                                                PASS   answered in 15.2 s                                                          
+Sending a ticket returns a reference                                     PASS   status 201, reference IT-KHV4-E9H8                                          
+The ticket is in the database and the staff command shows it             PASS   show exit 0                                                                 
+The staff command closes it                                              PASS   Closed IT-KHV4-E9H8. Its contact address and conversation have been deleted.
+The service does not run as root                                         PASS   user id 10001                                                               
+The container cannot write to its own filesystem                         PASS   write attempt said: Read-only file system                                   
+The pod holds no Kubernetes credentials                                  PASS   token file present: False                                                   
+The service can reach the database and nothing else it was tried against PASS   database=open kubernetes=blocked storage=blocked internet=blocked           
+The database connection is encrypted and checks the server's certificate PASS   verify-full | connected | certificate refused                               
+Another pod in the namespace cannot connect to the service directly      PASS   probe said: BLOCKED                                                         
+A flood of requests is partly turned away at the entry point (429)       PASS   600 requests, 80 at a time: 441 refused, 159 served                         
+The job that deletes tickets over 90 days old completes                  PASS   Deleted 0 ticket(s) more than 90 days old.                                  
+
+
+

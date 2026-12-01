@@ -1,0 +1,17 @@
+﻿
+Check                                                                                     Result Detail                                                                                                 
+-----                                                                                     ------ ------                                                                                                 
+The job's script was read from the job file                                               PASS   23 lines                                                                                               
+The test pod ran to the end                                                               PASS   pod Succeeded                                                                                          
+The owner (not an administrator) loads the dump into a database that already has pgvector PASS   CASE good exit=0 tables=3 functions=1                                                                  
+The job reports what was loaded                                                           PASS     good: DOCUMENTS 2;   good: PASSAGES 2;   good: TICKETS 1                                             
+The dump does name the extension (so the filter has something to remove)                  PASS   lines with ' EXTENSION ' in the dump's list: 2                                                         
+A load that fails while making tables leaves no tables and no function                    PASS   CASE typemissing exit=1 tables=0 functions=0                                                           
+A load that fails part way (dump cut short) leaves no tables                              PASS   CASE truncated exit=1 tables=0 functions=0                                                             
+Control: without leaving the extension out, the owner's load fails (the filter is needed) PASS   CASE unfiltered exit=1 tables=0 |   unfiltered: Command was: COMMENT ON EXTENSION vector IS 'vector    
+                                                                                                 data type and ivfflat and hnsw access methods';   unfiltered:    unfiltered:                           
+Running the job again on the filled database fails and changes nothing                    PASS   second run: CASE good exit=1 tables=3 functions=1                                                      
+The test namespace was removed                                                            PASS   tester-restore-sql                                                                                     
+
+
+

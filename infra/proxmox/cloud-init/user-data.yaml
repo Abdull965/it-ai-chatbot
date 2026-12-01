@@ -1,0 +1,33 @@
+#cloud-config
+# First-boot settings for a Kubernetes node that runs as a VM inside Proxmox. The values in double braces
+# are filled in by 04-create-guests.ps1. Its address comes from Proxmox, not from this file.
+# The same as hyperv/cloud-init/user-data.yaml except for the helper package the hypervisor needs.
+
+hostname: {{HOSTNAME}}
+timezone: Europe/London
+
+# One admin account, reachable only with our SSH key. No passwords anywhere.
+users:
+  - name: eam
+    gecos: Cluster admin
+    groups: [sudo]
+    sudo: "ALL=(ALL) NOPASSWD:ALL"
+    shell: /bin/bash
+    lock_passwd: true
+    ssh_authorized_keys:
+      - {{SSH_PUBLIC_KEY}}
+
+ssh_pwauth: false
+disable_root: true
+
+# The base image is a fixed build, so bring it up to date with security fixes on first boot.
+package_update: true
+package_upgrade: true
+packages:
+  - qemu-guest-agent   # lets Proxmox see the VM's address, shut it down cleanly and move it between nodes
+  - open-iscsi         # needed later by the replicated storage layer
+  - nfs-common
+
+runcmd:
+  - systemctl enable --now qemu-guest-agent
+  - systemctl enable --now iscsid

@@ -1,0 +1,56 @@
+﻿2026-11-29 10:34:32.199  lease: cnpg-cloudnative-pg-76b5965d47-h9ktm_e5a25a2f-c358-438a-a6a5-89af62d1935a
+2026-11-29 10:34:32.206  cluster: current=chatbot-db-2 target=chatbot-db-2 phase=Cluster in healthy state
+2026-11-29 10:34:32.206  dbpods: chatbot-db-1 1/1 Running; chatbot-db-2 1/1 Running; chatbot-db-3 1/1 Running
+2026-11-29 10:34:32.207  nodes: k3s-1 Ready; k3s-2 Ready; k3s-3 Ready
+2026-11-29 10:34:32.342  memory: free 4571 MB
+2026-11-29 10:34:43.940  memory: free 4123 MB
+2026-11-29 10:34:55.785  memory: free 4129 MB
+2026-11-29 10:35:07.556  memory: free 4105 MB
+2026-11-29 10:35:19.335  memory: free 15435 MB
+2026-11-29 10:35:30.839  memory: free 15495 MB
+2026-11-29 10:35:42.371  memory: free 15501 MB
+2026-11-29 10:35:53.921  memory: free 15440 MB
+2026-11-29 10:36:05.466  memory: free 15549 MB
+2026-11-29 10:36:10.112  nodes: k3s-1 Ready; k3s-2 NotReady; k3s-3 Ready
+2026-11-29 10:36:17.038  memory: free 15473 MB
+2026-11-29 10:36:21.639  lease: cnpg-cloudnative-pg-76b5965d47-f4mdz_ca9b1474-15d4-4b1a-8657-ed4a6651222f
+2026-11-29 10:36:23.955  cluster: current=chatbot-db-2 target=chatbot-db-1 phase=Failing over
+2026-11-29 10:36:28.655  memory: free 15387 MB
+2026-11-29 10:36:40.230  memory: free 15413 MB
+2026-11-29 10:36:42.547  cluster: current=chatbot-db-1 target=chatbot-db-1 phase=Failing over
+2026-11-29 10:36:51.797  memory: free 15358 MB
+2026-11-29 10:37:03.325  memory: free 15480 MB
+2026-11-29 10:37:14.993  memory: free 15790 MB
+2026-11-29 10:37:26.634  memory: free 15867 MB
+2026-11-29 10:37:38.261  memory: free 15773 MB
+2026-11-29 10:37:49.941  memory: free 15528 MB
+2026-11-29 10:38:01.751  memory: free 15451 MB
+2026-11-29 10:38:04.137  dbpods: chatbot-db-1 1/1 Running; chatbot-db-2 0/1 Unknown; chatbot-db-3 1/1 Running
+2026-11-29 10:38:04.137  nodes: k3s-1 Ready; k3s-2 Ready; k3s-3 Ready
+2026-11-29 10:38:13.627  memory: free 15193 MB
+2026-11-29 10:38:25.431  memory: free 15186 MB
+2026-11-29 10:38:37.144  memory: free 15486 MB
+2026-11-29 10:38:48.810  memory: free 15549 MB
+2026-11-29 10:39:00.533  memory: free 15534 MB
+2026-11-29 10:39:12.215  memory: free 15818 MB
+2026-11-29 10:39:23.937  memory: free 15556 MB
+2026-11-29 10:39:31.042  cluster: current=chatbot-db-1 target=chatbot-db-1 phase=Waiting for the instances to become active
+2026-11-29 10:39:31.043  dbpods: chatbot-db-1 1/1 Running; chatbot-db-2 0/1 Init:0/1; chatbot-db-3 1/1 Running
+2026-11-29 10:39:35.982  memory: free 15428 MB
+2026-11-29 10:39:40.744  dbpods: chatbot-db-1 1/1 Running; chatbot-db-2 0/1 Running; chatbot-db-3 1/1 Running
+2026-11-29 10:39:48.228  memory: free 15763 MB
+2026-11-29 10:39:59.973  memory: free 15392 MB
+2026-11-29 10:40:02.305  cluster: current=chatbot-db-1 target=chatbot-db-1 phase=Cluster in healthy state
+2026-11-29 10:40:02.307  dbpods: chatbot-db-1 1/1 Running; chatbot-db-2 1/1 Running; chatbot-db-3 1/1 Running
+2026-11-29 10:40:11.777  memory: free 15385 MB
+2026-11-29 10:40:23.624  memory: free 15456 MB
+2026-11-29 10:40:35.389  memory: free 15415 MB
+2026-11-29 10:40:47.122  memory: free 4057 MB
+2026-11-29 10:40:59.006  memory: free 4407 MB
+2026-11-29 10:41:10.717  memory: free 4160 MB
+2026-11-29 10:41:22.567  memory: free 4603 MB
+2026-11-29 10:41:34.334  memory: free 4472 MB
+2026-11-29 10:41:46.034  memory: free 4303 MB
+2026-11-29 10:41:57.747  memory: free 4267 MB
+2026-11-29 10:42:09.458  memory: free 4234 MB
+2026-11-29 10:42:18.486  watcher stopped

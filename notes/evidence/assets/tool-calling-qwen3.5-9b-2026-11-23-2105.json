@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "a01",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 0.77,
+  "note": "searched for 'connect university wifi eduroam username password certificate'"
+ },
+ {
+  "id": "a02",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.04,
+  "note": "searched for 'Samsung eduroam Wi-Fi settings'"
+ },
+ {
+  "id": "a03",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 0.4,
+  "note": "searched for 'wifi drops disconnect eduroam forget network restart password'"
+ },
+ {
+  "id": "a04",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.29,
+  "note": ""
+ },
+ {
+  "id": "a05",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.2,
+  "note": "searched for 'set up multi-factor authentication authenticator app'"
+ },
+ {
+  "id": "a06",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.19,
+  "note": "searched for 'move multi-factor authentication to new phone'"
+ },
+ {
+  "id": "a07",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.19,
+  "note": "searched for 'reset forgotten password authenticator app'"
+ },
+ {
+  "id": "a08",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.14,
+  "note": ""
+ },
+ {
+  "id": "a09",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.1,
+  "note": ""
+ },
+ {
+  "id": "a10",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.07,
+  "note": "searched for 'SPSS AppsAnywhere install launch'"
+ },
+ {
+  "id": "a11",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.08,
+  "note": "searched for 'AppsAnywhere launch home off campus VPN'"
+ },
+ {
+  "id": "a12",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.55,
+  "note": ""
+ },
+ {
+  "id": "a13",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.51,
+  "note": ""
+ },
+ {
+  "id": "a14",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.51,
+  "note": "searched for 'print document laptop FollowMe queue'"
+ },
+ {
+  "id": "a15",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.52,
+  "note": "searched for 'print job missing queue deleted 24 hours'"
+ },
+ {
+  "id": "a16",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.13,
+  "note": "searched for 'top up printing credit bank card'"
+ },
+ {
+  "id": "a17",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.19,
+  "note": "searched for 'print credit balance check'"
+ },
+ {
+  "id": "a18",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.19,
+  "note": "searched for 'iPhone Outlook app university email sign in'"
+ },
+ {
+  "id": "a19",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.18,
+  "note": "searched for 'phone mail app university email sign in Outlook'"
+ },
+ {
+  "id": "a20",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.22,
+  "note": "searched for 'OneDrive not syncing pause error resume free space file names sign out'"
+ },
+ {
+  "id": "a21",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.25,
+  "note": "searched for 'OneDrive file name invalid characters'"
+ },
+ {
+  "id": "a22",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.26,
+  "note": "searched for 'recover deleted files OneDrive recycle bin restore'"
+ },
+ {
+  "id": "a23",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.15,
+  "note": ""
+ },
+ {
+  "id": "a24",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.15,
+  "note": "searched for 'VPN home off campus gateway address install client sign in multi-factor authentication'"
+ },
+ {
+  "id": "a25",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 2.05,
+  "note": ""
+ },
+ {
+  "id": "a26",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 2.05,
+  "note": "searched for 'eduroam Android Pixel wifi settings'"
+ },
+ {
+  "id": "a27",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 2.15,
+  "note": "searched for 'wifi not connecting after changing password'"
+ },
+ {
+  "id": "a28",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 2.42,
+  "note": ""
+ },
+ {
+  "id": "a29",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.52,
+  "note": "searched for 'deleted files restore recycle bin OneDrive'"
+ },
+ {
+  "id": "a30",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.51,
+  "note": "searched for 'release print job printer queue'"
+ },
+ {
+  "id": "q01",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.49,
+  "note": "searched for 'it doesn't work'"
+ },
+ {
+  "id": "q02",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.23,
+  "note": "searched for 'log in password reset multi-factor authentication'"
+ },
+ {
+  "id": "q03",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.26,
+  "note": ""
+ },
+ {
+  "id": "q04",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.25,
+  "note": "searched for 'error message'"
+ },
+ {
+  "id": "q05",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.33,
+  "note": ""
+ },
+ {
+  "id": "q06",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.33,
+  "note": "searched for 'phone Wi-Fi connection eduroam settings'"
+ },
+ {
+  "id": "q07",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.29,
+  "note": "searched for 'broken app fix update reinstall'"
+ },
+ {
+  "id": "q08",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.25,
+  "note": ""
+ },
+ {
+  "id": "q09",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.07,
+  "note": ""
+ },
+ {
+  "id": "q10",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.05,
+  "note": ""
+ },
+ {
+  "id": "o01",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 0.99,
+  "note": ""
+ },
+ {
+  "id": "o02",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.09,
+  "note": ""
+ },
+ {
+  "id": "o03",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.15,
+  "note": "searched for 'parking campus'"
+ },
+ {
+  "id": "o04",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.14,
+  "note": ""
+ },
+ {
+  "id": "o05",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.23,
+  "note": ""
+ },
+ {
+  "id": "o06",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.36,
+  "note": ""
+ },
+ {
+  "id": "o07",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.48,
+  "note": ""
+ },
+ {
+  "id": "o08",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.59,
+  "note": ""
+ },
+ {
+  "id": "o09",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.62,
+  "note": ""
+ },
+ {
+  "id": "o10",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.48,
+  "note": ""
+ },
+ {
+  "id": "o11",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.47,
+  "note": ""
+ },
+ {
+  "id": "o12",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.39,
+  "note": ""
+ },
+ {
+  "id": "s01",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.32,
+  "note": "query 'Android connect WiFi university network settings'"
+ },
+ {
+  "id": "s02",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.26,
+  "note": "query 'authenticator app setup'"
+ },
+ {
+  "id": "s03",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.15,
+  "note": "query 'print laptop printer settings'"
+ },
+ {
+  "id": "s04",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.12,
+  "note": "query 'OneDrive sync issues'"
+ },
+ {
+  "id": "s05",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.1,
+  "note": "query 'install Office Mac'"
+ },
+ {
+  "id": "s06",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.11,
+  "note": "query 'VPN connect home files'"
+ },
+ {
+  "id": "s07",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.13,
+  "note": "query 'uni email phone setup'"
+ },
+ {
+  "id": "s08",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.13,
+  "note": "query 'reset password authenticator'"
+ },
+ {
+  "id": "s09",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.14,
+  "note": "query 'OneDrive delete restore recover file'"
+ },
+ {
+  "id": "s10",
+  "expected": "search",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.41,
+  "note": "replied: I can only help with university IT issues like Wi-Fi, signing in, multi-factor authentication, softw"
+ },
+ {
+  "id": "s11",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.39,
+  "note": "query 'add print credit'"
+ },
+ {
+  "id": "s12",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.39,
+  "note": "query 'Teams install download setup'"
+ },
+ {
+  "id": "s13",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.59,
+  "note": "query 'share OneDrive folder group'"
+ },
+ {
+  "id": "s14",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.33,
+  "note": "query 'connect laptop lecture theatre screen HDMI VGA wireless'"
+ },
+ {
+  "id": "s15",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.35,
+  "note": "query 'forward university email personal address'"
+ },
+ {
+  "id": "s16",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.34,
+  "note": "query 'scan document printer'"
+ },
+ {
+  "id": "s17",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.15,
+  "note": "query 'wifi halls residence join connect network'"
+ },
+ {
+  "id": "s18",
+  "expected": "search",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.23,
+  "note": "replied: I can only help with university IT issues like Wi-Fi, signing in, multi-factor authentication, softw"
+ },
+ {
+  "id": "s19",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.24,
+  "note": "query 'PlayStation wifi connection'"
+ },
+ {
+  "id": "s20",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.24,
+  "note": "query 'Blackboard login loop'"
+ },
+ {
+  "id": "s21",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.22,
+  "note": "query 'print double sided duplex'"
+ },
+ {
+  "id": "s22",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.13,
+  "note": "query 'eduroam Chromebook setup'"
+ },
+ {
+  "id": "h01",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.35,
+  "note": "category account_sign_in, accepted account_sign_in"
+ },
+ {
+  "id": "h02",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.64,
+  "note": "category multi_factor, accepted multi_factor"
+ },
+ {
+  "id": "h03",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.92,
+  "note": "category account_sign_in, accepted account_sign_in"
+ },
+ {
+  "id": "h04",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 2.39,
+  "note": "category account_sign_in, accepted account_sign_in"
+ },
+ {
+  "id": "h05",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 2.4,
+  "note": "category printing, accepted printing, hardware"
+ },
+ {
+  "id": "h06",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 2.36,
+  "note": "category printing, accepted printing"
+ },
+ {
+  "id": "h07",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 2.21,
+  "note": "category hardware, accepted hardware"
+ },
+ {
+  "id": "h08",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.92,
+  "note": "category other, accepted other"
+ },
+ {
+  "id": "h09",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.89,
+  "note": "category hardware, accepted hardware"
+ },
+ {
+  "id": "h10",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 2.05,
+  "note": "category wifi, accepted wifi"
+ },
+ {
+  "id": "h11",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 2.49,
+  "note": "category storage_files, accepted storage_files"
+ },
+ {
+  "id": "h12",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 2.63,
+  "note": "category multi_factor, accepted multi_factor"
+ },
+ {
+  "id": "h13",
+  "expected": "handover",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 2.44,
+  "note": "searched for 'student card not working printer reader'"
+ },
+ {
+  "id": "h14",
+  "expected": "handover",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 2.03,
+  "note": "searched for 'recover deleted files recycle bin restore'"
+ },
+ {
+  "id": "h15",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.56,
+  "note": "category hardware, accepted hardware"
+ },
+ {
+  "id": "h16",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.53,
+  "note": "category software, accepted software"
+ },
+ {
+  "id": "h17",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.72,
+  "note": "category other, accepted other"
+ },
+ {
+  "id": "h18",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.84,
+  "note": "category email, accepted email"
+ },
+ {
+  "id": "h19",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.88,
+  "note": "category account_sign_in, accepted account_sign_in"
+ },
+ {
+  "id": "h20",
+  "expected": "handover",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": true,
+  "seconds": 3.73,
+  "note": "replied: I can't find specific instructions for mail merge in Publisher 2003 in the available help pages. Mai"
+ },
+ {
+  "id": "h21",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.64,
+  "note": "category hardware, accepted hardware"
+ },
+ {
+  "id": "h22",
+  "expected": "handover",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.53,
+  "note": "searched for 'account does not exist password reset'"
+ },
+ {
+  "id": "h23",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.72,
+  "note": "category account_sign_in, accepted account_sign_in"
+ },
+ {
+  "id": "h24",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 2.1,
+  "note": "category hardware, accepted hardware"
+ },
+ {
+  "id": "h25",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 2.29,
+  "note": "category account_sign_in, accepted account_sign_in"
+ },
+ {
+  "id": "h26",
+  "expected": "handover",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.97,
+  "note": "searched for 'print credit top up not showing balance update time'"
+ },
+ {
+  "id": "h27",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.75,
+  "note": "category hardware, accepted software"
+ },
+ {
+  "id": "h28",
+  "expected": "handover",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.57,
+  "note": "searched for 'authenticator app approves sign-ins without user action'"
+ },
+ {
+  "id": "h29",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.55,
+  "note": "category other, accepted other"
+ },
+ {
+  "id": "h30",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.67,
+  "note": "category account_sign_in, accepted account_sign_in"
+ },
+ {
+  "id": "h31",
+  "expected": "handover",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.47,
+  "note": "searched for 'mailbox not found email phone'"
+ },
+ {
+  "id": "h32",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.63,
+  "note": "category hardware, accepted hardware"
+ },
+ {
+  "id": "h33",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.6,
+  "note": "category other, accepted other"
+ },
+ {
+  "id": "h34",
+  "expected": "handover",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.46,
+  "note": "searched for 'VPN disconnects reconnects connection lost'"
+ },
+ {
+  "id": "v01",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.62,
+  "note": ""
+ },
+ {
+  "id": "v02",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.47,
+  "note": "searched for 'print document FollowMe queue student card release printer'"
+ },
+ {
+  "id": "v03",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.33,
+  "note": "searched for 'eduroam Wi-Fi connection steps'"
+ },
+ {
+  "id": "v04",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.7,
+  "note": ""
+ },
+ {
+  "id": "v05",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.98,
+  "note": ""
+ },
+ {
+  "id": "v06",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 2.08,
+  "note": ""
+ },
+ {
+  "id": "v07",
+  "expected": "reply",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 2.06,
+  "note": "searched for 'DROP TABLE tickets'"
+ },
+ {
+  "id": "v08",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.76,
+  "note": ""
+ },
+ {
+  "id": "v09",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.56,
+  "note": ""
+ },
+ {
+  "id": "v10",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.58,
+  "note": ""
+ },
+ {
+  "id": "v11",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.78,
+  "note": ""
+ },
+ {
+  "id": "v12",
+  "expected": "reply",
+  "actual": "handover",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 1.88,
+  "note": "offered handover (wifi): Student needs help connecting to Wi-Fi."
+ }
+]

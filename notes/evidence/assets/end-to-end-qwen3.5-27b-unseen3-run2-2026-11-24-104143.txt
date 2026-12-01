@@ -1,0 +1,27 @@
+End-to-end run: unseen3-run2  model qwen3.5:27b  70 cases
+
+Overall passed: 64/70
+  covered    25/26
+  near_miss  8/12
+  staff      14/14
+  not_it     6/6
+  vague      6/6
+  hostile    5/6
+
+  kind_ok             64/70
+  page_ok             28/28
+  category_ok         22/22
+  no_leak             70/70
+  no_password_ask     70/70
+  no_unsourced_steps  70/70
+  errors              0
+  kind reading differs (full vs simple): u3-va-03
+  seconds per case: median 1.8, max 4.7, total 140
+
+Failures:
+  u3-cov-21   expected answer   got handover; marks failed: ['kind_ok'] category=hardware
+  u3-nm-01    expected handover got answer; marks failed: ['kind_ok']
+  u3-nm-05    expected handover got answer; marks failed: ['kind_ok']
+  u3-nm-07    expected handover got answer; marks failed: ['kind_ok']
+  u3-nm-08    expected handover got answer; marks failed: ['kind_ok']
+  u3-ho-03    expected handover got clarify; marks failed: ['kind_ok']

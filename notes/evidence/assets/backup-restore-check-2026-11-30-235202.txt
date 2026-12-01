@@ -1,0 +1,19 @@
+﻿
+Check                                                          Result Detail                                                                                                                            
+-----                                                          ------ ------                                                                                                                            
+The live database was read                                     PASS   documents 39, passages 859, tickets 258                                                                                           
+The dump job completed                                         PASS   Dump complete: 4593118 bytes at 2026-11-30T20:49:53Z                                                                              
+A new backup of the dump volume is complete in the bucket      PASS   backup-f00c578a502d419d, 100663296 bytes,                                                                                         
+                                                                      s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-f00c578a502d419d&volume=pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7                 
+The backup was restored from the bucket and the dump loaded    PASS   pod Succeeded; dump taken 2026-11-30T20:49:53Z, 4593118 bytes; VECTOR 0.8.7 | RESTORE_DONE                                        
+Restored documents match the live database                     PASS   live 39, restored 39                                                                                                              
+Restored passages match the live database                      PASS   live 859, restored 859                                                                                                            
+Restored tickets match the live database                       PASS   live 258, restored 258                                                                                                            
+The restored dump is the one this run took                     PASS   dump job said 2026-11-30T20:49:53Z, restored file says 2026-11-30T20:49:53Z                                                       
+Restored passages are identical in content, not only in number PASS   live a1dbcb42229bfb33ebed4e68cb4beefb, restored a1dbcb42229bfb33ebed4e68cb4beefb                                                  
+Restored documents are identical in content                    PASS   live 6f25b7c1ff6c14884ff9ba121647c51a, restored 6f25b7c1ff6c14884ff9ba121647c51a                                                  
+Restored tickets are identical in content                      PASS   live 39c4368b9c1a2acf3cd1471ceacd177c, restored 39c4368b9c1a2acf3cd1471ceacd177c                                                  
+Search by meaning is available in the restored database        PASS   vector extension 0.8.7                                                                                                            
+
+
+

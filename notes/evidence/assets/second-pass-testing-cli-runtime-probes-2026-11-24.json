@@ -1,0 +1,261 @@
+{
+ "cli": {
+  "[] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.36,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "[] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.36,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['--help'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['--help'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.34,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['-h'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.36,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['-h'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['help'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['help'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['list', 'extra'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.36,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['list', 'extra'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.36,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['LIST'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['LIST'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show', 'it-7k3f-q9xd'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show', 'it-7k3f-q9xd'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.36,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show', 'IT-7K3F-Q9XD\\n'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.36,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show', 'IT-7K3F-Q9XD\\n'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.36,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show', 'IT-7K3F-Q9XD\\u202e'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.37,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show', 'IT-7K3F-Q9XD\\u202e'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show', 'IT-0000-0000'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show', 'IT-0000-0000'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show', 'IT-7K3F-Q9XD', 'x'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show', 'IT-7K3F-Q9XD', 'x'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['close', ''] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['close', ''] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.37,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['purge', 'now'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.36,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['purge', 'now'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.35,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show', 'IT-7K3F-Q9XD'] / no DATABASE_URL": {
+   "exit": 1,
+   "seconds": 0.34,
+   "stdout_start": "",
+   "stderr": "DATABASE_URL is not set. Run scripts/Connect-DevDatabase.ps1 first.\r\n",
+   "traceback": false
+  },
+  "['show', 'IT-7K3F-Q9XD'] / unreachable DATABASE_URL": {
+   "exit": 1,
+   "seconds": 5.36,
+   "stdout_start": "",
+   "stderr": "connecting in 'pool-1': connection timeout expired\r\nThe database could not be reached. The database did not answer: pool initialization incomplete after 5 sec\r\n",
+   "traceback": false
+  },
+  "['list'] / no DATABASE_URL": {
+   "exit": 1,
+   "seconds": 0.36,
+   "stdout_start": "",
+   "stderr": "DATABASE_URL is not set. Run scripts/Connect-DevDatabase.ps1 first.\r\n",
+   "traceback": false
+  },
+  "['list'] / unreachable DATABASE_URL": {
+   "exit": 1,
+   "seconds": 5.39,
+   "stdout_start": "",
+   "stderr": "connecting in 'pool-1': connection timeout expired\r\nThe database could not be reached. The database did not answer: pool initialization incomplete after 5 sec\r\n",
+   "traceback": false
+  },
+  "['\\x1b[2J'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.39,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['\\x1b[2J'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.37,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show', 'ＩＴ-7K3F-Q9XD'] / no DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.4,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  },
+  "['show', 'ＩＴ-7K3F-Q9XD'] / unreachable DATABASE_URL": {
+   "exit": 2,
+   "seconds": 0.36,
+   "stdout_start": "What IT staff use to read and close tickets, from a command ",
+   "stderr": "",
+   "traceback": false
+  }
+ },
+ "runtime": {
+  "exit": 0,
+  "stdout": "{\"python\": \"3.11.9\", \"policy_before\": \"WindowsProactorEventLoopPolicy\", \"loop_inside_run\": \"_WindowsSelectorEventLoop\", \"policy_after\": \"WindowsProactorEventLoopPolicy\", \"loop_of_asyncio_run_after\": \"ProactorEventLoop\", \"playwright_after\": \"ok\"}",
+  "stderr": ""
+ }
+}

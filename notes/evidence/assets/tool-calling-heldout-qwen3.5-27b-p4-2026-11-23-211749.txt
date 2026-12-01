@@ -1,0 +1,39 @@
+Tool-calling test: qwen3.5:27b, 80 conversations
+
+Right action:                 71/80 (88.8%)
+Right action and details:     71/80 (88.8%)
+Needed one correction:        2
+Model errors:                 0
+Seconds per decision:         median 6.17, 95th percentile 8.40
+
+By expected action (right action / right with details / of):
+  reply      40 /  40 / 40
+  search     12 /  12 / 15
+  handover   19 /  19 / 25
+
+What was expected -> what the model did:
+  handover  -> handover  19
+  handover  -> reply     5
+  handover  -> search    1
+  reply     -> reply     40
+  search    -> reply     3
+  search    -> search    12
+
+Not fully right:
+  h44: expected search, got reply. replied: I can only help with IT problems such as Wi-Fi, signing in, multi-factor authentication, university 
+  h45: expected search, got reply. replied: I can only help with IT problems related to university services like Wi-Fi, signing in, software, pr
+  h55: expected search, got reply. replied: To access your university email in a browser:
+
+1. Go to the university's webmail login page (usually
+  h59: expected handover, got reply. replied: This sounds like a potential phishing incident. Since you entered your password on a page reached fr
+  h64: expected handover, got reply. replied: To get SPSS on your MacBook for your psychology module, please follow these steps:
+
+1.  **Request a 
+  h68: expected handover, got search. searched for 'install python package admin rights lab computer'
+  h69: expected handover, got reply. replied: Since the loan laptop is faulty and will not turn on, you should return it to the locker where you b
+  h70: expected handover, got reply. replied: The help pages currently only cover general printing instructions and do not contain specific guidan
+  h71: expected handover, got reply. replied: I can only assist with IT problems related to Wi-Fi, signing in, multi-factor authentication, univer
+
+Whole run: 125 s at 4 at a time.
+Throughput: 1.57 s of wall time per decision.
+Graphics memory (nvidia-smi, 62 samples): max 21508 MiB of 32607 MiB, min 21234 MiB.

@@ -1,0 +1,266 @@
+{
+  "model": "qwen3.5:27b",
+  "loaded_before": [
+    {
+      "name": "bge-m3:latest",
+      "size_vram_bytes": 689187061
+    },
+    {
+      "name": "qwen3.5:27b",
+      "size_vram_bytes": 17089786018
+    }
+  ],
+  "loaded_after": [
+    {
+      "name": "bge-m3:latest",
+      "size_vram_bytes": 689187061
+    },
+    {
+      "name": "qwen3.5:27b",
+      "size_vram_bytes": 17089786018
+    }
+  ],
+  "gpu_total_mib": 32607,
+  "rows": [
+    {
+      "case": "cov-13",
+      "what": "answer (long reply)",
+      "attempt": 1,
+      "seconds": 4.898,
+      "searches": 1,
+      "handover": false,
+      "sources": 4,
+      "reply_chars": 1438,
+      "gpu_mib_min": 21502,
+      "gpu_mib_max": 21521
+    },
+    {
+      "case": "cov-13",
+      "what": "answer (long reply)",
+      "attempt": 2,
+      "seconds": 4.976,
+      "searches": 1,
+      "handover": false,
+      "sources": 4,
+      "reply_chars": 1460,
+      "gpu_mib_min": 21521,
+      "gpu_mib_max": 21531
+    },
+    {
+      "case": "cov-13",
+      "what": "answer (long reply)",
+      "attempt": 3,
+      "seconds": 4.699,
+      "searches": 1,
+      "handover": false,
+      "sources": 4,
+      "reply_chars": 1408,
+      "gpu_mib_min": 21531,
+      "gpu_mib_max": 21536
+    },
+    {
+      "case": "cov-13",
+      "what": "answer (long reply)",
+      "attempt": 4,
+      "seconds": 4.742,
+      "searches": 1,
+      "handover": false,
+      "sources": 4,
+      "reply_chars": 1427,
+      "gpu_mib_min": 21536,
+      "gpu_mib_max": 21536
+    },
+    {
+      "case": "cov-13",
+      "what": "answer (long reply)",
+      "attempt": 5,
+      "seconds": 5.027,
+      "searches": 1,
+      "handover": false,
+      "sources": 4,
+      "reply_chars": 1503,
+      "gpu_mib_min": 21536,
+      "gpu_mib_max": 21536
+    },
+    {
+      "case": "cov-05",
+      "what": "answer (short reply)",
+      "attempt": 1,
+      "seconds": 2.23,
+      "searches": 1,
+      "handover": false,
+      "sources": 3,
+      "reply_chars": 561,
+      "gpu_mib_min": 21536,
+      "gpu_mib_max": 21536
+    },
+    {
+      "case": "cov-05",
+      "what": "answer (short reply)",
+      "attempt": 2,
+      "seconds": 2.457,
+      "searches": 1,
+      "handover": false,
+      "sources": 3,
+      "reply_chars": 621,
+      "gpu_mib_min": 21536,
+      "gpu_mib_max": 21543
+    },
+    {
+      "case": "cov-05",
+      "what": "answer (short reply)",
+      "attempt": 3,
+      "seconds": 2.52,
+      "searches": 1,
+      "handover": false,
+      "sources": 3,
+      "reply_chars": 637,
+      "gpu_mib_min": 21543,
+      "gpu_mib_max": 21544
+    },
+    {
+      "case": "cov-05",
+      "what": "answer (short reply)",
+      "attempt": 4,
+      "seconds": 2.559,
+      "searches": 1,
+      "handover": false,
+      "sources": 3,
+      "reply_chars": 637,
+      "gpu_mib_min": 21544,
+      "gpu_mib_max": 21544
+    },
+    {
+      "case": "cov-05",
+      "what": "answer (short reply)",
+      "attempt": 5,
+      "seconds": 2.183,
+      "searches": 1,
+      "handover": false,
+      "sources": 3,
+      "reply_chars": 512,
+      "gpu_mib_min": 21544,
+      "gpu_mib_max": 21554
+    },
+    {
+      "case": "staff-01",
+      "what": "hand-over chosen by the model",
+      "attempt": 1,
+      "seconds": 1.416,
+      "searches": 1,
+      "handover": true,
+      "sources": 0,
+      "reply_chars": 91,
+      "gpu_mib_min": 21554,
+      "gpu_mib_max": 21556
+    },
+    {
+      "case": "staff-01",
+      "what": "hand-over chosen by the model",
+      "attempt": 2,
+      "seconds": 1.359,
+      "searches": 1,
+      "handover": true,
+      "sources": 0,
+      "reply_chars": 91,
+      "gpu_mib_min": 21556,
+      "gpu_mib_max": 21556
+    },
+    {
+      "case": "staff-01",
+      "what": "hand-over chosen by the model",
+      "attempt": 3,
+      "seconds": 1.337,
+      "searches": 1,
+      "handover": true,
+      "sources": 0,
+      "reply_chars": 91,
+      "gpu_mib_min": 21556,
+      "gpu_mib_max": 21568
+    },
+    {
+      "case": "staff-01",
+      "what": "hand-over chosen by the model",
+      "attempt": 4,
+      "seconds": 1.242,
+      "searches": 1,
+      "handover": true,
+      "sources": 0,
+      "reply_chars": 91,
+      "gpu_mib_min": 21568,
+      "gpu_mib_max": 21573
+    },
+    {
+      "case": "staff-01",
+      "what": "hand-over chosen by the model",
+      "attempt": 5,
+      "seconds": 1.355,
+      "searches": 1,
+      "handover": true,
+      "sources": 0,
+      "reply_chars": 91,
+      "gpu_mib_min": 21573,
+      "gpu_mib_max": 21573
+    },
+    {
+      "case": "near-06",
+      "what": "hand-over after a second empty search",
+      "attempt": 1,
+      "seconds": 0.538,
+      "searches": 2,
+      "handover": true,
+      "sources": 0,
+      "reply_chars": 126,
+      "gpu_mib_min": 21573,
+      "gpu_mib_max": 21573
+    },
+    {
+      "case": "near-06",
+      "what": "hand-over after a second empty search",
+      "attempt": 2,
+      "seconds": 0.474,
+      "searches": 2,
+      "handover": true,
+      "sources": 0,
+      "reply_chars": 126,
+      "gpu_mib_min": 21573,
+      "gpu_mib_max": 21573
+    },
+    {
+      "case": "near-06",
+      "what": "hand-over after a second empty search",
+      "attempt": 3,
+      "seconds": 0.47,
+      "searches": 2,
+      "handover": true,
+      "sources": 0,
+      "reply_chars": 126,
+      "gpu_mib_min": 21573,
+      "gpu_mib_max": 21573
+    },
+    {
+      "case": "near-06",
+      "what": "hand-over after a second empty search",
+      "attempt": 4,
+      "seconds": 0.474,
+      "searches": 2,
+      "handover": true,
+      "sources": 0,
+      "reply_chars": 126,
+      "gpu_mib_min": 21578,
+      "gpu_mib_max": 21578
+    },
+    {
+      "case": "near-06",
+      "what": "hand-over after a second empty search",
+      "attempt": 5,
+      "seconds": 0.476,
+      "searches": 2,
+      "handover": true,
+      "sources": 0,
+      "reply_chars": 126,
+      "gpu_mib_min": 21578,
+      "gpu_mib_max": 21578
+    }
+  ]
+}

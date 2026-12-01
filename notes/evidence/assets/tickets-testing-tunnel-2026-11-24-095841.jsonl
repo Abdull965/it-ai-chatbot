@@ -1,0 +1,2 @@
+{"label": "tunnel-stopped", "tickets": [{"status": 503, "seconds": 5.02, "body": {"code": "unavailable", "message": "The IT help assistant is not available at the moment. Please try again in a minute."}, "retry_after": "30", "cache_control": "no-store"}], "readyz": [{"status": 503, "seconds": 5.02}]}
+{"label": "tunnel-back", "tickets": [{"status": 201, "seconds": 0.01, "body": {"reference": "IT-UYB2-UMKJ"}, "retry_after": null, "cache_control": "no-store"}], "readyz": [{"status": 200, "seconds": 0.01}]}

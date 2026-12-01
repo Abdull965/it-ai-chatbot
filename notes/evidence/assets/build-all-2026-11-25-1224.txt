@@ -1,0 +1,76 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261125122441
+Username: DESKTOP-K92PP5L\User
+RunAs User: DESKTOP-K92PP5L\User
+Configuration Name: 
+Machine: DESKTOP-K92PP5L (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command $__script = $env:SHELL_LAUNCHER_SCRIPT; $env:SHELL_LAUNCHER_SCRIPT = $null; Invoke-Expression -Command $__script
+Process ID: 32564
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+########## High availability for them
+
+
+
+########## Form the Kubernetes cluster
+
+=== k3s-1: first  ===
+
+
+
+
+=== k3s-2: join 10.50.0.11 ===
+
+
+
+
+=== k3s-3: join 10.50.0.11 ===
+
+
+
+
+Cluster credentials saved to C:\Users\User\.kube\eam-cluster.yaml
+
+
+
+########## Load balancer (MetalLB)
+
+
+
+
+
+
+########## Certificates (cert-manager)
+
+
+
+
+CA certificate saved to C:\Users\User\.eam\eam-ca.crt
+
+########## Replicated storage (Longhorn)
+
+
+
+PS>TerminatingError(): "Longhorn install failed (exit code 1)."
+>> TerminatingError(): "Longhorn install failed (exit code 1)."
+>> TerminatingError(): "Longhorn install failed (exit code 1)."
+
+Step                        Seconds
+----                        -------
+High availability for them        7
+Form the Kubernetes cluster     109
+Load balancer (MetalLB)          43
+Certificates (cert-manager)      28
+**********************
+Windows PowerShell transcript end
+End time: 20261125122751
+**********************

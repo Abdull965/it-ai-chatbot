@@ -1,0 +1,13 @@
+﻿[WEB] ALLOWED (exit 0) :: alter own password (rolled back) :: BEGIN | ALTER ROLE | ROLLBACK
+[WEB] ALLOWED (exit 0) :: alter own role setting (rolled back) :: BEGIN | ALTER ROLE | ROLLBACK
+[WEB] BLOCKED (exit 3) :: alter own role nologin (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied to alter role | DETAIL:  Only roles with the CREATEROLE attribute and the ADMIN option on role "chat_web" may alter this role. | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: alter own connection limit (rolled back) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied to alter role | DETAIL:  Only roles with the CREATEROLE attribute and the ADMIN option on role "chat_web" may alter this role. | command terminated with exit code 3
+[WEB] ALLOWED (exit 0) :: vacuum full tickets :: VACUUM | psql:<stdin>:1: WARNING:  permission denied to vacuum "tickets", skipping it
+[WEB] ALLOWED (exit 0) :: analyze tickets :: psql:<stdin>:1: WARNING:  permission denied to analyze "tickets", skipping it | ANALYZE
+[WEB] ALLOWED (exit 0) :: other chat_web sessions it could cancel/terminate (counted, not signalled) :: 3
+[WEB] ALLOWED (exit 0) :: connect to postgres database :: postgres
+[WEB] ALLOWED (exit 0) :: temp table in postgres database :: CREATE TABLE | INSERT 0 1 | 1
+[WEB] BLOCKED (exit 3) :: create table in postgres database public schema :: psql:<stdin>:1: ERROR:  permission denied for schema public | LINE 1: create table tester_x (n int) |                      ^ | command terminated with exit code 3
+[WEB] ALLOWED (exit 0) :: connect to template1 :: template1
+[WEB] BLOCKED (exit 2) :: connect without TLS is refused :: psql: error: connection to server at "chatbot-db-rw.chatbot" (10.43.235.226), port 5432 failed: FATAL:  pg_hba.conf rejects connection for host "10.42.1.251", user "chat_web", database "chatbot", no encryption | command terminated with exit code 2
+[WEB] BLOCKED (exit 3) :: read pg_authid :: psql:<stdin>:1: ERROR:  permission denied for table pg_authid | command terminated with exit code 3

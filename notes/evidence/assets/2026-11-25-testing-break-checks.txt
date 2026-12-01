@@ -1,0 +1,10 @@
+﻿13:07:02 10.50.0.30:3260 reachable from PC: False
+13:07:05 10.50.0.30:22 reachable from PC: True
+--- Invoke-NodeFailover.ps1 -Node pve-2 (no -Yes)
+exit=1
+This cuts the power to pve-2. Run again with -Yes if that is what you want.
+At E:\Project\infra\proxmox\tests\Invoke-NodeFailover.ps1:21 char:18
+--- -Node pve-4 -Yes
+exit=1
+E:\Project\infra\proxmox\tests\Invoke-NodeFailover.ps1 : Cannot validate argument on parameter 'Node'. The argument 
+"pve-4" does not belong to the set "pve-1,pve-2,pve-3" specified by the ValidateSet attribute. Supply an argument that 

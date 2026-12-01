@@ -1,0 +1,53 @@
+INFO:     127.0.0.1:50476 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52238 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60601 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60602 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60601 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60602 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60894 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60895 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60601 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60602 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60894 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60895 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64739 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64741 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64740 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64742 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54667 - "POST /api/chat HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54665 - "POST /api/chat HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54675 - "POST /api/chat HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54674 - "POST /api/chat HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54677 - "POST /api/chat HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54680 - "POST /api/chat HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54678 - "POST /api/chat HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:54683 - "POST /api/chat HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:60894 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60895 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64739 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64740 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64741 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64742 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54663 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54668 - "POST /api/chat HTTP/1.1" 200 OK

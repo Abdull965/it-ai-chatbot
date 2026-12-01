@@ -1,0 +1,13 @@
+﻿2026-11-25 12:54:18 host free memory 8.12 GB of 61.61 GB
+NAME    STATUS   ROLES                AGE   VERSION
+k3s-1   Ready    control-plane,etcd   29m   v1.37.2+k3s1
+k3s-2   Ready    control-plane,etcd   28m   v1.37.2+k3s1
+k3s-3   Ready    control-plane,etcd   27m   v1.37.2+k3s1
+NAME                                       STATE      ROBUST    NODE
+pvc-4e81bf03-296a-446d-aa3e-99f063e8234b   attached   healthy   k3s-3
+pvc-54172fdd-78ad-49c4-a4d4-2929f8f30051   attached   healthy   k3s-3
+pvc-83c9ce98-b17f-44b0-b40b-1ceda90ea404   attached   healthy   k3s-1
+pvc-a43943b2-ec75-4662-b790-cf4690cf548c   attached   healthy   k3s-1
+pvc-d17667e9-1dc8-4afd-825b-a1e3c0037af6   attached   healthy   k3s-2
+pvc-ed2f5729-d30a-45e5-ae0a-be37b2429597   attached   healthy   k3s-2
+pods total: 59

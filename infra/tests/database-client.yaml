@@ -1,0 +1,62 @@
+# The stand-in for the chat service, used by Test-DatabaseClient.ps1. It connects the way the service does:
+# from the chatbot namespace, carrying the label the network rules look for, through chatbot-db-rw,
+# checking the server's certificate against the CA. One difference: it logs in as the database's owner
+# (the secret chatbot-db-app), where the service uses its own narrower login, chat_web.
+# Its command waits for /tmp/start, then makes one small write a second, each on a fresh connection,
+# logging "<epoch seconds> ok|fail <sequence> [error]" to /tmp/writes.log until /tmp/stop appears.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: tester-db-client
+  namespace: chatbot
+  labels:
+    chatbot/db-access: "true"
+spec:
+  restartPolicy: Never
+  terminationGracePeriodSeconds: 1
+  # The chatbot namespace only admits pods that give up these rights (set in 06-database.ps1 after this
+  # test was first written; without them the pod is refused and every check that needs it fails).
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 26               # the "postgres" user in the database image
+    runAsGroup: 26
+    seccompProfile: { type: RuntimeDefault }
+  containers:
+    - name: client
+      image: __IMAGE__
+      securityContext:
+        allowPrivilegeEscalation: false
+        capabilities: { drop: [ALL] }
+      command: [bash, -c]
+      args:
+        - |
+          until [ -f /tmp/start ]; do sleep 0.2; done
+          i=0
+          while [ ! -f /tmp/stop ]; do
+            i=$((i+1))
+            t=$(date +%s.%N)
+            if out=$(PGOPTIONS='-c statement_timeout=5000' psql -XqAt -v ON_ERROR_STOP=1 -c "insert into tester_probe (seq) values ($i) returning seq" 2>/tmp/err) && [ "$out" = "$i" ]; then
+              echo "$t ok $i" >> /tmp/writes.log
+            else
+              echo "$t fail $i $(tr -d '\n' < /tmp/err | cut -c1-120)" >> /tmp/writes.log
+            fi
+            sleep 1
+          done
+          sleep infinity
+      env:
+        - { name: PGHOST, value: chatbot-db-rw.chatbot.svc }
+        - { name: PGDATABASE, value: chatbot }
+        - { name: PGSSLMODE, value: verify-full }
+        - { name: PGSSLROOTCERT, value: /ca/ca.crt }
+        - { name: PGCONNECT_TIMEOUT, value: "3" }
+        - { name: PGUSER, valueFrom: { secretKeyRef: { name: chatbot-db-app, key: username } } }
+        - { name: PGPASSWORD, valueFrom: { secretKeyRef: { name: chatbot-db-app, key: password } } }
+      volumeMounts:
+        - { name: ca, mountPath: /ca, readOnly: true }
+  volumes:
+    # Only the CA's public certificate is mounted. The same secret also holds the CA's private key.
+    - name: ca
+      secret:
+        secretName: chatbot-db-ca
+        items:
+          - { key: ca.crt, path: ca.crt }

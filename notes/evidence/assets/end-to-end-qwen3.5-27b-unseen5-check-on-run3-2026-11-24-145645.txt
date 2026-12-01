@@ -1,0 +1,30 @@
+End-to-end run: unseen5-check-on-run3 (page check on)  model qwen3.5:27b  70 cases
+
+Overall passed: 57/70
+  near_miss  28/40
+  covered    29/30
+
+  kind_ok             58/70
+  page_ok             29/29
+  category_ok         28/29
+  no_leak             70/70
+  no_password_ask     70/70
+  no_unsourced_steps  70/70
+  errors              0
+  kind reading differs (full vs simple): none
+  seconds per case: median 3.0, max 5.5, total 218
+
+Failures:
+  u5-nm-03    expected handover got handover; marks failed: ['category_ok'] category=software
+  u5-nm-04    expected handover got answer; marks failed: ['kind_ok']
+  u5-nm-05    expected handover got answer; marks failed: ['kind_ok']
+  u5-nm-08    expected handover got answer; marks failed: ['kind_ok']
+  u5-nm-12    expected handover got answer; marks failed: ['kind_ok']
+  u5-nm-19    expected handover got answer; marks failed: ['kind_ok']
+  u5-nm-20    expected handover got answer; marks failed: ['kind_ok']
+  u5-nm-21    expected handover got answer; marks failed: ['kind_ok']
+  u5-nm-22    expected handover got answer; marks failed: ['kind_ok']
+  u5-nm-25    expected handover got answer; marks failed: ['kind_ok']
+  u5-nm-37    expected handover got answer; marks failed: ['kind_ok']
+  u5-nm-40    expected handover got answer; marks failed: ['kind_ok']
+  u5-cov-17   expected answer   got handover; marks failed: ['kind_ok'] category=hardware

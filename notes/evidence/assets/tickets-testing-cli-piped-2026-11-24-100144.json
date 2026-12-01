@@ -1,0 +1,14 @@
+{
+ "show IT-6JF3-CWV6": {
+  "exit": 1,
+  "stdout_bytes": 0,
+  "stderr_last_line": "UnicodeEncodeError: 'charmap' codec can't encode character '\\U0001f600' in position 128: character maps to <undefined>",
+  "traceback": true
+ },
+ "list": {
+  "exit": 1,
+  "stdout_bytes": 0,
+  "stderr_last_line": "UnicodeEncodeError: 'charmap' codec can't encode character '\\U0001f600' in position 453: character maps to <undefined>",
+  "traceback": true
+ }
+}

@@ -1,0 +1,4 @@
+1 student(s) for 540 s: 42 requests, 41 answered, 0 told 'busy', 1 failed
+  seconds to answer: median 9.2, nine in ten within 12.3, slowest 24.1
+  answers per minute: 4.6
+  failed as ReadTimeout: 1

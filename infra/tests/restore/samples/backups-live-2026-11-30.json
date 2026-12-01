@@ -1,0 +1,897 @@
+﻿{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T21:07:02Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 2,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7"
+                },
+                "name": "backup-1379962ef63e45db",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7-ba47310a",
+                        "uid": "4074141b-30df-4cf3-b5c9-67080cfafd23"
+                    }
+                ],
+                "resourceVersion": "17898",
+                "uid": "84698e71-d718-4bff-a510-2bcad251cf4e"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-000622-vnnj4\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-000622\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-29T21:06:54Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "offsite--2a9b606e-7934-4b05-9deb-6e74e3394ff4",
+                "syncRequestedAt": "2026-11-29T21:07:42Z"
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-29T21:07:36Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-000622-vnnj4\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-000622\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-29T21:06:54Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-29T21:07:44Z",
+                "messages": null,
+                "newlyUploadDataSize": "72431880",
+                "ownerID": "k3s-3",
+                "progress": 100,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "tcp://10.42.2.9:10143",
+                "size": "90177536",
+                "snapshotCreatedAt": "2026-11-29T21:07:07Z",
+                "snapshotName": "offsite--2a9b606e-7934-4b05-9deb-6e74e3394ff4",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-1379962ef63e45db\u0026volume=pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T21:07:07Z",
+                "volumeName": "pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7",
+                "volumeSize": "1073741824"
+            }
+        },
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T20:56:44Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 1,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01"
+                },
+                "name": "backup-1b8b81d087e942e6",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01-cdd35990",
+                        "uid": "c6c3a660-6150-499f-899d-5b15cd1c49a7"
+                    }
+                ],
+                "resourceVersion": "11519",
+                "uid": "e0f77610-1e7a-4715-a02f-f718726d99a3"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "",
+                "syncRequestedAt": null
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-29T09:01:57Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-f045bb03-ecfa-4626-8ef9-218664723f01\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-120101-q4pfz\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-120101\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-29T09:01:23Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-29T20:56:44Z",
+                "messages": null,
+                "newlyUploadDataSize": "11248046",
+                "ownerID": "k3s-3",
+                "progress": 0,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "",
+                "size": "100663296",
+                "snapshotCreatedAt": "2026-11-29T09:01:46Z",
+                "snapshotName": "offsite--a14b8eb2-1d06-4b36-895a-2374a88a8e46",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-1b8b81d087e942e6\u0026volume=pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T08:17:24Z",
+                "volumeName": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeSize": "1073741824"
+            }
+        },
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T20:56:48Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 1,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01"
+                },
+                "name": "backup-2d241c13dcd343c2",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01-cdd35990",
+                        "uid": "c6c3a660-6150-499f-899d-5b15cd1c49a7"
+                    }
+                ],
+                "resourceVersion": "11557",
+                "uid": "aa16354a-746a-4de3-aeda-9b47303aae9e"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "",
+                "syncRequestedAt": null
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-29T08:23:24Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-f045bb03-ecfa-4626-8ef9-218664723f01\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-112239-fnf2q\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-112239\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-29T08:23:01Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-29T20:56:48Z",
+                "messages": null,
+                "newlyUploadDataSize": "6975803",
+                "ownerID": "k3s-2",
+                "progress": 0,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "",
+                "size": "98566144",
+                "snapshotCreatedAt": "2026-11-29T08:23:13Z",
+                "snapshotName": "offsite--04124e5d-dd4c-4413-a84b-7343f5e7f31b",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-2d241c13dcd343c2\u0026volume=pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T08:17:24Z",
+                "volumeName": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeSize": "1073741824"
+            }
+        },
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T20:56:51Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 1,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01"
+                },
+                "name": "backup-37e792425c684451",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01-cdd35990",
+                        "uid": "c6c3a660-6150-499f-899d-5b15cd1c49a7"
+                    }
+                ],
+                "resourceVersion": "11588",
+                "uid": "b160699b-e69e-48c1-99c4-41957d01139f"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "",
+                "syncRequestedAt": null
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-29T08:20:46Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-f045bb03-ecfa-4626-8ef9-218664723f01\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-111952-qncfl\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-111952\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-29T08:20:15Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-29T20:56:51Z",
+                "messages": null,
+                "newlyUploadDataSize": "13271492",
+                "ownerID": "k3s-3",
+                "progress": 0,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "",
+                "size": "92274688",
+                "snapshotCreatedAt": "2026-11-29T08:20:33Z",
+                "snapshotName": "offsite--d9ea5be3-9894-4ab5-9e5a-728ff929c87b",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-37e792425c684451\u0026volume=pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T08:17:24Z",
+                "volumeName": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeSize": "1073741824"
+            }
+        },
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T20:56:52Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 1,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01"
+                },
+                "name": "backup-6de4b5c08ea44a7a",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01-cdd35990",
+                        "uid": "c6c3a660-6150-499f-899d-5b15cd1c49a7"
+                    }
+                ],
+                "resourceVersion": "11601",
+                "uid": "d4a6cfa5-7fdb-4540-8c58-a94a6cabd25c"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "",
+                "syncRequestedAt": null
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-29T09:11:58Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-f045bb03-ecfa-4626-8ef9-218664723f01\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-121107-8lwv4\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-121107\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-29T09:11:30Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-29T20:56:52Z",
+                "messages": null,
+                "newlyUploadDataSize": "6979829",
+                "ownerID": "k3s-3",
+                "progress": 0,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "",
+                "size": "100663296",
+                "snapshotCreatedAt": "2026-11-29T09:11:47Z",
+                "snapshotName": "offsite--bc25ba39-edbd-4926-8da3-a5d7219a6f5a",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-6de4b5c08ea44a7a\u0026volume=pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T08:17:24Z",
+                "volumeName": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeSize": "1073741824"
+            }
+        },
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T20:56:54Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 1,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01"
+                },
+                "name": "backup-7980dc7ae91841b4",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01-cdd35990",
+                        "uid": "c6c3a660-6150-499f-899d-5b15cd1c49a7"
+                    }
+                ],
+                "resourceVersion": "11652",
+                "uid": "9ec8ea3a-e69c-44bb-a9fc-db959d3d39b5"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "",
+                "syncRequestedAt": null
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-29T09:35:20Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-f045bb03-ecfa-4626-8ef9-218664723f01\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-123437-cl4vm\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-123437\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-29T09:34:59Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-29T20:56:54Z",
+                "messages": null,
+                "newlyUploadDataSize": "9077000",
+                "ownerID": "k3s-2",
+                "progress": 0,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "",
+                "size": "100663296",
+                "snapshotCreatedAt": "2026-11-29T09:35:06Z",
+                "snapshotName": "offsite--6a3777ca-2760-4a7f-9bd2-699d49ca8b94",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-7980dc7ae91841b4\u0026volume=pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T08:17:24Z",
+                "volumeName": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeSize": "1073741824"
+            }
+        },
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T20:56:50Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 4,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01"
+                },
+                "name": "backup-7c2f6ec377cc4b9e",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01-cdd35990",
+                        "uid": "c6c3a660-6150-499f-899d-5b15cd1c49a7"
+                    }
+                ],
+                "resourceVersion": "11745",
+                "uid": "a62f58db-a0b4-4e75-ab45-09f3832843da"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "",
+                "syncRequestedAt": "2026-11-29T20:56:57Z"
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-29T19:49:32Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-f045bb03-ecfa-4626-8ef9-218664723f01\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-224839-54txc\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-224839\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-29T19:49:01Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-29T20:56:57Z",
+                "messages": null,
+                "newlyUploadDataSize": "11112656",
+                "ownerID": "k3s-2",
+                "progress": 0,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "",
+                "size": "104857600",
+                "snapshotCreatedAt": "2026-11-29T19:49:18Z",
+                "snapshotName": "offsite--6f49bbde-63f5-49a9-85ab-e99ce9000de7",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-7c2f6ec377cc4b9e\u0026volume=pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T08:17:24Z",
+                "volumeName": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeSize": "1073741824"
+            }
+        },
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T20:56:45Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 1,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01"
+                },
+                "name": "backup-a2e001dcaa1b49a4",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01-cdd35990",
+                        "uid": "c6c3a660-6150-499f-899d-5b15cd1c49a7"
+                    }
+                ],
+                "resourceVersion": "11528",
+                "uid": "82addada-316d-486d-984a-e61b8a9add37"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "",
+                "syncRequestedAt": null
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-29T08:58:44Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-f045bb03-ecfa-4626-8ef9-218664723f01\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-115805-jjvzs\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-115805\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-29T08:58:27Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-29T20:56:45Z",
+                "messages": null,
+                "newlyUploadDataSize": "9011390",
+                "ownerID": "k3s-2",
+                "progress": 0,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "",
+                "size": "100663296",
+                "snapshotCreatedAt": "2026-11-29T08:58:34Z",
+                "snapshotName": "offsite--bee87fa7-8165-4ec9-985d-840efddd648e",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-a2e001dcaa1b49a4\u0026volume=pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T08:17:24Z",
+                "volumeName": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeSize": "1073741824"
+            }
+        },
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-30T20:47:39Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 2,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7"
+                },
+                "name": "backup-b1382cd5cbc54acc",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7-ba47310a",
+                        "uid": "4074141b-30df-4cf3-b5c9-67080cfafd23"
+                    }
+                ],
+                "resourceVersion": "22824",
+                "uid": "5b8c3fff-9d8f-49bd-8f9b-f2d1d139e9e1"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"database-dump-29933490-gp22p\",\"podStatus\":\"Pending\",\"workloadName\":\"database-dump-29933490\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "offsite--824f75de-470e-4065-b50d-b039f75bcf42",
+                "syncRequestedAt": "2026-11-30T20:47:49Z"
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-30T20:47:44Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"database-dump-29933490-gp22p\",\"podStatus\":\"Pending\",\"workloadName\":\"database-dump-29933490\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-30T20:47:51Z",
+                "messages": null,
+                "newlyUploadDataSize": "0",
+                "ownerID": "k3s-3",
+                "progress": 100,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "tcp://10.42.0.61:10000",
+                "size": "90177536",
+                "snapshotCreatedAt": "2026-11-30T20:47:39Z",
+                "snapshotName": "offsite--824f75de-470e-4065-b50d-b039f75bcf42",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-b1382cd5cbc54acc\u0026volume=pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T21:07:07Z",
+                "volumeName": "pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7",
+                "volumeSize": "1073741824"
+            }
+        },
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T20:56:46Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 1,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01"
+                },
+                "name": "backup-b44c4f2bde6a49da",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01-cdd35990",
+                        "uid": "c6c3a660-6150-499f-899d-5b15cd1c49a7"
+                    }
+                ],
+                "resourceVersion": "11537",
+                "uid": "a0dbe82c-ee2e-4875-8827-977a16389b68"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "",
+                "syncRequestedAt": null
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-29T19:13:29Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-f045bb03-ecfa-4626-8ef9-218664723f01\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-221233-dp2lc\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-221233\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-29T19:12:57Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-29T20:56:46Z",
+                "messages": null,
+                "newlyUploadDataSize": "10875086",
+                "ownerID": "k3s-2",
+                "progress": 0,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "",
+                "size": "104857600",
+                "snapshotCreatedAt": "2026-11-29T19:13:15Z",
+                "snapshotName": "offsite--296098a0-da6b-4b12-a4d1-f59ccdcc37bc",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-b44c4f2bde6a49da\u0026volume=pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T08:17:24Z",
+                "volumeName": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeSize": "1073741824"
+            }
+        },
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T20:56:49Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 1,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01"
+                },
+                "name": "backup-c6b2247644fa48c0",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01-cdd35990",
+                        "uid": "c6c3a660-6150-499f-899d-5b15cd1c49a7"
+                    }
+                ],
+                "resourceVersion": "11566",
+                "uid": "37ed2a1e-924c-44a6-b618-c17f8dc62495"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "",
+                "syncRequestedAt": null
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-29T08:43:24Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-f045bb03-ecfa-4626-8ef9-218664723f01\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-114232-lkhwg\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-114232\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-29T08:42:55Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-29T20:56:49Z",
+                "messages": null,
+                "newlyUploadDataSize": "9015556",
+                "ownerID": "k3s-3",
+                "progress": 0,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "",
+                "size": "100663296",
+                "snapshotCreatedAt": "2026-11-29T08:43:12Z",
+                "snapshotName": "offsite--285dffb6-ab1d-4cd9-9e64-0e6093420383",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-c6b2247644fa48c0\u0026volume=pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T08:17:24Z",
+                "volumeName": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeSize": "1073741824"
+            }
+        },
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T20:56:47Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 1,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01"
+                },
+                "name": "backup-c93be3ca7b724a2b",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01-cdd35990",
+                        "uid": "c6c3a660-6150-499f-899d-5b15cd1c49a7"
+                    }
+                ],
+                "resourceVersion": "11546",
+                "uid": "d76f1147-96b0-4f59-b641-d7aa15c09bba"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "",
+                "syncRequestedAt": null
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-29T08:27:31Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-f045bb03-ecfa-4626-8ef9-218664723f01\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-112626-whmfx\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-112626\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-29T08:26:48Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-29T20:56:47Z",
+                "messages": null,
+                "newlyUploadDataSize": "6914288",
+                "ownerID": "k3s-2",
+                "progress": 0,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "",
+                "size": "98566144",
+                "snapshotCreatedAt": "2026-11-29T08:27:20Z",
+                "snapshotName": "offsite--dc823293-c00d-4dd3-bfd5-b5c12312ad1d",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-c93be3ca7b724a2b\u0026volume=pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T08:17:24Z",
+                "volumeName": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeSize": "1073741824"
+            }
+        },
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T20:56:43Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 1,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01"
+                },
+                "name": "backup-eed14e8fc6094891",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01-cdd35990",
+                        "uid": "c6c3a660-6150-499f-899d-5b15cd1c49a7"
+                    }
+                ],
+                "resourceVersion": "11493",
+                "uid": "c48177c2-edfd-43c7-aea2-c43d0ca1df40"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "",
+                "syncRequestedAt": null
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-29T08:17:51Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-f045bb03-ecfa-4626-8ef9-218664723f01\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-111206-dk7f2\",\"podStatus\":\"Failed\",\"workloadName\":\"dump-test-111206\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-29T08:17:07Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-29T20:56:43Z",
+                "messages": null,
+                "newlyUploadDataSize": "61565171",
+                "ownerID": "k3s-3",
+                "progress": 0,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "",
+                "size": "81788928",
+                "snapshotCreatedAt": "2026-11-29T08:17:24Z",
+                "snapshotName": "offsite--bdd3f67c-f792-4e1f-8718-b29d18e5ccd5",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-eed14e8fc6094891\u0026volume=pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T08:17:24Z",
+                "volumeName": "pvc-f045bb03-ecfa-4626-8ef9-218664723f01",
+                "volumeSize": "1073741824"
+            }
+        },
+        {
+            "apiVersion": "longhorn.io/v1beta2",
+            "kind": "Backup",
+            "metadata": {
+                "creationTimestamp": "2026-11-30T20:50:03Z",
+                "finalizers": [
+                    "longhorn.io"
+                ],
+                "generation": 2,
+                "labels": {
+                    "backup-target": "default",
+                    "backup-volume": "pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7"
+                },
+                "name": "backup-f00c578a502d419d",
+                "namespace": "longhorn-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "longhorn.io/v1beta2",
+                        "kind": "BackupVolume",
+                        "name": "pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7-ba47310a",
+                        "uid": "4074141b-30df-4cf3-b5c9-67080cfafd23"
+                    }
+                ],
+                "resourceVersion": "24770",
+                "uid": "b5a6d84c-37e1-41e6-b51b-4934cc02d1c8"
+            },
+            "spec": {
+                "backupBlockSize": "2097152",
+                "backupMode": "incremental",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-234932-rt4mj\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-234932\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-30T20:49:56Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo"
+                },
+                "snapshotName": "offsite--519ee0ec-04b3-4aee-813d-595d2d58da5c",
+                "syncRequestedAt": "2026-11-30T20:50:24Z"
+            },
+            "status": {
+                "backupCreatedAt": "2026-11-30T20:50:20Z",
+                "backupTargetName": "default",
+                "compressionMethod": "lz4",
+                "labels": {
+                    "KubernetesStatus": "{\"pvName\":\"pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7\",\"pvStatus\":\"Bound\",\"namespace\":\"chatbot\",\"pvcName\":\"database-dump\",\"lastPVCRefAt\":\"\",\"workloadsStatus\":[{\"podName\":\"dump-test-234932-rt4mj\",\"podStatus\":\"Succeeded\",\"workloadName\":\"dump-test-234932\",\"workloadType\":\"Job\"}],\"lastPodRefAt\":\"2026-11-30T20:49:56Z\"}",
+                    "RecurringJob": "offsite-nightly",
+                    "longhorn.io/volume-access-mode": "rwo",
+                    "volume-encrypted": "enabled"
+                },
+                "lastSyncedAt": "2026-11-30T20:50:26Z",
+                "messages": null,
+                "newlyUploadDataSize": "10908079",
+                "ownerID": "k3s-1",
+                "progress": 100,
+                "reUploadedDataSize": "0",
+                "replicaAddress": "tcp://10.42.2.42:10113",
+                "size": "100663296",
+                "snapshotCreatedAt": "2026-11-30T20:50:08Z",
+                "snapshotName": "offsite--519ee0ec-04b3-4aee-813d-595d2d58da5c",
+                "state": "Completed",
+                "url": "s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-f00c578a502d419d\u0026volume=pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7",
+                "volumeBackingImageName": "",
+                "volumeCreated": "2026-11-29T21:07:07Z",
+                "volumeName": "pvc-03c0b70f-e35e-4081-a25d-bfd31f1997d7",
+                "volumeSize": "1073741824"
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

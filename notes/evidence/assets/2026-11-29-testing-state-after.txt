@@ -1,0 +1,22 @@
+﻿NAME                               READY   STATUS    RESTARTS         AGE     IP            NODE    NOMINATED NODE   READINESS GATES
+chat-868f5c9f59-54qj2              1/1     Running   15 (5m54s ago)   3d19h   10.42.1.173   k3s-2   <none>           <none>
+chat-868f5c9f59-6k5q8              1/1     Running   9 (26m ago)      3d19h   10.42.2.125   k3s-3   <none>           <none>
+chat-868f5c9f59-kjbm2              1/1     Running   12 (18m ago)     3d19h   10.42.0.176   k3s-1   <none>           <none>
+chatbot-db-1                       1/1     Running   0                17m     10.42.0.195   k3s-1   <none>           <none>
+chatbot-db-2                       1/1     Running   0                4m20s   10.42.1.192   k3s-2   <none>           <none>
+chatbot-db-3                       1/1     Running   0                25m     10.42.2.133   k3s-3   <none>           <none>
+purge-old-tickets-29932035-cfrt5   0/1     Error     0                27m     <none>        k3s-2   <none>           <none>
+purge-old-tickets-29932035-dv4vs   0/1     Error     0                27m     <none>        k3s-2   <none>           <none>
+purge-old-tickets-29932035-rgmdg   0/1     Error     0                27m     <none>        k3s-1   <none>           <none>
+NAME                                   READY   STATUS    RESTARTS        AGE   IP            NODE    NOMINATED NODE   READINESS GATES
+cnpg-cloudnative-pg-76b5965d47-f4mdz   1/1     Running   1 (18m ago)     27m   10.42.0.178   k3s-1   <none>           <none>
+cnpg-cloudnative-pg-76b5965d47-h9ktm   1/1     Running   1 (5m55s ago)   24m   10.42.1.175   k3s-2   <none>           <none>
+NAME               HOLDER                                                                      AGE
+db9c8771.cnpg.io   cnpg-cloudnative-pg-76b5965d47-f4mdz_ca9b1474-15d4-4b1a-8657-ed4a6651222f   3d22h
+NAME         AGE     INSTANCES   READY   STATUS                     PRIMARY
+chatbot-db   3d22h   3           3       Cluster in healthy state   chatbot-db-1
+NAME    STATUS   ROLES                AGE     VERSION
+k3s-1   Ready    control-plane,etcd   3d22h   v1.37.2+k3s1
+k3s-2   Ready    control-plane,etcd   3d22h   v1.37.2+k3s1
+k3s-3   Ready    control-plane,etcd   3d22h   v1.37.2+k3s1
+

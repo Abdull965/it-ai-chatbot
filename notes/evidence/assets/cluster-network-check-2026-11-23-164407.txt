@@ -1,0 +1,10 @@
+﻿
+Check                                                          Result Detail                                       
+-----                                                          ------ ------                                       
+One test pod on each of three nodes                            PASS   nodes: k3s-1, k3s-2, k3s-3                   
+Every pod resolves cluster names and reaches a service by name FAIL   2 of 3 pods                                  
+Every pod reaches every pod, across nodes                      PASS   9 of 9 pairs ok (6 cross-node); failed:      
+Deny-all network policy blocks cross-node traffic              PASS   6 of 6 cross-node pairs blocked; still open: 
+
+
+

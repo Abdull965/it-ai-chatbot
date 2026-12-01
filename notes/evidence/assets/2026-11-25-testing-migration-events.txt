@@ -1,0 +1,19 @@
+﻿13:13:09  Baseline 15 s. service vm:102 (pve-2, started)
+13:13:24  qm migrate 102 pve-1 --online
+13:13:25    Requesting HA migration for VM 102 to node pve-1
+13:13:25    cannot migrate resource 'vm:102' to node 'pve-1':
+13:13:25    
+13:13:25    - resource 'vm:102' not allowed on target node 'pve-1'
+13:13:26    command 'ha-manager migrate vm:102 pve-1' failed: exit code 2
+13:13:26  HA: service vm:102 (pve-2, started)
+13:16:26  Arrived on pve-1: 13:13:26  HA: service vm:102 (pve-2, started) False
+13:16:27  HA: service vm:102 (pve-2, started)
+13:16:27  Stayed on pve-1 for 45 s: False
+
+Site    Requests Failed LongestOutage                                               MedianMillis
+----    -------- ------ -------------                                               ------------
+site         206    206 208 s (13:13:09 to 13:16:37), still down when the log ended             
+grafana      206      0 none                                                        27          
+
+
+

@@ -1,0 +1,67 @@
+﻿## pve-1
+2026-11-25T09:55:40+00:00 pve-1 pve-ha-lrm[11233]: Task 'UPID:pve-1:00002BE2:00032EFE:6B06B06A:qmshutdown:101:root@pam:' still active, waiting
+2026-11-25T09:55:45+00:00 pve-1 pve-ha-lrm[11233]: Task 'UPID:pve-1:00002BE2:00032EFE:6B06B06A:qmshutdown:101:root@pam:' still active, waiting
+2026-11-25T09:55:50+00:00 pve-1 pve-ha-lrm[11233]: Task 'UPID:pve-1:00002BE2:00032EFE:6B06B06A:qmshutdown:101:root@pam:' still active, waiting
+2026-11-25T09:55:50+00:00 pve-1 pve-ha-lrm[11234]: VM 101 qga command failed - VM 101 qga command 'guest-shutdown' failed - got timeout
+2026-11-25T09:55:50+00:00 pve-1 pve-ha-lrm[11234]: VM quit/powerdown failed - terminating now with SIGTERM
+2026-11-25T09:55:50+00:00 pve-1 QEMU[2407]: kvm: terminating on signal 15 from pid 11234 (task UPID:pve-1:00002BE2:00032EFE:6B06B06A:qmshutdown:101:root@pam:)
+2026-11-25T09:55:51+00:00 pve-1 pve-ha-lrm[11234]: failed to connect to DBus system bus: org.freedesktop.DBus.Error.NoReply: Did not receive a reply. Possible causes include: the remote application did not send a reply, the message bus security policy blocked the reply, the reply timeout expired, or the network connection was broken.
+2026-11-25T09:55:51+00:00 pve-1 pve-ha-lrm[11233]: <root@pam> end task UPID:pve-1:00002BE2:00032EFE:6B06B06A:qmshutdown:101:root@pam: OK
+2026-11-25T09:55:51+00:00 pve-1 pve-ha-lrm[11233]: service status vm:101 stopped
+2026-11-25T09:55:56+00:00 pve-1 sshd[868]: Received signal 15; terminating.
+2026-11-25T09:56:15+00:00 pve-1 systemd-shutdown[1]: Sending SIGTERM to remaining processes...
+2026-11-25T09:56:15+00:00 pve-1 systemd-journald[327]: Received SIGTERM from PID 1 (systemd-shutdow).
+shutdown_policy not set (default: conditional)
+## k3s-1
+Nov 25 09:57:20 k3s-1 systemd-journald[338]: File /var/log/journal/b0fe7b4237ca4614a51da11fc4059c82/system.journal corrupted or uncleanly shut down, renaming and replacing.
+last lines of previous boot:
+2026-11-25T09:55:11+00:00 k3s-1 kernel: cni0: port 6(veth64d38dce) entered disabled state
+2026-11-25T09:55:11+00:00 k3s-1 kernel: EXT4-fs (dm-0): unmounting filesystem a84b06be-81d3-4f6d-b50a-b5f4aa97965e.
+2026-11-25T09:55:11+00:00 k3s-1 kernel: dmcrypt_write/2: attempt to access beyond end of device
+                                        sdc: rw=14337, sector=32768, nr_sectors = 8 limit=0
+guest agent: active / installed: 1
+## pve-2
+2026-11-25T09:55:31+00:00 pve-2 pve-ha-lrm[9111]: Task 'UPID:pve-2:00002398:000328BC:6B06B061:qmshutdown:102:root@pam:' still active, waiting
+2026-11-25T09:55:36+00:00 pve-2 pve-ha-lrm[9111]: Task 'UPID:pve-2:00002398:000328BC:6B06B061:qmshutdown:102:root@pam:' still active, waiting
+2026-11-25T09:55:41+00:00 pve-2 pve-ha-lrm[9111]: Task 'UPID:pve-2:00002398:000328BC:6B06B061:qmshutdown:102:root@pam:' still active, waiting
+2026-11-25T09:55:41+00:00 pve-2 pve-ha-lrm[9112]: VM 102 qga command failed - VM 102 qga command 'guest-shutdown' failed - got timeout
+2026-11-25T09:55:41+00:00 pve-2 pve-ha-lrm[9112]: VM quit/powerdown failed - terminating now with SIGTERM
+2026-11-25T09:55:41+00:00 pve-2 QEMU[2209]: kvm: terminating on signal 15 from pid 9112 (task UPID:pve-2:00002398:000328BC:6B06B061:qmshutdown:102:root@pam:)
+2026-11-25T09:55:42+00:00 pve-2 pve-ha-lrm[9112]: failed to connect to DBus system bus: org.freedesktop.DBus.Error.NoReply: Did not receive a reply. Possible causes include: the remote application did not send a reply, the message bus security policy blocked the reply, the reply timeout expired, or the network connection was broken.
+2026-11-25T09:55:42+00:00 pve-2 pve-ha-lrm[9111]: <root@pam> end task UPID:pve-2:00002398:000328BC:6B06B061:qmshutdown:102:root@pam: OK
+2026-11-25T09:55:42+00:00 pve-2 pve-ha-lrm[9111]: service status vm:102 stopped
+2026-11-25T09:55:45+00:00 pve-2 sshd[864]: Received signal 15; terminating.
+2026-11-25T09:55:56+00:00 pve-2 systemd-shutdown[1]: Sending SIGTERM to remaining processes...
+2026-11-25T09:55:56+00:00 pve-2 systemd-journald[329]: Received SIGTERM from PID 1 (systemd-shutdow).
+shutdown_policy not set (default: conditional)
+## k3s-2
+Nov 25 09:57:21 k3s-2 systemd-journald[341]: File /var/log/journal/63084a832a9d47f4b6ff280b83a6213f/system.journal corrupted or uncleanly shut down, renaming and replacing.
+last lines of previous boot:
+2026-11-25T09:55:19+00:00 k3s-2 kernel: cni0: port 13(veth7bc37c38) entered disabled state
+2026-11-25T09:55:19+00:00 k3s-2 kernel: veth7bc37c38 (unregistering): left allmulticast mode
+2026-11-25T09:55:19+00:00 k3s-2 kernel: veth7bc37c38 (unregistering): left promiscuous mode
+2026-11-25T09:55:19+00:00 k3s-2 kernel: cni0: port 13(veth7bc37c38) entered disabled state
+guest agent: active / installed: 1
+## pve-3
+2026-11-25T09:55:35+00:00 pve-3 pve-ha-lrm[3110]: Task 'UPID:pve-3:00000C27:00008BE5:6B06B065:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T09:55:40+00:00 pve-3 pve-ha-lrm[3110]: Task 'UPID:pve-3:00000C27:00008BE5:6B06B065:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T09:55:45+00:00 pve-3 pve-ha-lrm[3110]: Task 'UPID:pve-3:00000C27:00008BE5:6B06B065:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T09:55:46+00:00 pve-3 pve-ha-lrm[3111]: VM 103 qga command failed - VM 103 qga command 'guest-shutdown' failed - got timeout
+2026-11-25T09:55:46+00:00 pve-3 pve-ha-lrm[3111]: VM quit/powerdown failed - terminating now with SIGTERM
+2026-11-25T09:55:46+00:00 pve-3 QEMU[1389]: kvm: terminating on signal 15 from pid 3111 (task UPID:pve-3:00000C27:00008BE5:6B06B065:qmshutdown:103:root@pam:)
+2026-11-25T09:55:47+00:00 pve-3 pve-ha-lrm[3111]: failed to connect to DBus system bus: org.freedesktop.DBus.Error.NoReply: Did not receive a reply. Possible causes include: the remote application did not send a reply, the message bus security policy blocked the reply, the reply timeout expired, or the network connection was broken.
+2026-11-25T09:55:47+00:00 pve-3 pve-ha-lrm[3110]: <root@pam> end task UPID:pve-3:00000C27:00008BE5:6B06B065:qmshutdown:103:root@pam: OK
+2026-11-25T09:55:47+00:00 pve-3 pve-ha-lrm[3110]: service status vm:103 stopped
+2026-11-25T09:55:49+00:00 pve-3 sshd[873]: Received signal 15; terminating.
+2026-11-25T09:55:55+00:00 pve-3 systemd-shutdown[1]: Sending SIGTERM to remaining processes...
+2026-11-25T09:55:55+00:00 pve-3 systemd-journald[339]: Received SIGTERM from PID 1 (systemd-shutdow).
+shutdown_policy not set (default: conditional)
+## k3s-3
+Nov 25 09:57:58 k3s-3 systemd-journald[340]: File /var/log/journal/cfbec64358a7482d85455d76f1ff7277/system.journal corrupted or uncleanly shut down, renaming and replacing.
+Nov 25 10:02:08 k3s-3 systemd-journald[340]: File /var/log/journal/cfbec64358a7482d85455d76f1ff7277/user-1000.journal corrupted or uncleanly shut down, renaming and replacing.
+last lines of previous boot:
+2026-11-25T09:54:49+00:00 k3s-3 systemd[1]: syslog.socket: Deactivated successfully.
+2026-11-25T09:54:49+00:00 k3s-3 systemd[1]: Closed syslog.socket - Syslog Socket.
+2026-11-25T09:54:49+00:00 k3s-3 systemd[1]: uuidd.socket: Deactivated successfully.
+2026-11-25T09:54:49+00:00 k3s-3 systemd[1]: Closed uuidd.socket - UUID daemon activation socket.
+guest agent: active / installed: 1

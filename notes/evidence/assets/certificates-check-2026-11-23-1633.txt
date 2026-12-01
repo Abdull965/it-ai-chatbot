@@ -1,0 +1,14 @@
+﻿
+Check                                                     Result Detail                                                                                           
+-----                                                     ------ ------                                                                                           
+CA file on this PC matches the cluster CA                 PASS   file 1B9F01FED7527BC33F573A91661EEEC2E1CD967E, cluster 1B9F01FED7527BC33F573A91661EEEC2E1CD967E  
+CA certificate is marked as a CA and outlives the project FAIL   subject 'CN=EAM Project Private CA', valid until 2027-11-23                                      
+Served certificate is signed by our CA                    FAIL   issuer 'CN=TRAEFIK DEFAULT CERT'                                                                 
+Served certificate names nope.eam.test                    FAIL   names: DNS Name=75fe28f6088e01db4a422ee5c0aab1ac.4c0165d663111bb7d0bbb11c6cedac86.traefik.default
+Served certificate is valid now and for 30 more days      PASS   valid 2026-11-23 to 2027-11-23                                                                   
+Site certificate has a renewal scheduled                  PASS   renewal time: 2027-01-22T13:28:03Z                                                               
+Unpublished name is not trusted                           PASS   curl exit code 60 (60 = certificate not trusted)                                                 
+Plain HTTP redirects to HTTPS                             FAIL   http status 404, redirect ''                                                                     
+
+
+

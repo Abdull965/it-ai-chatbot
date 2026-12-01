@@ -1,0 +1,30 @@
+﻿--- reader (before blocked job (after the manual good job at 08:35:49Z)) 2026-11-29T11:36:32.8124449+03:00
+total 2120
+-rw-r--r-- 1 26 26 2147637 2026-11-29 08:35:49.208229952 +0000 chatbot.dump
+drwxrws--- 2  0 26   16384 2026-11-29 08:12:26.000000000 +0000 lost+found
+-rw-rw-r-- 1 26 26      21 2026-11-29 08:35:49.257230568 +0000 taken-at.txt
+TAKEN_AT 2026-11-29T08:35:49Z
+e88aca43c5f16203e2b63a39fab1da32991fd482f6faa6efb3049e2a67d2c6cd  /dump/chatbot.dump
+job created 2026-11-29T11:36:33.0136046+03:00
+job.batch/tester-backup-dump-nolabel created
+job failed condition at 2026-11-29T11:40:26.3465896+03:00; elapsed s: 233
+BackoffLimitExceeded BackoffLimitExceeded Job has reached the specified backoff limit Job has reached the specified backoff limit
+
+NAME                               PHASE    START                  STARTED                FINISHED               EXIT
+tester-backup-dump-nolabel-cjhct   Failed   2026-11-29T08:39:15Z   2026-11-29T08:39:28Z   2026-11-29T08:40:23Z   1
+tester-backup-dump-nolabel-pbb2r   Failed   2026-11-29T08:36:33Z   2026-11-29T08:36:44Z   2026-11-29T08:37:39Z   1
+tester-backup-dump-nolabel-tzxp5   Failed   2026-11-29T08:37:49Z   2026-11-29T08:38:00Z   2026-11-29T08:38:55Z   1
+--- log tester-backup-dump-nolabel-cjhct
+The database did not accept a connection within a minute.
+--- log tester-backup-dump-nolabel-pbb2r
+The database did not accept a connection within a minute.
+--- log tester-backup-dump-nolabel-tzxp5
+The database did not accept a connection within a minute.
+job.batch "tester-backup-dump-nolabel" deleted from chatbot namespace
+--- reader (after blocked job) 2026-11-29T11:40:43.4109665+03:00
+total 2120
+-rw-rw-r-- 1 26 26 2147637 2026-11-29 08:35:49.208229952 +0000 chatbot.dump
+drwxrws--- 2  0 26   16384 2026-11-29 08:12:26.000000000 +0000 lost+found
+-rw-rw-r-- 1 26 26      21 2026-11-29 08:35:49.257230568 +0000 taken-at.txt
+TAKEN_AT 2026-11-29T08:35:49Z
+e88aca43c5f16203e2b63a39fab1da32991fd482f6faa6efb3049e2a67d2c6cd  /dump/chatbot.dump

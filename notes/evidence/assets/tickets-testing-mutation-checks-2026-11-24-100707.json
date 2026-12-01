@@ -1,0 +1,272 @@
+[
+ {
+  "mutation": "conversation kept regardless of agreement",
+  "file": "web/schemas.py",
+  "tests": "tests/test_tickets_more.py -k 'kept_only_when or repeated_key'",
+  "baseline": "2 passed, 82 deselected in 0.43s",
+  "mutated": "2 failed, 82 deselected in 0.43s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "address not trimmed",
+  "file": "tickets/ticket.py",
+  "tests": "tests/test_tickets_more.py -k 'stored_trimmed'",
+  "baseline": "4 passed, 80 deselected in 0.42s",
+  "mutated": "2 failed, 2 passed, 80 deselected in 0.43s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "address printable check removed",
+  "file": "tickets/ticket.py",
+  "tests": "tests/test_tickets_more.py -k 'cannot_be_used'",
+  "baseline": "13 passed, 71 deselected in 0.46s",
+  "mutated": "2 failed, 11 passed, 71 deselected in 0.48s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "taken reference not retried",
+  "file": "tickets/store.py",
+  "tests": "tests/test_tickets_more.py -k 'already_taken'",
+  "baseline": "1 passed, 83 deselected in 0.38s",
+  "mutated": "1 failed, 83 deselected in 0.39s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "refusal keeps the database message",
+  "file": "tickets/store.py",
+  "tests": "tests/test_tickets_more.py -k 'without_the_row'",
+  "baseline": "1 passed, 83 deselected in 0.38s",
+  "mutated": "1 failed, 83 deselected in 0.39s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "four tries instead of three",
+  "file": "tickets/store.py",
+  "tests": "tests/test_tickets_more.py -k 'three_taken'",
+  "baseline": "1 passed, 83 deselected in 0.39s",
+  "mutated": "1 failed, 83 deselected in 0.39s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "conversation always written",
+  "file": "tickets/store.py",
+  "tests": "tests/test_tickets_more.py -k 'written_only_when'",
+  "baseline": "1 passed, 83 deselected in 0.38s",
+  "mutated": "1 failed, 83 deselected in 0.39s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "empty list says nothing",
+  "file": "tickets/__main__.py",
+  "tests": "tests/test_tickets_more.py -k 'nothing_open'",
+  "baseline": "1 passed, 83 deselected in 0.37s",
+  "mutated": "1 failed, 83 deselected in 0.39s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "show without the reference check",
+  "file": "tickets/__main__.py",
+  "tests": "tests/test_tickets_more.py -k 'odd_arguments'",
+  "baseline": "7 passed, 77 deselected in 0.38s",
+  "mutated": "2 failed, 5 passed, 77 deselected in 0.39s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "speakers swapped",
+  "file": "tickets/__main__.py",
+  "tests": "tests/test_tickets_more.py -k 'who_said_what'",
+  "baseline": "1 passed, 83 deselected in 0.38s",
+  "mutated": "1 failed, 83 deselected in 0.39s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "closed ticket shows a blank address",
+  "file": "tickets/__main__.py",
+  "tests": "tests/test_tickets_more.py -k 'closed_ticket_without'",
+  "baseline": "1 passed, 83 deselected in 0.39s",
+  "mutated": "1 failed, 83 deselected in 0.40s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "missing reference reported as usage",
+  "file": "tickets/__main__.py",
+  "tests": "tests/test_tickets_more.py -k 'does_not_exist'",
+  "baseline": "2 passed, 82 deselected in 0.39s",
+  "mutated": "1 failed, 1 passed, 82 deselected in 0.39s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "database failure not caught",
+  "file": "tickets/__main__.py",
+  "tests": "tests/test_tickets_more.py -k 'reachable_database'",
+  "baseline": "1 passed, 83 deselected in 5.72s",
+  "mutated": "1 failed, 83 deselected in 5.77s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "no-store dropped",
+  "file": "web/app.py",
+  "tests": "tests/test_tickets_more.py -k 'other_ways or not_sent_as_json or database_is_down'",
+  "baseline": "10 passed, 74 deselected in 0.45s",
+  "mutated": "10 failed, 74 deselected in 0.46s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "address logged",
+  "file": "web/app.py",
+  "tests": "tests/test_tickets_more.py -k 'log'",
+  "baseline": "2 passed, 82 deselected in 0.43s",
+  "mutated": "1 failed, 1 passed, 82 deselected in 0.45s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "body limit removed",
+  "file": "web/app.py",
+  "tests": "tests/test_tickets_more.py -k 'oversized'",
+  "baseline": "1 passed, 83 deselected in 0.41s",
+  "mutated": "1 failed, 83 deselected in 0.41s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "body limit too small",
+  "file": "web/app.py",
+  "tests": "tests/test_tickets_more.py -k 'largest_conversation'",
+  "baseline": "1 passed, 83 deselected in 0.40s",
+  "mutated": "1 passed, 83 deselected in 0.40s",
+  "noticed": false,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "eleven steps allowed",
+  "file": "tools.py",
+  "tests": "tests/test_tickets_more.py -k 'could_not_have_made'",
+  "baseline": "10 passed, 74 deselected in 0.45s",
+  "mutated": "1 failed, 9 passed, 74 deselected in 0.44s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "buttons not disabled while sending",
+  "file": "web/static/handover.js",
+  "tests": "tests/browser/test_hand_over_more.py -k 'while_sending'",
+  "baseline": "1 passed, 27 deselected in 1.09s",
+  "mutated": "1 failed, 27 deselected in 5.80s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "buttons not re-enabled after a failure",
+  "file": "web/static/handover.js",
+  "tests": "tests/browser/test_hand_over_more.py -k 'network_fails or without_a_reference'",
+  "baseline": "6 passed, 22 deselected in 1.92s",
+  "mutated": "6 failed, 22 deselected in 31.87s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "page address check accepts anything",
+  "file": "web/static/handover.js",
+  "tests": "tests/browser/test_hand_over_more.py -k 'space_or_stray'",
+  "baseline": "4 passed, 24 deselected in 1.32s",
+  "mutated": "4 failed, 24 deselected in 21.47s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "summary without dir=auto",
+  "file": "web/static/handover.js",
+  "tests": "tests/browser/test_hand_over_more.py -k 'right_to_left'",
+  "baseline": "1 passed, 27 deselected in 0.79s",
+  "mutated": "1 failed, 27 deselected in 0.77s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "one id for every card",
+  "file": "web/static/handover.js",
+  "tests": "tests/browser/test_hand_over_more.py -k 'two_offers'",
+  "baseline": "1 passed, 27 deselected in 1.01s",
+  "mutated": "1 failed, 27 deselected in 0.87s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "reference shown as HTML",
+  "file": "web/static/handover.js",
+  "tests": "tests/browser/test_hand_over_more.py -k 'markup'",
+  "baseline": "1 passed, 27 deselected in 0.80s",
+  "mutated": "1 failed, 27 deselected in 5.82s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "any answer counts as a reference",
+  "file": "web/static/api.js",
+  "tests": "tests/browser/test_hand_over_more.py -k 'without_a_reference'",
+  "baseline": "5 passed, 23 deselected in 1.65s",
+  "mutated": "3 failed, 2 passed, 23 deselected in 16.58s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "service message replaced",
+  "file": "web/static/api.js",
+  "tests": "tests/browser/test_hand_over_more.py -k 'services_own_refusal'",
+  "baseline": "1 passed, 27 deselected in 0.85s",
+  "mutated": "1 failed, 27 deselected in 5.84s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "conversation frozen at the offer",
+  "file": "web/static/render.js",
+  "tests": "tests/browser/test_hand_over_more.py -k 'as_it_stands'",
+  "baseline": "1 passed, 27 deselected in 0.96s",
+  "mutated": "1 failed, 27 deselected in 0.92s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "nineteen messages at most",
+  "file": "web/schemas.py",
+  "tests": "tests/browser/test_hand_over_more.py -k 'longest_chat'",
+  "baseline": "1 passed, 27 deselected in 1.46s",
+  "mutated": "1 failed, 27 deselected in 6.44s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "long words not wrapped",
+  "file": "web/static/chat.css",
+  "tests": "tests/browser/test_hand_over_more.py -k 'fits_a_phone'",
+  "baseline": "2 passed, 26 deselected in 1.00s",
+  "mutated": "2 passed, 26 deselected in 0.98s",
+  "noticed": false,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "buttons without a border",
+  "file": "web/static/chat.css",
+  "tests": "tests/browser/test_hand_over_more.py -k 'forced_colours'",
+  "baseline": "1 passed, 27 deselected in 0.74s",
+  "mutated": "1 failed, 27 deselected in 0.71s",
+  "noticed": true,
+  "restored_hash_matches": true
+ }
+]

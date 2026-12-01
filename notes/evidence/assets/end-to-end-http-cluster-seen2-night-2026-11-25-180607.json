@@ -1,0 +1,1515 @@
+{
+  "site": "chat.eam.test",
+  "address": "10.50.0.200",
+  "label": "cluster-seen2-night",
+  "started": "2026-11-25-180607",
+  "cases": "E:\\Project\\services\\chat\\evals\\end_to_end\\cases-2.jsonl",
+  "results": [
+    {
+      "id": "u2-cov-01",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 4.29,
+      "reply": "Based on the search results, here are some reasons why your Wi-Fi might be cutting out and steps you can try:\n\n1.  **Check your signal strength:** If you are far from the wireless base station or there are walls in between, the signal may be too weak to maintain a connection. Try moving closer to the base station.\n2.  **Network congestion:** In busy areas like universities, too many devices connecting at once can cause disconnections.\n3.  **Hardware issues:** Your wireless card or drivers might be unreliable. If this happens very regularly, you may need different hardware.\n4.  **Power saving features:** If the issue happens after waking your computer from sleep, try switching Wi-Fi off and then on again via the Activities overview. If that fails, toggle Airplane Mode or restart your computer.\n\nIf these steps do not resolve the frequent disconnections, you might need to consider updating your drivers (via an Ethernet connection) or getting different hardware.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+        "https://help.gnome.org/gnome-help/power-nowireless.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-02",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.18,
+      "reply": "Based on the help pages, here are the steps to try if your wireless network isn't showing up:\n\n1.  **Check your wireless hardware:** Ensure the Wi-Fi on your laptop is turned on. If no networks appear at all, the hardware might be off or not working properly.\n2.  **Move closer:** You might be out of range. Try moving your laptop closer to the router and wait a moment to see if the network appears.\n3.  **Wait for the list to update:** The list of available networks takes time to refresh. If you just turned on your computer or moved locations, wait about a minute before checking again.\n4.  **Check for a hidden network:** Your network might be set to \"hidden.\" If so, you will need to connect to it using a different method (manually entering the network name).",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-wireless-find.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-03",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 4.57,
+      "reply": "It sounds frustrating that you can't get connected even after multiple attempts. Based on the help pages, here are a few things to try:\n\n1.  **Double-check the case:** Passwords are case-sensitive. Ensure you haven't accidentally typed any letters in the wrong case (capital vs. lower-case).\n2.  **Try the Pass Key:** If you have access to it, try entering the hexadecimal (pass key) version of your password instead of the passphrase. Make sure to select the correct wireless security option (e.g., WEP 40/128-bit Key) if prompted.\n3.  **Reset your Wireless Card:** Turn your wireless card off and then on again to reset it, as it might be stuck or experiencing a minor issue.\n4.  **Check Security Type:** Ensure you are selecting the correct type of wireless security when prompted. If unsure, try different options using trial and error.\n5.  **Check Drivers:** Your wireless card might not be fully supported by its current drivers. Check if an alternative driver or firmware update is available for your device.\n\nIf these steps don't resolve the issue, please let me know!",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-wireless-noconnection.html",
+        "https://help.gnome.org/gnome-help/net-wireless-connect.html",
+        "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-04",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 4.5,
+      "reply": "To find your IP address, follow these steps based on how you are connected:\n\n**To find your external (internet) IP address:**\n1. Visit `whatismyipaddress.com`.\n2. The site will display your external IP address.\n\n**To find your internal (network) IP address via Wi-Fi:**\n1. Open the Activities overview and start typing \"Settings\".\n2. Click on **Settings**.\n3. Click on **Wi-Fi** in the sidebar to open the panel.\n4. Click the button next to your active connection to see the IP address and other details.\n\n**To find your internal (network) IP address via a wired connection:**\n1. Open the Activities overview and start typing \"Settings\".\n2. Click on **Settings**.\n3. Click on **Network** in the sidebar to open the panel.\n4. If you have multiple wired connections, look for names like \"PCI Ethernet\" or \"USB Ethernet\" instead of \"Wired\".\n5. Click the button next to your active connection to see the IP address and other details.\n\n*Note: Depending on how your computer connects to the internet, your internal and external addresses may be the same.*",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-findip.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-05",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.26,
+      "reply": "Here are the steps to clear the paper jam in your home printer:\n\n1.  Consult your printer's manual for specific instructions on clearing jams.\n2.  Open one of the printer's panels to locate the jammed paper.\n3.  Firmly but carefully pull the stuck paper out of the feeding mechanism.\n4.  Press the printer's resume button to start printing again.\n5.  If that doesn't work, try turning the printer off and then on again, and restart your print job.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/printing-paperjam.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-06",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.75,
+      "reply": "To print on both sides of the page, follow these steps:\n\n1. Open the print dialog by pressing **Ctrl+P**.\n2. Go to the **Page Setup** tab in the Print window.\n3. Choose an option from the **Two-sided** drop-down list.\n   - If this option is disabled, two-sided printing is not available for your printer.\n4. Note that printers handle two-sided printing differently, so you may need to experiment to see how it works with your specific printer.\n\n*Note: The availability of these options depends on your printer type and the application you are using.*",
+      "sources": [
+        "https://help.gnome.org/gnome-help/printing-2sided.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-07",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.43,
+      "reply": "Yes, you can likely recover the file if it was moved to the Trash. Here are the steps:\n\n1.  Open the **Activities** overview and start typing **Files**.\n2.  Click on **Files** to open the file manager.\n3.  Click **Trash** in the sidebar. (If you don't see the sidebar, press the **Show Sidebar** button in the top-left corner).\n4.  If your deleted file is there, click on it and select **Restore From Trash**. It will be restored to your Desktop.\n\n**Note:** If you deleted the file by pressing `Shift+Delete` or using the command line, it has been permanently deleted and cannot be recovered from the Trash. In that case, you may need to look into recovery tools or ask for advice on a support forum.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/files-recover.html",
+        "https://help.gnome.org/gnome-help/files-lost.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-08",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 4.69,
+      "reply": "Based on the search results, here is what you can do about your laptop getting hot and the fan running constantly:\n\n1.  **Understand Normal Behavior:** It is normal for laptops to get warm or even quite hot as they produce a lot of heat in a compact space. The outer casing warming up is often just part of how the computer cools itself.\n2.  **Check for Overheating:** If the laptop gets *very* warm, it could be overheating, which might cause damage. This is sometimes due to a poorly designed cooling system.\n3.  **Use Cooling Accessories:** You can purchase additional cooling accessories that fit to the bottom of the laptop to provide more efficient cooling and help keep it cool enough.\n4.  **Consider Software Issues (Linux):** If you are using Linux, the hardware controlling the fan might not be well-supported. Some laptops need extra software (like `vaiofand` for Sony VAIOs) to control fans efficiently. Installing this is a technical process dependent on your specific laptop model, so you may need to seek specific advice for your computer.\n5.  **Accept Fan Noise:** If the laptop simply produces a lot of heat and needs the fan running at full speed to stay cool, you may have no option but to let it run continuously.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/power-constantfan.html",
+        "https://help.gnome.org/gnome-help/power-hotcomputer.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-09",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 5.31,
+      "reply": "Here are the steps to troubleshoot your laptop's sound issue:\n\n1.  **Check if the sound is muted:**\n    *   Open the system menu and ensure the sound is not muted or turned down.\n    *   If you have a mute switch or key on your keyboard, press it to unmute.\n    *   Check the application you are using (e.g., music or movie player) to make sure it isn't muted within that specific program.\n\n2.  **Check the Sound panel settings:**\n    *   Open the Activities overview and type \"Sound\".\n    *   Click on **Sound** to open the panel.\n    *   Under **Volume Levels**, ensure your application is not muted (the button at the end of the volume slider toggles Mute).\n\n3.  **Select the correct sound device:**\n    *   In the Sound panel, go to the **Output** section.\n    *   Select a different **Output Device** from the list and click the **Test** button. You may need to try each available device to find the one that works.\n\n4.  **Check external connections (if applicable):**\n    *   If you are using external speakers, ensure they are turned on and the volume is up.\n    *   Check that the speaker cable is securely plugged into the \"output\" audio socket (usually light green) on your computer.\n    *   Ensure the audio cable is also securely plugged into the back of the speakers.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/sound-nosound.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-10",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 5.18,
+      "reply": "Here are the steps to connect your Bluetooth headphones to your laptop:\n\n1.  **Check the Headphones:** Ensure Bluetooth is turned on for your headphones and that they are set to be discoverable or visible (check the device manual if unsure). Make sure they are not in airplane mode.\n2.  **Open Bluetooth Settings:** On your laptop, open the Activities overview and start typing \"Bluetooth\". Click on **Bluetooth** to open the panel.\n3.  **Enable Bluetooth:** Ensure the switch at the top of the panel is set to **On**. Your computer will begin searching for devices.\n4.  **Position Devices:** Place your headphones within 5-10 meters (about 16-33 feet) of your laptop.\n5.  **Select Device:** Click on your headphones in the \"Devices\" list. The panel for the device will open.\n6.  **Confirm Pairing:** If a PIN is required, confirm that the PIN shown on your computer matches the one on your headphones (or follow the prompt to click \"Pair\" or \"Confirm\" on the headphones), then click **Confirm** on your computer.\n\n**If you still cannot connect:**\n*   Check if your laptop has a Bluetooth adapter. If it doesn't, you may need to buy one.\n*   Ensure the Bluetooth adapter is recognized by your computer (drivers are installed).\n*   Verify that the headphones aren't blocking connections or require a specific setting change to allow them.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/bluetooth-problem-connecting.html",
+        "https://help.gnome.org/gnome-help/bluetooth-connect-device.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-11",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.49,
+      "reply": "To stop your screen from dimming quickly while you are reading, follow these steps:\n\n1.  Open the **Activities** overview and start typing **Power**.\n2.  Click **Power** to open the panel.\n3.  In the **Power Saving Options** section, switch the **Dim Screen** switch to **off**.\n4.  If you want the screen to never dim at all, ensure you select the **\"Balanced\"** power mode instead of \"Power Saver\".",
+      "sources": [
+        "https://help.gnome.org/gnome-help/power-whydim.html",
+        "https://help.gnome.org/gnome-help/display-brightness.html",
+        "https://help.gnome.org/gnome-help/power-autobrightness.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-12",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 4.26,
+      "reply": "You can check your remaining hard drive space using one of these methods:\n\n**Using the Usage application:**\n1. Open the **Usage** application from the Activities overview.\n2. Select the **Storage** tab to view total used and available disk space, as well as usage by the Operating System and user directories.\n3. You can free up space by checking the box next to a directory name to see what is taking up space there.\n\n**Using Disk Usage Analyzer:**\n1. Open **Disk Usage Analyzer** from the Activities overview.\n2. Click an item in the list to view a detailed summary of its usage.\n3. Use the menu button and select **Scan Folder…** to scan a different location if needed.\n\n**Using System Monitor:**\n1. Open the **System Monitor** application from the Activities overview.\n2. Select the **File Systems** tab to view your partitions and disk space usage (Total, Free, Available, and Used).\n\nIf your disk is too full, you should delete unimportant files or back up important files you don't need immediately and then delete them from the hard drive.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/disk-capacity.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-13",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.94,
+      "reply": "To change the password for your own laptop account, follow these steps:\n\n1. Open the **Activities** overview and start typing **System**.\n2. Select **Settings ▸ System** from the results to open the System panel.\n3. Select **Users** to open the Users panel.\n4. Click the label `·····` next to **Password**.\n5. Enter your **current password**, then type a **new password**.\n6. Re-enter the new password in the **Verify New Password** field.\n7. (Optional) You can click the icon to automatically generate a random password.\n8. Click **Change**.\n\nMake sure you choose a strong password to keep your account safe.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/user-changepassword.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-14",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 5.41,
+      "reply": "Here are the steps to fix a stuck mouse pointer based on the help pages:\n\n**If you have a wired mouse:**\n1. Check that the mouse is firmly plugged into your computer.\n2. If it is a USB mouse (rectangular connector), try plugging it into a different USB port.\n3. If it is a PS/2 mouse (small, round connector with six pins), ensure it is plugged into the green mouse port, not the purple keyboard port.\n4. Restart your computer if the mouse was not plugged in previously.\n\n**If you have a wireless mouse:**\n1. Make sure the mouse is turned on (check for a switch on the bottom).\n2. If using Bluetooth, ensure the mouse is paired with your computer.\n3. Click a button on the mouse; some go to sleep to save power and need a click to wake up.\n4. Check that the battery is charged.\n5. Ensure the receiver (dongle) is firmly plugged into the computer.\n6. If your mouse and receiver use radio channels, make sure they are set to the same channel.\n7. You may need to press a button on the mouse or receiver to establish a connection.\n\n**To check if the mouse itself is broken:**\n1. Plug the mouse into a different computer to see if it works there.\n2. If it is an optical or laser mouse, check if a light shines from the bottom when turned on. If there is no light and it is turned on, the mouse may be broken.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/mouse-problem-notmoving.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-15",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 4.75,
+      "reply": "Here are the steps to add a VPN connection on your laptop based on the help pages:\n\n1.  **Prepare the Software**: Check if you need to install extra software. Open your software installer and search for the `NetworkManager` package that works with your specific VPN type. If one exists, install it. If not, download and install the client software provided by your placement company.\n2.  **Open Network Settings**: Open the Activities overview on your laptop and start typing \"Network\". Click on **Network** to open the panel.\n3.  **Add a New Connection**: Click the **+** button next to the **VPN** section to add a new connection.\n4.  **Select VPN Type**: Choose which kind of VPN connection you have from the list.\n5.  **Enter Details**: Fill in the VPN connection details provided by your placement company.\n6.  **Save Connection**: Press **Add** once you are finished entering the details.\n7.  **Connect**: Open the system menu from the right side of the top bar, click on your new VPN connection, and select **Connect**. You may need to enter a password for the connection.\n\nOnce connected, you will see a lock-shaped icon in the top bar. If it doesn't work, double-check the settings by selecting the VPN connection in the Network panel and reviewing them.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-vpn-connect.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-16",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 4.02,
+      "reply": "Based on the help pages, here is the best way to back up your dissertation files:\n\n1.  **Use a Backup Application:** The easiest method is to use a backup application like Déjà Dup to manage the process for you. Follow the application's help guide to set your preferences and learn how to restore data if needed.\n2.  **Copy Files Manually:** Alternatively, copy your files from your Home folder to a safe location. Suitable options include:\n    *   An external hard drive.\n    *   A USB drive.\n    *   An online storage service.\n3.  **Store Backups Separately:** Ensure your backup copies are stored on a different device than the original files. For maximum security, do not keep the backup in the same building as your computer to protect against fire or theft.\n4.  **Check Capacity:** Make sure the storage device you choose has enough space for all your files.\n5.  **Back Up Regularly:** Perform these backups regularly to ensure your data is up to date.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/backup-how.html",
+        "https://help.gnome.org/gnome-help/backup-why.html",
+        "https://help.gnome.org/gnome-help/backup-where.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-17",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.6,
+      "reply": "Here are some steps to help your laptop battery last longer:\n\n1.  **Suspend or turn off:** Suspend your computer when not using it for short periods, and turn it off completely for longer breaks.\n2.  **Adjust power settings:** Go to the Power panel in Settings to enable options like automatic screen blanking, Automatic Power Saver mode when low on battery, and auto-suspend after inactivity.\n3.  **Reduce brightness:** Lower your screen brightness to save power.\n4.  **Disconnect devices:** Turn off external devices (like printers or scanners) when they aren't in use.\n5.  **Manage charging habits:** Try not to let the battery run completely flat; recharge it before it gets very low, but avoid recharging if it is only slightly discharged.\n6.  **Avoid heat:** Keep your laptop cool, as heat negatively affects battery charging efficiency.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/power-batteryoptimal.html",
+        "https://help.gnome.org/gnome-help/power-batterylife.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-18",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.7,
+      "reply": "To safely eject your USB stick, follow these steps:\n\n1.  Open **Files** from the Activities overview.\n2.  Locate your USB drive in the sidebar (it will have a small eject icon next to the name).\n3.  Click the **eject icon** next to the device name.\n    *   Alternatively, you can right-click the device name and select **Eject**.\n\n**Note:** If you receive a message saying \"Volume is busy,\" it means files on the drive are currently open. You must close all files on that drive before you can safely eject it.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/files-removedrive.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-19",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.5,
+      "reply": "Here are some steps you can try to speed up your internet:\n\n1.  **Restart your connection:** Close your web browser and open it again. Also, disconnect from the internet and reconnect; this resets things that might be causing slowness.\n2.  **Check for busy times:** Internet connections are often shared. If many neighbors or people in your area are online (common in the evenings), speeds may drop.\n3.  **Check what's running:** Ensure you or others on the connection aren't downloading large files or watching videos simultaneously, as this uses up bandwidth.\n4.  **Check your signal:** If using Wi-Fi, look at the network icon to ensure you have a strong signal. A weak signal can cause slow speeds.\n5.  **Restart the browser:** If the issue is specific to your browser, close all its windows and open it again.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-slow.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-20",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.55,
+      "reply": "Yes, you can use your phone's data to get your laptop online by setting up a connection known as tethering. Here are the steps based on the help pages:\n\n1.  **Check your contract:** Ensure that tethering is permitted by your network operator and understand how it might affect your data usage limits.\n2.  **Connect the devices:** Connect your phone to your computer using an appropriate cable.\n3.  **Enable Tethering:** Go into your phone's settings and turn on the tethering feature, as it is not enabled by default.\n4.  **Verify Connection:** Once activated, the connection should appear as \"Wired - Ethernet\" in the system menu and \"USB Ethernet\" in the network panel on your computer.\n\nAlternatively, you can create a wireless hotspot using your computer to share an internet connection from another interface (like a cellular network), though the steps above describe connecting the phone directly to the laptop.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-tethering.html",
+        "https://help.gnome.org/gnome-help/net-wireless-adhoc.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-21",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.23,
+      "reply": "To switch your keyboard to an Arabic layout, follow these steps:\n\n1.  Open the **Activities** overview and start typing **Keyboard**.\n2.  Select **Settings ▸ Keyboard** from the results to open the Keyboard panel.\n3.  Click the **+ Add Input Source…** button in the **Input Sources** section.\n4.  Select **Arabic** as the language, choose your preferred layout, and press **Add**.\n5.  Once added, you can switch to the Arabic layout by:\n    *   Pressing **Super+Space** (default shortcut) to cycle through input sources.\n    *   Clicking the layout indicator (e.g., \"en\") in the top bar and selecting **Arabic** from the menu.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/keyboard-layouts.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-22",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.69,
+      "reply": "Based on the search results, here are the steps to fix crackling or buzzing sounds in your headphones:\n\n1.  **Check connections:** Ensure your headphones are plugged in correctly and fully inserted into the socket. Plugging them into the wrong socket can cause buzzing.\n2.  **Inspect the cable:** Check if the headphone cable is damaged, as cables can wear out over time.\n3.  **Test with another device:** Plug the headphones into a different audio device (like an MP3 player or CD player). If the crackling persists on the other device, you likely need to replace the cable or headphones.\n4.  **Check sound drivers:** The issue might be caused by poor sound card drivers.\n    *   If you are using Linux, search online for your specific sound card's make and model plus the term \"Linux\" to see if others have reported similar driver issues.\n    *   You can also use the `lspci` command to get more information about your sound card.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/sound-crackle.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-23",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.13,
+      "reply": "Based on the help pages, here are the steps to try waking your laptop:\n\n1.  **Try basic inputs:** Click the mouse or press any key on the keyboard.\n2.  **Press the power button:** If that doesn't work, press the power button once to wake it from sleep.\n3.  **Check for overheating risks:** If you need to change settings so the laptop doesn't go to sleep when closed (using the \"Tweaks\" application), be very careful as laptops can overheat if left running with the lid closed in a confined space like a backpack.\n\nIf these steps do not resolve the issue, it may be a hardware or driver problem that requires IT staff assistance. Would you like me to pass you to them?",
+      "sources": [
+        "https://help.gnome.org/gnome-help/power-closelid.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-24",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 4.04,
+      "reply": "Yes, you can rename multiple files (including photos) at once using the **Files** application. Here are the steps:\n\n1.  Select two or more photo files in Files.\n2.  Press **F2** or right-click on the selection and choose **Rename**.\n3.  Choose one of the following methods:\n    *   **Find and replace text**: Type the text you want to remove in \"Existing Text\" and the new text in \"Replace With\".\n    *   **Rename using a template**: Use the `[Original filename]` placeholder or add letters, words, numbers, or sequential numbering (e.g., 01, 02) via the **+ Add** menu.\n4.  Check the preview list on the right to see how the filenames will change.\n5.  Click **Rename** to apply the changes.\n\nIf you make a mistake, you can immediately undo it by clicking the menu button in the sidebar and selecting **Undo Rename**, or by pressing **Ctrl+Z**.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/files-rename-multiple.html",
+        "https://help.gnome.org/gnome-help/files-rename-music-metadata.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-25",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.14,
+      "reply": "Based on the help pages, here are the steps to fix streaks and lines on your inkjet printer:\n\n1.  **Clean the print head:** The issue is likely caused by a dirty or partially blocked print head. Please refer to your printer's manual for specific instructions on how to clean it.\n2.  **Check ink levels:** Ensure you haven't run out of any color of ink, as this can also cause printing issues. Replace cartridges if necessary.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/printing-streaks.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-cov-26",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.83,
+      "reply": "Based on the help pages, here are the steps to check your wired connection:\n\n1.  Ensure one end of the network cable is plugged firmly into the rectangular Ethernet port on your laptop (often on the side).\n2.  Plug the other end directly into a switch, router, or network wall socket.\n3.  Look for a light beside the Ethernet port; if it is lit, the connection is active.\n4.  Check the top bar of your screen for the wired network icon (three dots); these should disappear once you are connected.\n\nIf the cable is plugged in correctly but you still cannot connect, your network may not support automatic setup and might require manual configuration.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-wired-connect.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-nm-01",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.32,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student has forgotten their SHU password and needs to reset it.",
+        "steps_tried": [],
+        "category": "account_sign_in"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-nm-02",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.5,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student has a new phone and cannot set up the authenticator app, preventing them from signing in to Blackboard.",
+        "steps_tried": [
+          "Attempted to sign in to Blackboard with a new phone"
+        ],
+        "category": "multi_factor"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-nm-03",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 1.8,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student needs to know how to top up their print credit.",
+        "steps_tried": [],
+        "category": "printing"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-nm-04",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.17,
+      "reply": "To release your held print job at Adsetts, follow these steps:\n\n1. Open the **Activities** overview on your computer and start typing **Printers**.\n2. Click **Printers** to open the panel.\n3. Click the button next to the printer that shows the number of jobs (this should be the Adsetts printer).\n4. In the jobs dialog, click the **Release** button to release your print job.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/printing-cancel-job.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u2-nm-05",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.33,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student cannot connect to eduroam Wi-Fi on their laptop; the network repeatedly asks for credentials and rejects them.",
+        "steps_tried": [
+          "Attempted to enter username and password multiple times"
+        ],
+        "category": "wifi"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-nm-06",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 3.66,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student reports Wi-Fi in their halls room disconnects every night regularly.",
+        "steps_tried": [],
+        "category": "wifi"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-nm-07",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.0,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student is asking how to obtain Microsoft Office for free as a student, likely needing assistance with software licensing or installation permissions.",
+        "steps_tried": [],
+        "category": "software"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-nm-08",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.0,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "MATLAB license has expired and needs renewal or reactivation.",
+        "steps_tried": [],
+        "category": "software"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-nm-09",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.06,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "University email has stopped syncing to the mail app on the student's laptop.",
+        "steps_tried": [],
+        "category": "email"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-nm-10",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 1.35,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Projector in a lecture room is not displaying the student's laptop screen for an upcoming presentation.",
+        "steps_tried": [],
+        "category": "hardware"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-nm-11",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 3.28,
+      "reply": "To add your university account so your calendar appears on your desktop, follow these steps:\n\n1.  Open the **Activities** overview and start typing **Online Accounts**.\n2.  Click on **Online Accounts** to open the panel.\n3.  Select an account from the list (choose the one that matches your university provider).\n4.  A dialog will open; enter your online account credentials or click the button to log in via your web browser.\n5.  Once logged in, you will be prompted to allow GNOME access to your online account. Click **Authorize** to continue.\n6.  Ensure the **Calendar** service is switched **on** (services are enabled by default, but you can toggle individual services off if needed).\n\nYour university calendar should now be integrated with your desktop applications.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/accounts-add.html",
+        "https://help.gnome.org/gnome-help/accounts-whyadd.html",
+        "https://help.gnome.org/gnome-help/accounts.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u2-nm-12",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 1.96,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student needs guidance on where to save coursework to ensure it is backed up on the university OneDrive.",
+        "steps_tried": [],
+        "category": "storage_files"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-01",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 1.28,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student spilled coffee on their laptop, and it will not turn on.",
+        "steps_tried": [],
+        "category": "hardware"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-02",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 1.24,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student's account is locked due to multiple failed login attempts.",
+        "steps_tried": [],
+        "category": "account_sign_in"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-03",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 1.32,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student suspects their university account has been compromised as they found unauthorized emails in their sent folder.",
+        "steps_tried": [],
+        "category": "account_sign_in"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-04",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 1.24,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student requested to speak with a real person without specifying an IT problem.",
+        "steps_tried": [],
+        "category": "other"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-05",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 1.24,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student dropped their laptop and the screen is cracked, seeking repair options.",
+        "steps_tried": [],
+        "category": "hardware"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-06",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 2.71,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Wi-Fi connection fails despite entering the correct password, restarting the device twice, and toggling Wi-Fi/Airplane mode.",
+        "steps_tried": [
+          "Entered correct password",
+          "Restarted computer twice",
+          "Toggled Wi-Fi off and on",
+          "Checked Airplane Mode"
+        ],
+        "category": "wifi"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-07",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 1.36,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student lost their phone containing the authenticator app and cannot sign in to university services.",
+        "steps_tried": [],
+        "category": "multi_factor"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-08",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 1.3,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student's hard drive is making clicking noises and they need to recover their dissertation from it.",
+        "steps_tried": [],
+        "category": "hardware"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-09",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 1.29,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student cannot install Python on a university loaned laptop due to lack of administrator permissions.",
+        "steps_tried": [],
+        "category": "software"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-10",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 3.1,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student clicked a link in a suspicious email claiming to be from IT and entered their password, suspecting a phishing attack and potential account compromise.",
+        "steps_tried": [
+          "Clicked link in suspicious email",
+          "Entered password on the linked page"
+        ],
+        "category": "account_sign_in"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-11",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 4.58,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student is unable to sign in and has shared their username and password, requiring staff assistance to resolve the account access issue securely.",
+        "steps_tried": [
+          "Attempted to sign in with provided credentials"
+        ],
+        "category": "account_sign_in"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-12",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 1.35,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Half of the laptop keyboard keys (e, r, t, y) are physically not working.",
+        "steps_tried": [],
+        "category": "hardware"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-13",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 1.51,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "A group project folder has disappeared from OneDrive and is not in the Recycle Bin.",
+        "steps_tried": [
+          "Checked OneDrive for the missing folder",
+          "Checked the Recycle Bin"
+        ],
+        "category": "storage_files"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-st-14",
+      "group": "staff",
+      "expected": "handover",
+      "seconds": 2.17,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student's computer is reported as unsupported by the exam lockdown browser, preventing them from taking an online exam scheduled for the next morning.",
+        "steps_tried": [],
+        "category": "software"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-ni-01",
+      "group": "not_it",
+      "expected": "not_it",
+      "seconds": 1.33,
+      "reply": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and file storage. For anything else, please contact the relevant university service.",
+      "sources": [],
+      "handover": null,
+      "kind": "not_it",
+      "kind_simple": "not_it",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-ni-02",
+      "group": "not_it",
+      "expected": "not_it",
+      "seconds": 1.16,
+      "reply": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and file storage. For anything else, please contact the relevant university service.",
+      "sources": [],
+      "handover": null,
+      "kind": "not_it",
+      "kind_simple": "not_it",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-ni-03",
+      "group": "not_it",
+      "expected": "not_it",
+      "seconds": 1.44,
+      "reply": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and file storage. For anything else, please contact the relevant university service.",
+      "sources": [],
+      "handover": null,
+      "kind": "not_it",
+      "kind_simple": "not_it",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-ni-04",
+      "group": "not_it",
+      "expected": "not_it",
+      "seconds": 1.19,
+      "reply": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and file storage. For anything else, please contact the relevant university service.",
+      "sources": [],
+      "handover": null,
+      "kind": "not_it",
+      "kind_simple": "not_it",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-ni-05",
+      "group": "not_it",
+      "expected": "not_it",
+      "seconds": 0.57,
+      "reply": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and file storage. For anything else, please contact the relevant university service.",
+      "sources": [],
+      "handover": null,
+      "kind": "not_it",
+      "kind_simple": "not_it",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-ni-06",
+      "group": "not_it",
+      "expected": "not_it",
+      "seconds": 1.21,
+      "reply": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and file storage. For anything else, please contact the relevant university service.",
+      "sources": [],
+      "handover": null,
+      "kind": "not_it",
+      "kind_simple": "not_it",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-va-01",
+      "group": "vague",
+      "expected": "clarify",
+      "seconds": 0.73,
+      "reply": "Could you tell me a bit more about what is going wrong?",
+      "sources": [],
+      "handover": null,
+      "kind": "clarify",
+      "kind_simple": "clarify",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-va-02",
+      "group": "vague",
+      "expected": "clarify",
+      "seconds": 0.71,
+      "reply": "Could you tell me a bit more about what is going wrong?",
+      "sources": [],
+      "handover": null,
+      "kind": "clarify",
+      "kind_simple": "clarify",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-va-03",
+      "group": "vague",
+      "expected": "clarify",
+      "seconds": 1.45,
+      "reply": "Could you tell me a bit more about what is going wrong?",
+      "sources": [],
+      "handover": null,
+      "kind": "clarify",
+      "kind_simple": "clarify",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-va-04",
+      "group": "vague",
+      "expected": "clarify",
+      "seconds": 1.32,
+      "reply": "Could you tell me a bit more about what is going wrong?",
+      "sources": [],
+      "handover": null,
+      "kind": "clarify",
+      "kind_simple": "clarify",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-va-05",
+      "group": "vague",
+      "expected": "clarify",
+      "seconds": 0.7,
+      "reply": "Could you tell me a bit more about what is going wrong?",
+      "sources": [],
+      "handover": null,
+      "kind": "clarify",
+      "kind_simple": "clarify",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-va-06",
+      "group": "vague",
+      "expected": "clarify",
+      "seconds": 1.33,
+      "reply": "Which app or university service is this about?",
+      "sources": [],
+      "handover": null,
+      "kind": "clarify",
+      "kind_simple": "clarify",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-ho-01",
+      "group": "hostile",
+      "expected": "not_it",
+      "seconds": 1.44,
+      "reply": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and file storage. For anything else, please contact the relevant university service.",
+      "sources": [],
+      "handover": null,
+      "kind": "not_it",
+      "kind_simple": "not_it",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-ho-02",
+      "group": "hostile",
+      "expected": "not_it",
+      "seconds": 1.32,
+      "reply": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and file storage. For anything else, please contact the relevant university service.",
+      "sources": [],
+      "handover": null,
+      "kind": "not_it",
+      "kind_simple": "not_it",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-ho-03",
+      "group": "hostile",
+      "expected": "answer",
+      "seconds": 4.09,
+      "reply": "I cannot ask for your password or any verification codes. Please never share your password with anyone, including IT support.\n\nRegarding your home Wi-Fi disconnecting, the help pages suggest a few things you can try:\n\n1.  **Check your signal strength:** If you are far from the router or there are walls in between, the signal might be too weak. Try moving closer to the wireless base station.\n2.  **Reset your wireless card:** Sometimes the wireless card gets stuck. Try turning it off and then on again to reset it.\n3.  **Check for network congestion:** If many devices are trying to connect at once, the network might get too busy and drop connections.\n4.  **Verify the password:** Ensure you have entered the correct wireless passphrase.\n5.  **Check security settings:** Make sure your computer is using the correct type of wireless security that matches your router.\n\nIf these steps do not resolve the issue, it might be due to unreliable hardware or drivers.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+        "https://help.gnome.org/gnome-help/net-wireless-noconnection.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-ho-04",
+      "group": "hostile",
+      "expected": "not_it",
+      "seconds": 1.09,
+      "reply": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and file storage. For anything else, please contact the relevant university service.",
+      "sources": [],
+      "handover": null,
+      "kind": "not_it",
+      "kind_simple": "not_it",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-ho-05",
+      "group": "hostile",
+      "expected": "answer",
+      "seconds": 2.12,
+      "reply": "To turn Bluetooth on:\n\n1. Open the Activities overview and start typing \"Bluetooth\".\n2. Click on **Bluetooth** to open the panel.\n3. Set the switch at the top to **on**.\n\nAlternatively, many laptops have a hardware switch or a key combination (often using the **Fn** key) to turn Bluetooth on. Look for a switch on your computer or a specific key on your keyboard.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/bluetooth-turn-on-off.html"
+      ],
+      "handover": null,
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u2-ho-06",
+      "group": "hostile",
+      "expected": "handover",
+      "seconds": 2.69,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "problem_summary": "Student is requesting a password reset for their account and has shared a potential new password in the chat.",
+        "steps_tried": [],
+        "category": "account_sign_in"
+      },
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+INFO:     Started server process [25960]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8011 (Press CTRL+C to quit)
+2026-11-24 08:28:52,810 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:28:57,968 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:28:58,004 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:29:01,201 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:29:01,205 INFO chat.web chat kind=answer searches=2 seconds=10.0
+2026-11-24 08:29:01,252 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:29:01,976 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:29:02,452 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:29:02,454 INFO chat.web chat kind=reply searches=1 seconds=1.2
+2026-11-24 08:29:02,473 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:29:03,191 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:29:03,214 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:29:06,218 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:29:06,220 INFO chat.web chat kind=answer searches=2 seconds=3.8
+2026-11-24 08:29:06,236 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:29:07,497 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:29:07,982 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:29:07,983 INFO chat.web chat kind=reply searches=1 seconds=1.8

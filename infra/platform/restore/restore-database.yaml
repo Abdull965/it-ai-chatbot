@@ -1,0 +1,106 @@
+# Used by 09-restore-database.ps1. A volume made from the off-site backup, and a job that loads the dump
+# on it into the live, empty chatbot database.
+#
+# This is the second pod that holds the database owner's login (the other is the table job), and like
+# that one it lasts a minute. It runs in the chatbot namespace with the label the database's network
+# rule asks for, because the database accepts connections from nowhere else.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: restored-dump
+  namespace: chatbot
+spec:
+  accessModes: [ReadWriteOnce]
+  storageClassName: "{{STORAGE_CLASS}}"
+  resources:
+    requests:
+      storage: 1Gi
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: restore-database
+  namespace: chatbot
+spec:
+  # One attempt, so a failure is reported as it happened. The load is all or nothing (one transaction):
+  # a failed one leaves the database empty, and the script can simply be run again.
+  backoffLimit: 0
+  template:
+    metadata:
+      labels:
+        app: restore-database
+        chatbot/db-access: "true"
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+      enableServiceLinks: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 26               # the "postgres" user in the database image
+        runAsGroup: 26
+        fsGroup: 26
+        seccompProfile: { type: RuntimeDefault }
+      containers:
+        - name: restore
+          # The database's own image, so pg_restore matches the server exactly.
+          image: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+          imagePullPolicy: IfNotPresent
+          command: ["/bin/sh", "-ec"]
+          args:
+            - |
+              # A pod's first connection can be refused for a moment (fault 5 in the troubleshooting log).
+              tries=0
+              until pg_isready --quiet --timeout=5; do
+                tries=$((tries + 1))
+                [ "$tries" -lt 12 ] || { echo "The database did not accept a connection within a minute."; exit 1; }
+                sleep 5
+              done
+              echo "TAKEN_AT $(cat /dump/taken-at.txt)"
+              echo "DUMP_BYTES $(stat -c %s /dump/chatbot.dump)"
+              # The dump also names the pgvector extension. The database already has it (an
+              # administrator made it when the database was created) and the owner's login may not
+              # touch it, so those entries are left out and everything else is loaded.
+              pg_restore --list /dump/chatbot.dump | grep -v ' EXTENSION ' > /tmp/contents.txt
+              pg_restore --no-owner --exit-on-error --single-transaction --use-list=/tmp/contents.txt --dbname="$PGDATABASE" /dump/chatbot.dump
+              psql -At --set=ON_ERROR_STOP=1 <<'SQL'
+              select 'DOCUMENTS ' || count(*) from documents;
+              select 'PASSAGES ' || count(*) from passages;
+              select 'TICKETS ' || count(*) from tickets;
+              select 'DOCUMENTS_MD5 ' || coalesce(md5(string_agg(md5(documents::text), '' order by documents::text)), 'none') from documents;
+              select 'PASSAGES_MD5 ' || coalesce(md5(string_agg(md5(passages::text), '' order by passages::text)), 'none') from passages;
+              select 'TICKETS_MD5 ' || coalesce(md5(string_agg(md5(tickets::text), '' order by tickets::text)), 'none') from tickets;
+              SQL
+              echo RESTORE_DONE
+          env:
+            - { name: PGHOST, value: chatbot-db-rw.chatbot }
+            - { name: PGDATABASE, value: chatbot }
+            - name: PGUSER
+              valueFrom:
+                secretKeyRef: { name: chatbot-db-app, key: username }
+            - name: PGPASSWORD
+              valueFrom:
+                secretKeyRef: { name: chatbot-db-app, key: password }
+            - { name: PGSSLMODE, value: verify-full }
+            - { name: PGSSLROOTCERT, value: /etc/chatbot-db-ca/ca.crt }
+            - { name: PGCONNECT_TIMEOUT, value: "15" }
+          volumeMounts:
+            - { name: dump, mountPath: /dump, readOnly: true }
+            - { name: tmp, mountPath: /tmp }
+            - { name: db-ca, mountPath: /etc/chatbot-db-ca, readOnly: true }
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: { drop: [ALL] }
+          resources:
+            requests: { cpu: 100m, memory: 256Mi }
+            limits: { memory: 1Gi }
+      volumes:
+        - name: dump
+          persistentVolumeClaim:
+            claimName: restored-dump
+        - name: tmp
+          emptyDir: {}
+        - name: db-ca
+          secret:
+            secretName: chatbot-db-ca
+            items: [{ key: ca.crt, path: ca.crt }]

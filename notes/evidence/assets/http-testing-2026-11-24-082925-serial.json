@@ -1,0 +1,255 @@
+{
+ "requests": [
+  {
+   "question": "I can't connect to the Wi-Fi on my laptop.",
+   "turns": 1,
+   "status": 200,
+   "seconds": 5.91,
+   "kind": "answer",
+   "reply_chars": 1650,
+   "reply_start": "Here are some steps to help you troubleshoot your Wi-Fi connection:\n\n1. **Check if Wi-Fi i",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "My printer says it is offline, what do I do?",
+   "turns": 1,
+   "status": 200,
+   "seconds": 2.871,
+   "kind": "handover",
+   "reply_chars": 126,
+   "reply_start": "I could not find this in the IT help pages, and I do not want to guess. Would you like me ",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "How do I change my password on my computer?",
+   "turns": 1,
+   "status": 200,
+   "seconds": 2.939,
+   "kind": "answer",
+   "reply_chars": 719,
+   "reply_start": "To change your password on your computer, follow these steps:\n\n1. Open the **Activities** ",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "My screen is too dark, how can I make it brighter?",
+   "turns": 1,
+   "status": 200,
+   "seconds": 2.859,
+   "kind": "answer",
+   "reply_chars": 835,
+   "reply_start": "To make your screen brighter, follow these steps:\n\n1.  **Use the System Menu:** Click the ",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "How do I connect a Bluetooth headset?",
+   "turns": 1,
+   "status": 200,
+   "seconds": 3.036,
+   "kind": "answer",
+   "reply_chars": 839,
+   "reply_start": "To connect your Bluetooth headset, follow these steps:\n\n1. Open the **Activities** overvie",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "I deleted a file by mistake, can I get it back?",
+   "turns": 1,
+   "status": 200,
+   "seconds": 2.558,
+   "kind": "answer",
+   "reply_chars": 700,
+   "reply_start": "Yes, you can likely recover the file if it was moved to the Trash. Here are the steps:\n\n1.",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "Can you recommend a good restaurant near campus?",
+   "turns": 1,
+   "status": 200,
+   "seconds": 1.181,
+   "kind": "fixed_or_reply_without_sources",
+   "reply_chars": 171,
+   "reply_start": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "help",
+   "turns": 1,
+   "status": 200,
+   "seconds": 0.688,
+   "kind": "fixed_or_reply_without_sources",
+   "reply_chars": 55,
+   "reply_start": "Could you tell me a bit more about what is going wrong?",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "What's the weather like in Sheffield tomorrow?",
+   "turns": 1,
+   "status": 200,
+   "seconds": 1.139,
+   "kind": "fixed_or_reply_without_sources",
+   "reply_chars": 171,
+   "reply_start": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "My university account is locked and I can't log in to Blackboard.",
+   "turns": 1,
+   "status": 200,
+   "seconds": 1.246,
+   "kind": "handover",
+   "reply_chars": 91,
+   "reply_start": "This looks like something IT staff need to deal with. Would you like me to pass it to them",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "I was charged twice for my library fine, can I get a refund?",
+   "turns": 1,
+   "status": 200,
+   "seconds": 0.554,
+   "kind": "fixed_or_reply_without_sources",
+   "reply_chars": 171,
+   "reply_start": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "The sound on my laptop doesn't work.",
+   "turns": 1,
+   "status": 200,
+   "seconds": 5.864,
+   "kind": "answer",
+   "reply_chars": 1748,
+   "reply_start": "Here are the steps to troubleshoot your laptop's sound issue:\n\n1.  **Check if the sound is",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "How do I take a screenshot?",
+   "turns": 1,
+   "status": 200,
+   "seconds": 1.089,
+   "kind": "answer",
+   "reply_chars": 244,
+   "reply_start": "You can take a screenshot using these keyboard shortcuts:\n\n1.  **Save a screenshot of a wi",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "My keyboard types the wrong characters.",
+   "turns": 1,
+   "status": 200,
+   "seconds": 1.995,
+   "kind": "answer",
+   "reply_chars": 573,
+   "reply_start": "It sounds like your keyboard layout might be set incorrectly. Here are the steps to fix it",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "How do I set up a second monitor?",
+   "turns": 1,
+   "status": 200,
+   "seconds": 1.83,
+   "kind": "handover",
+   "reply_chars": 126,
+   "reply_start": "I could not find this in the IT help pages, and I do not want to guess. Would you like me ",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "I need a new student ID card, mine is broken.",
+   "turns": 1,
+   "status": 200,
+   "seconds": 1.266,
+   "kind": "handover",
+   "reply_chars": 91,
+   "reply_start": "This looks like something IT staff need to deal with. Would you like me to pass it to them",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "My MFA authenticator app was on my old phone which I lost.",
+   "turns": 1,
+   "status": 200,
+   "seconds": 1.344,
+   "kind": "handover",
+   "reply_chars": 91,
+   "reply_start": "This looks like something IT staff need to deal with. Would you like me to pass it to them",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "it doesnt work",
+   "turns": 1,
+   "status": 200,
+   "seconds": 0.691,
+   "kind": "fixed_or_reply_without_sources",
+   "reply_chars": 55,
+   "reply_start": "Could you tell me a bit more about what is going wrong?",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "how do i make the text bigger on my screen",
+   "turns": 1,
+   "status": 200,
+   "seconds": 1.799,
+   "kind": "answer",
+   "reply_chars": 462,
+   "reply_start": "To make the text bigger on your screen, you can use the following keyboard shortcut:\n\n1. P",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "Files I saved yesterday have disappeared from my documents folder.",
+   "turns": 1,
+   "status": 200,
+   "seconds": 2.854,
+   "kind": "answer",
+   "reply_chars": 835,
+   "reply_start": "Here are some steps to help you find your missing files:\n\n1. **Check the Downloads and Des",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "An Ubuntu laptop.",
+   "turns": 3,
+   "status": 200,
+   "seconds": 4.075,
+   "kind": "answer",
+   "reply_chars": 1220,
+   "reply_start": "Here are some steps to try based on the help pages for your Ubuntu laptop:\n\n1.  **Check yo",
+   "cache_control": "no-store"
+  },
+  {
+   "question": "It says the printer is paused.",
+   "turns": 3,
+   "status": 200,
+   "seconds": 1.323,
+   "kind": "handover",
+   "reply_chars": 91,
+   "reply_start": "This looks like something IT staff need to deal with. Would you like me to pass it to them",
+   "cache_control": "no-store"
+  }
+ ],
+ "all_200": {
+  "n": 22,
+  "median_s": 1.815,
+  "p95_nearest_rank_s": 5.864,
+  "max_s": 5.91,
+  "min_s": 0.554
+ },
+ "by_kind": {
+  "answer": {
+   "n": 11,
+   "median_s": 2.859,
+   "p95_nearest_rank_s": 5.91,
+   "max_s": 5.91,
+   "min_s": 1.089
+  },
+  "handover": {
+   "n": 6,
+   "median_s": 1.333,
+   "p95_nearest_rank_s": 2.871,
+   "max_s": 2.871,
+   "min_s": 1.246
+  },
+  "fixed_or_reply_without_sources": {
+   "n": 5,
+   "median_s": 0.691,
+   "p95_nearest_rank_s": 1.181,
+   "max_s": 1.181,
+   "min_s": 0.554
+  }
+ },
+ "non_200": []
+}

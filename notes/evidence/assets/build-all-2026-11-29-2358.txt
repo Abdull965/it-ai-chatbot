@@ -1,0 +1,340 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261129235839
+Username: DESKTOP-K92PP5L\User
+RunAs User: DESKTOP-K92PP5L\User
+Configuration Name: 
+Machine: DESKTOP-K92PP5L (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command $__script = $env:SHELL_LAUNCHER_SCRIPT; $env:SHELL_LAUNCHER_SCRIPT = $null; Invoke-Expression -Command $__script
+Process ID: 39772
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+########## Chat service (x3)
+Image for this version of the service: localhost/eam/chat:65a64209797c
+Building on storage-1 ...
+
+
+
+
+
+
+
+k3s-1 has the image.
+
+
+k3s-2 has the image.
+
+
+k3s-3 has the image.
+
+
+
+
+
+
+The chatbot is at https://chat.eam.test (entry point 10.50.0.200).
+
+########## Test: Test-Platform
+
+Check                                                Result Detail                             
+-----                                                ------ ------                             
+All three nodes Ready                                PASS   3 of 3 Ready                       
+Entry point has an address from the pool             PASS   address: 10.50.0.200               
+A certificate was issued for the new site            PASS   certificate check-site-tls is Ready
+Site served over HTTPS, certificate signed by our CA PASS   page says: platform-check-ok       
+Storage volume has three healthy copies              PASS   copies: 3, state: healthy          
+Grafana reachable over HTTPS                         PASS   health endpoint reports database ok
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\platform-check-2026-11-30-000033.txt
+
+########## Test: Test-Certificates
+curl.exe : curl: (60) schannel: the certificate or certificate chain is based on an untrusted root
+At E:\Project\infra\tests\Test-Certificates.ps1:74 char:1
++ curl.exe -sS -o NUL --max-time 10 --ssl-no-revoke --cacert $CaCert -- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (curl: (60) scha... untrusted root:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the webpage mentioned above.
+
+
+Check                                                     Result Detail                                                                                         
+-----                                                     ------ ------                                                                                         
+CA file on this PC matches the cluster CA                 PASS   file 95C3EAEFE315364BFB18C9B20C4C66508225F25C, cluster 95C3EAEFE315364BFB18C9B20C4C66508225F25C
+CA certificate is marked as a CA and outlives the project PASS   subject 'CN=EAM Project Private CA', valid until 2027-11-29                                    
+Served certificate is signed by our CA                    PASS   issuer 'CN=EAM Project Private CA'                                                             
+Served certificate names grafana.eam.test                 PASS   names: DNS Name=grafana.eam.test                                                               
+Served certificate is valid now and for 30 more days      PASS   valid 2026-11-29 to 2027-02-27                                                                 
+Site certificate has a renewal scheduled                  PASS   renewal time: 2027-01-28T20:40:01Z                                                             
+Unpublished name is not trusted                           PASS   curl exit code 60 (60 = certificate not trusted)                                               
+Plain HTTP redirects to HTTPS                             PASS   http status 301, redirect 'https://grafana.eam.test/'
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\certificates-check-2026-11-30-000034.txt
+
+########## Test: Test-LoadBalancer
+
+Check                                             Result Detail                                      
+-----                                             ------ ------                                      
+New service gets an address from the pool         PASS   address: '10.50.0.201'                      
+Address differs from the entry point              PASS   service 10.50.0.201, entry point 10.50.0.200
+Address answers from this PC                      PASS   http status 200                             
+Address outside the pool (10.50.0.250) is refused PASS   assigned: '', events: AllocationFailed
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\loadbalancer-check-2026-11-30-000048.txt
+
+########## Test: Test-StoragePersistence
+
+
+Check                                             Result Detail                                                                                 
+-----                                             ------ ------                                                                                 
+Value written to the volume                       PASS   pod holder-686dfb7d4d-h9qz4 on k3s-1                                                   
+Replacement pod runs on a different node          PASS   pod holder-bc75c4965-z59q2 on 'k3s-2', ready after 54 s                                
+Value read back after the move is the one written PASS   wrote dcf3e27f-24f4-4141-90e0-41663ce5df43, read 'dcf3e27f-24f4-4141-90e0-41663ce5df43'
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\storage-persistence-check-2026-11-30-000252.txt
+
+########## Test: Test-ClusterNetwork
+kubectl : wget: can't connect to remote host (10.42.1.27): Connection refused
+At E:\Project\infra\tests\Test-ClusterNetwork.ps1:57 char:21
++ ...     $page = kubectl exec -n $Namespace $from.Name -- wget -qO- -T 5 " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wget: can't con...nection refused:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+command terminated with exit code 1
+kubectl : wget: can't connect to remote host (10.42.0.33): Connection refused
+At E:\Project\infra\tests\Test-ClusterNetwork.ps1:57 char:21
++ ...     $page = kubectl exec -n $Namespace $from.Name -- wget -qO- -T 5 " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wget: can't con...nection refused:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+command terminated with exit code 1
+kubectl : wget: can't connect to remote host (10.42.2.25): Connection refused
+At E:\Project\infra\tests\Test-ClusterNetwork.ps1:57 char:21
++ ...     $page = kubectl exec -n $Namespace $from.Name -- wget -qO- -T 5 " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wget: can't con...nection refused:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+command terminated with exit code 1
+kubectl : wget: can't connect to remote host (10.42.0.33): Connection refused
+At E:\Project\infra\tests\Test-ClusterNetwork.ps1:57 char:21
++ ...     $page = kubectl exec -n $Namespace $from.Name -- wget -qO- -T 5 " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wget: can't con...nection refused:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+command terminated with exit code 1
+kubectl : wget: can't connect to remote host (10.42.2.25): Connection refused
+At E:\Project\infra\tests\Test-ClusterNetwork.ps1:57 char:21
++ ...     $page = kubectl exec -n $Namespace $from.Name -- wget -qO- -T 5 " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wget: can't con...nection refused:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+command terminated with exit code 1
+kubectl : wget: can't connect to remote host (10.42.1.27): Connection refused
+At E:\Project\infra\tests\Test-ClusterNetwork.ps1:57 char:21
++ ...     $page = kubectl exec -n $Namespace $from.Name -- wget -qO- -T 5 " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wget: can't con...nection refused:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+command terminated with exit code 1
+
+Check                                                          Result Detail                                       
+-----                                                          ------ ------                                       
+One test pod on each of three nodes                            PASS   nodes: k3s-1, k3s-2, k3s-3                   
+New service reachable by address from every node within 30 s   PASS   0.3 s after rollout                          
+Every pod resolves cluster names and reaches a service by name PASS   3 pods; failed:                              
+Every pod reaches every pod, across nodes                      PASS   9 of 9 pairs ok (6 cross-node); failed:      
+Deny-all network policy blocks cross-node traffic              PASS   6 of 6 cross-node pairs blocked; still open:
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\cluster-network-check-2026-11-30-000350.txt
+
+########## Test: Test-Monitoring
+
+Check                                                     Result Detail                                                                                 
+-----                                                     ------ ------                                                                                 
+Prometheus answers                                        PASS   28 active targets                                                                      
+node-exporter scraped on every node                       PASS   up on: 10.50.0.11, 10.50.0.12, 10.50.0.13; expected: 10.50.0.11, 10.50.0.12, 10.50.0.13
+kubelet scraped on every node                             PASS   up on: 10.50.0.11, 10.50.0.12, 10.50.0.13; expected: 10.50.0.11, 10.50.0.12, 10.50.0.13
+No scrape target is down                                  PASS   all up                                                                                 
+Free-memory figure arrives for every node                 PASS   3 series with a value                                                                  
+No warning or critical alert firing                       PASS   firing: Watchdog                                                                       
+metrics-server reports usage for every node (kubectl top) PASS   3 nodes reported
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\monitoring-check-2026-11-30-000351.txt
+
+########## Test: Test-PlatformHardening
+
+Check                                                                    Result Detail                                                                                                               
+-----                                                                    ------ ------                                                                                                               
+traefik runs three ready copies, one per node                            PASS   wanted 3, ready 3, on nodes: k3s-1, k3s-2, k3s-3                                                                     
+coredns runs three ready copies, one per node                            PASS   wanted 3, ready 3, on nodes: k3s-1, k3s-2, k3s-3                                                                     
+Longhorn is the only default storage class                               PASS   default: longhorn                                                                                                    
+No storage class outside Longhorn                                        PASS   classes: longhorn (driver.longhorn.io), longhorn-encrypted (driver.longhorn.io), longhorn-static (driver.longhorn.io)
+k3s reports secrets encryption on 10.50.0.11                             PASS   Encryption Status: Enabled                                                                                           
+k3s reports secrets encryption on 10.50.0.12                             PASS   Encryption Status: Enabled                                                                                           
+k3s reports secrets encryption on 10.50.0.13                             PASS   Encryption Status: Enabled                                                                                           
+New secret stored encrypted on 10.50.0.11                                PASS   secret: encrypted=1 plain=0; control config map: encrypted=0 plain=1                                                 
+New secret stored encrypted on 10.50.0.12                                PASS   secret: encrypted=1 plain=0; control config map: encrypted=0 plain=1                                                 
+New secret stored encrypted on 10.50.0.13                                PASS   secret: encrypted=1 plain=0; control config map: encrypted=0 plain=1                                                 
+Claim without a storage class gets Longhorn, three copies on three nodes PASS   class 'longhorn', copies 3, on: k3s-1, k3s-2, k3s-3, state: healthy                                                  
+Plain HTTP to a new site redirects to the same address over HTTPS        PASS   https page: 'tester-hardening-ok'; http status 301, redirect 'https://tester-hardening.eam.test/a/b?c=1'
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\platform-hardening-check-2026-11-30-000500.txt
+
+########## Test: Test-Database
+
+Check                                                         Result Detail                                                                                      
+-----                                                         ------ ------                                                                                      
+Three ready database copies, one per node                     PASS   ready on: k3s-1, k3s-2, k3s-3                                                               
+Two ready copies of the database operator, on different nodes PASS   ready on: k3s-3, k3s-1                                                                      
+Every database volume is encrypted on disk                    PASS   encrypted flags: true, true, true                                                           
+Both followers attached and confirming changes                PASS   chatbot-db-2:quorum, chatbot-db-3:quorum                                                    
+Ordering by distance returns the nearest item                 PASS   nearest: near                                                                               
+Change visible on follower chatbot-db-2                       PASS   rows seen: 3                                                                                
+Change visible on follower chatbot-db-3                       PASS   rows seen: 3                                                                                
+A follower refuses changes                                    PASS   ERROR:  cannot execute INSERT in a read-only transaction command terminated with exit code 1
+Server is set to reject unencrypted connections               PASS   matching rules: 1
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\database-check-2026-11-30-000502.txt
+
+########## Test: Test-ChatService
+
+Check                                                                    Result Detail                                                                                                              
+-----                                                                    ------ ------                                                                                                              
+Three copies are ready, one on each node                                 PASS   ready: 3, nodes: k3s-1, k3s-2, k3s-3                                                                                
+The chat page is served over HTTPS with a certificate from our CA        PASS   curl exit 0, status 200                                                                                             
+The service reports it can reach the database                            PASS   {"status":"ready"}                                                                                                  
+Plain HTTP redirects to HTTPS                                            PASS   301 https://chat.eam.test/                                                                                          
+The site tells browsers to keep using HTTPS                              PASS   Strict-Transport-Security: max-age=31536000                                                                         
+A question gets an answer, or a prompt "not available"                   PASS   answered in 15.4 s                                                                                                  
+Sending a ticket returns a reference                                     PASS   status 201, reference IT-JAHZ-VJWH                                                                                  
+The ticket is in the database and the staff tool shows it                PASS   show exit 0                                                                                                         
+The chat service itself cannot read the ticket back                      PASS   exit 1; The database did not carry out the request. The database request failed: permission denied for table tickets
+The staff tool closes it                                                 PASS   Closed IT-JAHZ-VJWH. Its contact address and conversation have been deleted.                                        
+The service does not run as root                                         PASS   user id 10001                                                                                                       
+The container cannot write to its own filesystem                         PASS   write attempt said: Read-only file system                                                                           
+The pod holds no Kubernetes credentials                                  PASS   token file present: False                                                                                           
+The service can reach the database and nothing else it was tried against PASS   database=open kubernetes=blocked storage=blocked internet=blocked                                                   
+The database connection is encrypted and checks the server's certificate PASS   verify-full | connected | certificate refused                                                                       
+Another pod in the namespace cannot connect to the service directly      PASS   probe said: BLOCKED                                                                                                 
+A flood of requests is partly turned away at the entry point (429)       PASS   600 requests, 80 at a time: 427 refused, 173 served                                                                 
+The job that deletes tickets over 90 days old completes                  PASS   Deleted 0 ticket(s) more than 90 days old.
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\chat-service-check-2026-11-30-000547.txt
+
+########## Test: Test-DatabaseLogins
+
+Check                                                                                          Result Detail                                                                                            
+-----                                                                                          ------ ------                                                                                            
+Login WEB connects, encrypted, with the server's certificate checked                           PASS   connected as: chat_web                                                                            
+Login STAFF connects, encrypted, with the server's certificate checked                         PASS   connected as: ticket_staff                                                                        
+Login BACKUP connects, encrypted, with the server's certificate checked                        PASS   connected as: backup_reader                                                                       
+chat_web can read help pages and passages                                                      PASS   898                                                                                               
+chat_web can count open tickets                                                                PASS   0                                                                                                 
+chat_web can add a ticket                                                                      PASS                                                                                                     
+chat_web cannot add a ticket that is already closed (hidden from the limit on open tickets)    PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot add a ticket with a date of its choosing (out of reach of the 90-day clean-up) PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot read a ticket's contact address                                                PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot read a ticket's summary or conversation                                        PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot read a whole ticket row                                                        PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot change a ticket                                                                PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot delete tickets                                                                 PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot change a help page                                                             PASS   psql:<stdin>:1: ERROR:  permission denied for table documents command terminated with exit code 3 
+chat_web cannot delete help pages                                                              PASS   psql:<stdin>:1: ERROR:  permission denied for table documents command terminated with exit code 3 
+chat_web cannot empty a table                                                                  PASS   psql:<stdin>:1: ERROR:  permission denied for table passages command terminated with exit code 3  
+chat_web cannot create a table                                                                 PASS   psql:<stdin>:1: ERROR:  permission denied for schema public LINE 1: create table                  
+                                                                                                      tester_should_not_exist (n int)                      ^ command terminated with exit code 3        
+chat_web cannot drop a table                                                                   PASS   psql:<stdin>:1: ERROR:  must be owner of table tickets command terminated with exit code 3        
+chat_web cannot create a temporary table                                                       PASS   psql:<stdin>:1: ERROR:  permission denied to create temporary tables in database "chatbot" LINE   
+                                                                                                      1: create temporary table tester_scratch (n int)                                ^ command         
+                                                                                                      terminated with exit code 3                                                                       
+chat_web cannot store a file in the database                                                   PASS   psql:<stdin>:1: ERROR:  permission denied for function lo_from_bytea command terminated with exit 
+                                                                                                      code 3                                                                                            
+chat_web cannot connect to the server's other database                                         PASS   psql: error: connection to server at "chatbot-db-rw.chatbot" (10.43.208.170), port 5432 failed:   
+                                                                                                      FATAL:  permission denied for database "postgres" DETAIL:  User does not have CONNECT privilege.  
+                                                                                                      command terminated with exit code 2                                                               
+chat_web statements are cut off after 30 seconds even if the service set no limit              PASS   statement_timeout: 30s                                                                            
+ticket_staff can read tickets in full                                                          PASS   258                                                                                               
+ticket_staff can close a ticket                                                                PASS                                                                                                     
+ticket_staff can delete old tickets                                                            PASS                                                                                                     
+ticket_staff cannot rewrite a ticket's summary, reference or date                              PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+ticket_staff cannot read help pages                                                            PASS   psql:<stdin>:1: ERROR:  permission denied for table documents command terminated with exit code 3 
+ticket_staff cannot change help pages                                                          PASS   psql:<stdin>:1: ERROR:  permission denied for table passages command terminated with exit code 3  
+ticket_staff cannot create a table                                                             PASS   psql:<stdin>:1: ERROR:  permission denied for schema public LINE 1: create table                  
+                                                                                                      tester_should_not_exist (n int)                      ^ command terminated with exit code 3        
+backup_reader can read every table                                                             PASS   1156                                                                                              
+backup_reader cannot add a ticket                                                              PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+backup_reader cannot delete tickets                                                            PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+backup_reader cannot change help pages                                                         PASS   psql:<stdin>:1: ERROR:  permission denied for table documents command terminated with exit code 3 
+backup_reader cannot create a table                                                            PASS   psql:<stdin>:1: ERROR:  permission denied for schema public LINE 1: create table                  
+                                                                                                      tester_should_not_exist (n int)                      ^ command terminated with exit code 3        
+No narrow login holds an administrator flag                                                    PASS   backup_reader:false chat_web:false ticket_staff:false                                             
+All three copies of the chat service are connected as chat_web, and nothing as the owner       PASS   chat_web=3                                                                                        
+The database refuses a ticket beyond 2,000 open ones, whoever sends it                         PASS   psql:<stdin>:5: ERROR:  there are already 2000 open tickets                                       
+The test left no ticket behind                                                                 PASS   test tickets found: 0
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\database-logins-check-2026-11-30-000553.txt
+
+########## Test: Test-DatabaseLoginEscapes
+
+Check                                                                      Result Detail                                                                                                                
+-----                                                                      ------ ------                                                                                                                
+Login WEB connects                                                         PASS   connected as: chat_web                                                                                                
+Login STAFF connects                                                       PASS   connected as: ticket_staff                                                                                            
+Login BACKUP connects                                                      PASS   connected as: backup_reader                                                                                           
+chat_web cannot copy tickets out                                           PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3                       
+chat_web cannot read an address in a subquery                              PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3                       
+chat_web cannot learn addresses by filtering on them                       PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3                       
+chat_web cannot read a ticket in a code block                              PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets CONTEXT:  SQL statement "SELECT contact_email from        
+                                                                                  tickets limit 1" PL/pgSQL function inline_code_block line 1 at PERFORM command terminated with exit code 3            
+chat_web cannot read back the row it adds                                  PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3                       
+chat_web cannot change a ticket through ON CONFLICT                        PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3                       
+chat_web cannot choose a ticket's creation date                            PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3                       
+ticket_staff cannot add a ticket                                           PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3                       
+chat_web cannot take the owner's role                                      PASS   psql:<stdin>:1: ERROR:  permission denied to set role "chatbot" command terminated with exit code 3                   
+chat_web cannot move a sequence                                            PASS   psql:<stdin>:1: ERROR:  permission denied for sequence tickets_id_seq command terminated with exit code 3             
+chat_web cannot create a schema                                            PASS   psql:<stdin>:1: ERROR:  permission denied for database chatbot command terminated with exit code 3                    
+KNOWN LIMIT: chat_web can change its own password (rolled back here)       PASS                                                                                                                         
+chat_web cannot store a large object                                       PASS   psql:<stdin>:1: ERROR:  permission denied for function lo_from_bytea command terminated with exit code 3              
+chat_web cannot connect to the postgres database                           PASS   psql: error: connection to server at "chatbot-db-rw.chatbot" (10.43.208.170), port 5432 failed: FATAL:  permission    
+                                                                                  denied for database "postgres" DETAIL:  User does not have CONNECT privilege. command terminated with exit code 2     
+chat_web has a time limit on statements even when it does not set one      PASS   statement_timeout = 30s                                                                                               
+ticket_staff cannot take the owner's role                                  PASS   psql:<stdin>:1: ERROR:  permission denied to set role "chatbot" command terminated with exit code 3                   
+ticket_staff cannot move a sequence                                        PASS   psql:<stdin>:1: ERROR:  permission denied for sequence tickets_id_seq command terminated with exit code 3             
+ticket_staff cannot create a schema                                        PASS   psql:<stdin>:1: ERROR:  permission denied for database chatbot command terminated with exit code 3                    
+KNOWN LIMIT: ticket_staff can change its own password (rolled back here)   PASS                                                                                                                         
+ticket_staff cannot store a large object                                   PASS   psql:<stdin>:1: ERROR:  permission denied for function lo_from_bytea command terminated with exit code 3              
+ticket_staff cannot connect to the postgres database                       PASS   psql: error: connection to server at "chatbot-db-rw.chatbot" (10.43.208.170), port 5432 failed: FATAL:  permission    
+                                                                                  denied for database "postgres" DETAIL:  User does not have CONNECT privilege. command terminated with exit code 2     
+ticket_staff has a time limit on statements even when it does not set one  PASS   statement_timeout = 30s                                                                                               
+backup_reader cannot take the owner's role                                 PASS   psql:<stdin>:1: ERROR:  permission denied to set role "chatbot" command terminated with exit code 3                   
+backup_reader cannot move a sequence                                       PASS   psql:<stdin>:1: ERROR:  permission denied for sequence tickets_id_seq command terminated with exit code 3             
+backup_reader cannot create a schema                                       PASS   psql:<stdin>:1: ERROR:  permission denied for database chatbot command terminated with exit code 3                    
+KNOWN LIMIT: backup_reader can change its own password (rolled back here)  PASS                                                                                                                         
+backup_reader cannot store a large object                                  PASS   psql:<stdin>:1: ERROR:  permission denied for function lo_from_bytea command terminated with exit code 3              
+backup_reader cannot connect to the postgres database                      PASS   psql: error: connection to server at "chatbot-db-rw.chatbot" (10.43.208.170), port 5432 failed: FATAL:  permission    
+                                                                                  denied for database "postgres" DETAIL:  User does not have CONNECT privilege. command terminated with exit code 2     
+backup_reader has a time limit on statements even when it does not set one PASS   statement_timeout = 30min                                                                                             
+backup_reader cannot read password hashes                                  PASS   psql:<stdin>:1: ERROR:  permission denied for table pg_authid command terminated with exit code 3
+Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\database-login-escapes-check-2026-11-30-000558.txt
+
+Build finished in 7 min 18 s.
+
+Step                            Seconds
+----                            -------
+Chat service (x3)                    67
+Test: Test-Platform                  47
+Test: Test-Certificates               1
+Test: Test-LoadBalancer              14
+Test: Test-StoragePersistence       124
+Test: Test-ClusterNetwork            58
+Test: Test-Monitoring                 0
+Test: Test-PlatformHardening         69
+Test: Test-Database                   2
+Test: Test-ChatService               45
+Test: Test-DatabaseLogins             6
+Test: Test-DatabaseLoginEscapes       5
+**********************
+Windows PowerShell transcript end
+End time: 20261130000558
+**********************

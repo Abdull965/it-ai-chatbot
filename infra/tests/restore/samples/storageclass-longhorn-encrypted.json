@@ -1,0 +1,30 @@
+﻿{
+    "allowVolumeExpansion": true,
+    "apiVersion": "storage.k8s.io/v1",
+    "kind": "StorageClass",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"allowVolumeExpansion\":true,\"apiVersion\":\"storage.k8s.io/v1\",\"kind\":\"StorageClass\",\"metadata\":{\"annotations\":{},\"name\":\"longhorn-encrypted\"},\"parameters\":{\"csi.storage.k8s.io/node-expand-secret-name\":\"longhorn-crypto\",\"csi.storage.k8s.io/node-expand-secret-namespace\":\"longhorn-system\",\"csi.storage.k8s.io/node-publish-secret-name\":\"longhorn-crypto\",\"csi.storage.k8s.io/node-publish-secret-namespace\":\"longhorn-system\",\"csi.storage.k8s.io/node-stage-secret-name\":\"longhorn-crypto\",\"csi.storage.k8s.io/node-stage-secret-namespace\":\"longhorn-system\",\"csi.storage.k8s.io/provisioner-secret-name\":\"longhorn-crypto\",\"csi.storage.k8s.io/provisioner-secret-namespace\":\"longhorn-system\",\"encrypted\":\"true\",\"numberOfReplicas\":\"3\",\"staleReplicaTimeout\":\"2880\"},\"provisioner\":\"driver.longhorn.io\",\"reclaimPolicy\":\"Delete\",\"volumeBindingMode\":\"Immediate\"}\n"
+        },
+        "creationTimestamp": "2026-11-29T20:44:44Z",
+        "name": "longhorn-encrypted",
+        "resourceVersion": "6041",
+        "uid": "8c0980ed-6443-478e-8668-658185d59ba5"
+    },
+    "parameters": {
+        "csi.storage.k8s.io/node-expand-secret-name": "longhorn-crypto",
+        "csi.storage.k8s.io/node-expand-secret-namespace": "longhorn-system",
+        "csi.storage.k8s.io/node-publish-secret-name": "longhorn-crypto",
+        "csi.storage.k8s.io/node-publish-secret-namespace": "longhorn-system",
+        "csi.storage.k8s.io/node-stage-secret-name": "longhorn-crypto",
+        "csi.storage.k8s.io/node-stage-secret-namespace": "longhorn-system",
+        "csi.storage.k8s.io/provisioner-secret-name": "longhorn-crypto",
+        "csi.storage.k8s.io/provisioner-secret-namespace": "longhorn-system",
+        "encrypted": "true",
+        "numberOfReplicas": "3",
+        "staleReplicaTimeout": "2880"
+    },
+    "provisioner": "driver.longhorn.io",
+    "reclaimPolicy": "Delete",
+    "volumeBindingMode": "Immediate"
+}

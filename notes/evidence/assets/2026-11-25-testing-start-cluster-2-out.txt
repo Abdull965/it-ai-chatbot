@@ -1,0 +1,6 @@
+Proxmox nodes are up. Waiting for the Kubernetes nodes inside them ...
+Cluster is up after 37 s.
+NAME    STATUS   ROLES                AGE   VERSION
+k3s-1   Ready    control-plane,etcd   32m   v1.37.2+k3s1
+k3s-2   Ready    control-plane,etcd   32m   v1.37.2+k3s1
+k3s-3   Ready    control-plane,etcd   31m   v1.37.2+k3s1

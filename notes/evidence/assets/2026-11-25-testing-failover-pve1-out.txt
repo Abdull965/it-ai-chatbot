@@ -1,0 +1,2 @@
+Events: E:\Project\infra\proxmox\tests\..\..\..\notes\evidence\assets\pve-failover-2026-11-25-1305-events.txt
+Measurements: E:\Project\infra\proxmox\tests\..\..\..\notes\evidence\assets\pve-failover-2026-11-25-1305.csv

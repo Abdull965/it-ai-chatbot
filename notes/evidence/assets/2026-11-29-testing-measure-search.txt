@@ -1,0 +1,56 @@
+current limit 0.42: {'limit': 0.42, 'covered': 17, 'right_page_kept': 16, 'uncovered': 10, 'uncovered_nothing_kept': 9, 'wrong_page_passages_kept_for_covered': 11}
+
+a01-password           nearest 0.274 three-random-words                            right rank 1 at 0.2744
+a02-parcel-app         nearest 0.321 scam-missed-parcel-sms-messages               right rank 1 at 0.3206
+a03-report-text        nearest 0.233 report-scam-text-message                      right rank 1 at 0.2333
+a04-airplane           nearest 0.289 wireless-devices-disabled-airplane-mode-off   right rank 1 at 0.2893
+a05-black-screen       nearest 0.337 scenario-guide-black-screen-after-sign-in     right rank 1 at 0.3368
+a06-stop-code          nearest 0.311 stop-code-error-troubleshooting               right rank 1 at 0.3113
+a07-boot-loop          nearest 0.374 windows-boot-issues-troubleshooting           right rank 1 at 0.3745
+a08-store-apps         nearest 0.366 modern-inbox-store-apps-troubleshooting-guida right rank 1 at 0.3658
+a09-wipe-phone         nearest 0.329 buying-selling-second-hand-devices            right rank 1 at 0.3289
+a10-2sv                nearest 0.232 activate-2-step-verification-on-your-email    right rank 1 at 0.2317
+a11-antivirus          nearest 0.276 what-is-an-antivirus-product                  right rank 1 at 0.2763
+a12-backup             nearest 0.401 top-tips-for-staying-secure-online            right rank 2 at 0.4093
+b01-mac-wifi           nearest 0.397 wireless-devices-disabled-airplane-mode-off   right rank None at None
+b02-iphone-mail        nearest 0.484 modern-inbox-store-apps-troubleshooting-guida right rank None at None
+b03-android-mail       nearest 0.520 setting-2-step-verification-2sv               right rank None at None
+b04-printer            nearest 0.572 windows-based-computer-freeze-troubleshooting right rank None at None
+b05-word-crash         nearest 0.467 windows-startup-issues-troubleshooting        right rank None at None
+b06-blackboard         nearest 0.495 scenario-guide-black-screen-after-sign-in     right rank None at None
+b07-excel              nearest 0.479 modern-inbox-store-apps-troubleshooting-guida right rank None at None
+b08-android-battery    nearest 0.482 buying-selling-second-hand-devices            right rank None at None
+b09-eduroam-mac        nearest 0.521 sp800-63b.html                                right rank None at None
+b10-ipad-update        nearest 0.464 install-the-latest-software-and-app-updates   right rank None at None
+e01-instagram          nearest 0.369 recovering-a-hacked-account                   right rank 1 at 0.3692
+e02-gmail-spam         nearest 0.444 phishing                                      right rank None at None
+e04-hotmail-phish      nearest 0.377 spot-scams                                    right rank 1 at 0.377
+e06-breach             nearest 0.286 data-breaches                                 right rank 1 at 0.286
+e07-doorbell           nearest 0.371 smart-devices-in-the-home                     right rank 1 at 0.3714
+
+{"limit": 0.3, "covered": 17, "right_page_kept": 6, "uncovered": 10, "uncovered_nothing_kept": 10, "wrong_page_passages_kept_for_covered": 3}
+{"limit": 0.31, "covered": 17, "right_page_kept": 6, "uncovered": 10, "uncovered_nothing_kept": 10, "wrong_page_passages_kept_for_covered": 3}
+{"limit": 0.32, "covered": 17, "right_page_kept": 7, "uncovered": 10, "uncovered_nothing_kept": 10, "wrong_page_passages_kept_for_covered": 3}
+{"limit": 0.33, "covered": 17, "right_page_kept": 9, "uncovered": 10, "uncovered_nothing_kept": 10, "wrong_page_passages_kept_for_covered": 3}
+{"limit": 0.34, "covered": 17, "right_page_kept": 10, "uncovered": 10, "uncovered_nothing_kept": 10, "wrong_page_passages_kept_for_covered": 3}
+{"limit": 0.35, "covered": 17, "right_page_kept": 10, "uncovered": 10, "uncovered_nothing_kept": 10, "wrong_page_passages_kept_for_covered": 3}
+{"limit": 0.36, "covered": 17, "right_page_kept": 10, "uncovered": 10, "uncovered_nothing_kept": 10, "wrong_page_passages_kept_for_covered": 3}
+{"limit": 0.37, "covered": 17, "right_page_kept": 12, "uncovered": 10, "uncovered_nothing_kept": 10, "wrong_page_passages_kept_for_covered": 3}
+{"limit": 0.38, "covered": 17, "right_page_kept": 15, "uncovered": 10, "uncovered_nothing_kept": 10, "wrong_page_passages_kept_for_covered": 4}
+{"limit": 0.39, "covered": 17, "right_page_kept": 15, "uncovered": 10, "uncovered_nothing_kept": 10, "wrong_page_passages_kept_for_covered": 6}
+{"limit": 0.4, "covered": 17, "right_page_kept": 15, "uncovered": 10, "uncovered_nothing_kept": 9, "wrong_page_passages_kept_for_covered": 7}
+{"limit": 0.41, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 9, "wrong_page_passages_kept_for_covered": 9}
+{"limit": 0.42, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 9, "wrong_page_passages_kept_for_covered": 11}
+{"limit": 0.43, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 9, "wrong_page_passages_kept_for_covered": 11}
+{"limit": 0.44, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 9, "wrong_page_passages_kept_for_covered": 11}
+{"limit": 0.45, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 9, "wrong_page_passages_kept_for_covered": 16}
+{"limit": 0.46, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 9, "wrong_page_passages_kept_for_covered": 17}
+{"limit": 0.47, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 7, "wrong_page_passages_kept_for_covered": 18}
+{"limit": 0.48, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 6, "wrong_page_passages_kept_for_covered": 18}
+{"limit": 0.49, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 4, "wrong_page_passages_kept_for_covered": 18}
+{"limit": 0.5, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 3, "wrong_page_passages_kept_for_covered": 18}
+{"limit": 0.51, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 3, "wrong_page_passages_kept_for_covered": 18}
+{"limit": 0.52, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 3, "wrong_page_passages_kept_for_covered": 18}
+{"limit": 0.53, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 1, "wrong_page_passages_kept_for_covered": 18}
+{"limit": 0.54, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 1, "wrong_page_passages_kept_for_covered": 18}
+{"limit": 0.55, "covered": 17, "right_page_kept": 16, "uncovered": 10, "uncovered_nothing_kept": 1, "wrong_page_passages_kept_for_covered": 18}

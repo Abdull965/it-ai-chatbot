@@ -1,0 +1,19 @@
+﻿
+Check                                                         Result Detail                                                                                                                             
+-----                                                         ------ ------                                                                                                                             
+No failures: 0 failed, outage none                            PASS   site: 3 req, 0 failed, 'none', median 12                                                                                           
+One failure: outage measured on the clock (2 s)               PASS   site: 3 req, 1 failed, '2 s (10:00:01 to 10:00:03)', median 10                                                                     
+Several outages: the longest is chosen (5 s)                  PASS   site: 8 req, 4 failed, '5 s (10:00:04 to 10:00:09)', median 10                                                                     
+Outage still going at the end is reported as such             PASS   site: 3 req, 2 failed, '1 s (10:00:01 to 10:00:02), still down when the log ended', median 10                                      
+Two targets are measured separately                           PASS   site: 2 req, 0 failed, 'none', median 10 | grafana: 2 req, 1 failed, '1 s (10:00:00 to 10:00:01)', median 20                       
+Single target gives one row                                   PASS   grafana: 3 req, 1 failed, '3 s (10:00:01 to 10:00:04)', median 10                                                                  
+Outage across midnight is 4 s                                 PASS   site: 4 req, 2 failed, '4 s (23:59:58 to 00:00:02)', median 10                                                                     
+Median of 10, 20, 30 ms is 20                                 PASS   site: 3 req, 0 failed, 'none', median 20                                                                                           
+empty file gives a clear message, not silence                 PASS   output: '(none): 0 req, 0 failed, 'no measurements in the file', median '                                                          
+header-only file gives a clear message, not silence           PASS   output: '(none): 0 req, 0 failed, 'no measurements in the file', median '                                                          
+Malformed time stops with an error                            PASS   ERROR: Unreadable time 'garbage' for site in                                                                                       
+                                                                     C:\Users\User\AppData\Local\Temp\tester-measure-outage-67fa4e8b1ef841008cfb3a0bd642d159\badtime.csv. Expected HH:mm:ss.            
+Row with missing fields is rejected, not counted as a failure PASS   site: 2 req, 0 failed, 'none', median 10                                                                                           
+
+
+

@@ -1,0 +1,22 @@
+﻿
+Check                                                                                 Result Detail                                                                                                     
+-----                                                                                 ------ ------                                                                                                     
+App login works via chatbot-db-rw from an allowed pod, certificate verified           PASS   sslmode=verify-full, user: chatbot                                                                         
+Application connection is encrypted                                                   PASS   true TLSv1.3                                                                                               
+Unencrypted login is refused                                                          PASS   psql: error: connection to server at "chatbot-db-rw.chatbot.svc" (10.43.178.242), port 5432 failed: FATAL: 
+                                                                                              pg_hba.conf rejects connection for host "10.42.4.84", user "chatbot", database "chatbot", no encryption   
+Wrong password is refused                                                             PASS   psql: error: connection to server at "chatbot-db-rw.chatbot.svc" (10.43.178.242), port 5432 failed: FATAL: 
+                                                                                              password authentication failed for user "chatbot"                                                         
+Database port open to the allowed pod                                                 PASS   pod tester-db-client, label chatbot/db-access=true                                                         
+Database port closed to a pod in another namespace                                    PASS   pod outsider in tester-dbclient                                                                            
+Database port closed to an unlabelled pod in the same namespace                       PASS   pod tester-db-unlabelled in chatbot                                                                        
+App account can create a table with a vector column and write to it                   PASS   1                                                                                                          
+Vector of the wrong size is rejected                                                  PASS   ERROR:  expected 3 dimensions, not 2                                                                       
+App account holds no administrator flags                                              PASS   super,createrole,createdb,replication,bypassrls = false,false,false,false,false                            
+App account cannot create roles, change settings, read server files or add extensions PASS   all four refused                                                                                           
+hnsw index builds on 3000 vectors of 1024 dimensions                                  PASS   rows: 3000; build 1.0 s including about 0.5 s of kubectl overhead                                          
+Nearest-neighbour query uses the hnsw index                                           PASS   execution time 1.454 ms                                                                                    
+Index answers match an exact search (at least 8 of the top 10 at ef_search 400)       PASS   shared with exact top 10: 6 at ef_search 40, 10 at ef_search 400                                           
+
+
+

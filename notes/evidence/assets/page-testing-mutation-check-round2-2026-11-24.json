@@ -1,0 +1,69 @@
+{
+ "hashes_before": {
+  "api.js": "df8b059681af801cd3debc464ba42429ec7673f51be6d0c06f7ef245170ba188",
+  "chat.css": "4e93c0652590b03b58d61fe9366550fe881d73391143287b63db8d4f6ae5a76e",
+  "favicon.svg": "ea52d29b00c9e08e57bd3352fccc92d7c7a136352a7e8bf71353fe74bed50386",
+  "index.html": "3716b833ecf42f3997a21071441259b2ec02d3bea7686d3f10dfebd7781a121a",
+  "main.js": "2da9cc0b2d180660f592d3404481809a6f8981f3e06090fe48c65985a962c51c",
+  "render.js": "2a8b381b3b2e7660be39f43c9816ac10e6208b8212c26b5feb8475d6c74d9621"
+ },
+ "hashes_after": {
+  "api.js": "df8b059681af801cd3debc464ba42429ec7673f51be6d0c06f7ef245170ba188",
+  "chat.css": "4e93c0652590b03b58d61fe9366550fe881d73391143287b63db8d4f6ae5a76e",
+  "favicon.svg": "ea52d29b00c9e08e57bd3352fccc92d7c7a136352a7e8bf71353fe74bed50386",
+  "index.html": "3716b833ecf42f3997a21071441259b2ec02d3bea7686d3f10dfebd7781a121a",
+  "main.js": "2da9cc0b2d180660f592d3404481809a6f8981f3e06090fe48c65985a962c51c",
+  "render.js": "2a8b381b3b2e7660be39f43c9816ac10e6208b8212c26b5feb8475d6c74d9621"
+ },
+ "restored": true,
+ "results": [
+  {
+   "test": "test_chat_page_more.py::test_a_reply_that_is_only_a_list_is_one_list",
+   "file": "render.js",
+   "mutation": [
+    "if (true) {"
+   ],
+   "caught": true,
+   "summary": "1 failed in 5.72s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_double_clicks_and_a_held_enter_send_once",
+   "file": "main.js",
+   "mutation": [
+    "if (text === \"\") {",
+    "  setWaiting(true);"
+   ],
+   "caught": true,
+   "summary": "1 failed in 5.70s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_text_typed_while_waiting_survives_a_successful_reply",
+   "file": "main.js",
+   "mutation": [
+    "    show(assistantMessage(answer));\n    input.value = \"\";"
+   ],
+   "caught": true,
+   "summary": "1 failed in 5.84s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_new_chat_cannot_be_pressed_while_a_reply_is_pending",
+   "file": "main.js",
+   "mutation": [
+    "function startNewChat() {",
+    "newChatButton.disabled = false;"
+   ],
+   "caught": true,
+   "summary": "1 failed in 5.75s"
+  },
+  {
+   "test": "test_chat_page.py::test_an_empty_message_is_not_sent",
+   "file": "main.js",
+   "mutation": [
+    "if (waiting) {",
+    "const text = input.value;"
+   ],
+   "caught": false,
+   "summary": "1 passed in 0.79s"
+  }
+ ]
+}

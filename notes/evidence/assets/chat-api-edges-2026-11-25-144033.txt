@@ -1,0 +1,25 @@
+﻿
+Check                                                               Result Detail                                                                                                                       
+-----                                                               ------ ------                                                                                                                       
+Malformed JSON on /api/chat is refused as invalid_request           PASS   status 422, body {"code":"invalid_request","message":"That message could not be read. Please reload the page and try again."}
+An empty messages list is refused as invalid_request                PASS   status 422, body {"code":"invalid_request","message":"That message could not be read. Please reload the page and try again."}
+An empty body is refused as invalid_request                         PASS   status 422, body {"code":"invalid_request","message":"That message could not be read. Please reload the page and try again."}
+A body that is a JSON list, not an object, is refused               PASS   status 422, body {"code":"invalid_request","message":"That message could not be read. Please reload the page and try again."}
+A body over the limit (1000000 bytes) is refused as too_large       PASS   status 413, body {"code": "too_large", "message": "That request is too large. Please start a new chat."}                     
+A student message of 2,001 characters is refused as invalid_request PASS   status 422, body {"code":"invalid_request","message":"Messages are limited to 2000 characters."}                             
+GET on /api/chat is refused with 405                                PASS   status 405, body {"code":"invalid_request","message":"This address cannot be used that way."}                                
+The 405 answer says which method is allowed                         PASS   Allow: POST                                                                                                                  
+An unknown address gets 404 not_found                               PASS   status 404, body {"code":"not_found","message":"There is nothing at this address."}                                          
+A ticket with an invalid email is refused                           PASS   status 422, body {"code":"invalid_request","message":"Please enter a valid email address."}                                  
+A ticket whose summary contains an email address is refused         PASS   status 422, body {"code":"invalid_request","message":"That message could not be read. Please reload the page and try again."}
+A form-encoded body is refused as invalid_request                   PASS   status 422, body {"code":"invalid_request","message":"That message could not be read. Please reload the page and try again."}
+No Server header naming software or version                         PASS                                                                                                                                
+No X-Powered-By header                                              PASS                                                                                                                                
+The page carries Content-Security-Policy                            PASS   Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self';        
+                                                                           base-uri 'none'; form-action 'none'; frame-ancestors 'none'                                                                  
+The page carries X-Content-Type-Options                             PASS   X-Content-Type-Options: nosniff                                                                                              
+The page carries Referrer-Policy                                    PASS   Referrer-Policy: no-referrer                                                                                                 
+The page carries Strict-Transport-Security                          FAIL                                                                                                                                
+
+
+

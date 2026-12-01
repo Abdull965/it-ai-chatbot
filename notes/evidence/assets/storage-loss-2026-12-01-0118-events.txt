@@ -1,0 +1,15 @@
+﻿01:18:45  Watching the chat service. Baseline for 30 s with everything up.
+01:18:45  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready: 3 | Chat /readyz: 200
+01:19:15  POWER CUT: turning storage-1 off without warning. It stays off for 30 s.
+01:19:25  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: no answer | Database copies ready: no answer | Chat /readyz: 200
+01:19:43  Kubernetes: no answer | Proxmox guests: 101 started, 102 started, 103 started | Volumes: no answer | Database copies ready: no answer | Chat /readyz: 200
+01:19:48  REPAIR: switching storage-1 back on. Nothing else is touched for up to 12 minutes.
+01:20:00  Kubernetes: no answer | Proxmox guests: 101 started, 102 started, 103 started | Volumes: no answer | Database copies ready: 3 | Chat /readyz: 200
+01:20:12  Kubernetes: no answer | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready: 3 | Chat /readyz: 200
+01:20:18  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 1 degraded, 4 healthy, 1 unknown | Database copies ready: 2 | Chat /readyz: 200
+01:20:24  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 2 degraded, 4 healthy | Database copies ready: 2 | Chat /readyz: 200
+01:20:35  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 1 degraded, 4 healthy, 1 unknown | Database copies ready: 2 | Chat /readyz: 200
+01:20:47  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 2 degraded, 4 healthy | Database copies ready: 2 | Chat /readyz: 200
+01:21:28  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 1 degraded, 5 healthy | Database copies ready: 2 | Chat /readyz: 200
+01:21:45  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready: 2 | Chat /readyz: 200
+01:31:51  DID NOT COME BACK BY ITSELF within 12 minutes of the storage machine returning. Last seen: Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready: 2 | Chat /readyz: 200

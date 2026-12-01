@@ -1,0 +1,175 @@
+﻿## pve-1
+dd977a25de1d09827b879490594cf9a1  19 lines  /etc/pve/storage.cfg
+ee6a8d1239432924036a035c57854550  3 lines  /etc/pve/datacenter.cfg
+0f04a4036384157ae3cacd9051f760fb  15 lines  /etc/pve/ha/resources.cfg
+33cac50c9948184d4d02ec1438428571  12 lines  /etc/pve/ha/rules.cfg
+fcbc549ff3720e5b2322ee6597496f06  43 lines  /etc/pve/corosync.conf
+8e6ef4e9a28fc0e29009752e667ef45b  1 lines  /etc/iscsi/initiatorname.iscsi
+c403c66de90a4deee32a72d7fb3b2349  4 lines  /etc/pve/priv/authorized_keys
+missing  /root/.ssh/known_hosts
+a3d10f4b74c70edc9c6ff81351c0a107  2 lines  /etc/pve/priv/known_hosts
+snippet: k3s-1-user.yaml
+snippet: k3s-2-user.yaml
+snippet: k3s-3-user.yaml
+7a96dd253012f888b8137fc6a0c7c80b  qm config 101
+d41d8cd98f00b204e9800998ecf8427e  qm config 102
+d41d8cd98f00b204e9800998ecf8427e  qm config 103
+iscsi: tcp: [1] 10.50.0.30:3260,1 iqn.2026-11.test.eam:storage-1 (non-flash)
+vm: 101
+	max_relocate 1
+	max_restart 1
+	state started
+
+vm: 102
+	max_relocate 1
+	max_restart 1
+	state started
+
+vm: 103
+	max_relocate 1
+	max_restart 1
+	state started
+
+node-affinity: home-101
+	nodes pve-1:2,pve-2:1,pve-3:1
+	resources vm:101
+
+node-affinity: home-103
+	nodes pve-1:1,pve-2:1,pve-3:2
+	resources vm:103
+
+node-affinity: home-102
+	nodes pve-1:1,pve-2:2,pve-3:1
+	resources vm:102
+
+crs: ha=static,ha-rebalance-on-start=1
+## pve-2
+dd977a25de1d09827b879490594cf9a1  19 lines  /etc/pve/storage.cfg
+ee6a8d1239432924036a035c57854550  3 lines  /etc/pve/datacenter.cfg
+0f04a4036384157ae3cacd9051f760fb  15 lines  /etc/pve/ha/resources.cfg
+33cac50c9948184d4d02ec1438428571  12 lines  /etc/pve/ha/rules.cfg
+fcbc549ff3720e5b2322ee6597496f06  43 lines  /etc/pve/corosync.conf
+46af29dc46b2b7a2c555f127e82d8f01  1 lines  /etc/iscsi/initiatorname.iscsi
+c403c66de90a4deee32a72d7fb3b2349  4 lines  /etc/pve/priv/authorized_keys
+69ba5fd7e823eb4e11f8fa61a5a658ba  3 lines  /root/.ssh/known_hosts
+a3d10f4b74c70edc9c6ff81351c0a107  2 lines  /etc/pve/priv/known_hosts
+snippet: k3s-1-user.yaml
+snippet: k3s-2-user.yaml
+snippet: k3s-3-user.yaml
+d41d8cd98f00b204e9800998ecf8427e  qm config 101
+1369c692dfbe63c24fdb8c28422f5b6c  qm config 102
+d41d8cd98f00b204e9800998ecf8427e  qm config 103
+iscsi: tcp: [1] 10.50.0.30:3260,1 iqn.2026-11.test.eam:storage-1 (non-flash)
+vm: 101
+	max_relocate 1
+	max_restart 1
+	state started
+
+vm: 102
+	max_relocate 1
+	max_restart 1
+	state started
+
+vm: 103
+	max_relocate 1
+	max_restart 1
+	state started
+
+node-affinity: home-101
+	nodes pve-1:2,pve-2:1,pve-3:1
+	resources vm:101
+
+node-affinity: home-103
+	nodes pve-1:1,pve-2:1,pve-3:2
+	resources vm:103
+
+node-affinity: home-102
+	nodes pve-1:1,pve-2:2,pve-3:1
+	resources vm:102
+
+crs: ha=static,ha-rebalance-on-start=1
+## pve-3
+dd977a25de1d09827b879490594cf9a1  19 lines  /etc/pve/storage.cfg
+ee6a8d1239432924036a035c57854550  3 lines  /etc/pve/datacenter.cfg
+0f04a4036384157ae3cacd9051f760fb  15 lines  /etc/pve/ha/resources.cfg
+33cac50c9948184d4d02ec1438428571  12 lines  /etc/pve/ha/rules.cfg
+fcbc549ff3720e5b2322ee6597496f06  43 lines  /etc/pve/corosync.conf
+2e51caa115bdc60a0a8eb8450afd876a  1 lines  /etc/iscsi/initiatorname.iscsi
+c403c66de90a4deee32a72d7fb3b2349  4 lines  /etc/pve/priv/authorized_keys
+225f0c61c0f29db919973bc0a14cb4d0  3 lines  /root/.ssh/known_hosts
+a3d10f4b74c70edc9c6ff81351c0a107  2 lines  /etc/pve/priv/known_hosts
+snippet: k3s-1-user.yaml
+snippet: k3s-2-user.yaml
+snippet: k3s-3-user.yaml
+d41d8cd98f00b204e9800998ecf8427e  qm config 101
+d41d8cd98f00b204e9800998ecf8427e  qm config 102
+85f0aec006fcada0718bc0d583df267d  qm config 103
+iscsi: tcp: [1] 10.50.0.30:3260,1 iqn.2026-11.test.eam:storage-1 (non-flash)
+vm: 101
+	max_relocate 1
+	max_restart 1
+	state started
+
+vm: 102
+	max_relocate 1
+	max_restart 1
+	state started
+
+vm: 103
+	max_relocate 1
+	max_restart 1
+	state started
+
+node-affinity: home-101
+	nodes pve-1:2,pve-2:1,pve-3:1
+	resources vm:101
+
+node-affinity: home-103
+	nodes pve-1:1,pve-2:1,pve-3:2
+	resources vm:103
+
+node-affinity: home-102
+	nodes pve-1:1,pve-2:2,pve-3:1
+	resources vm:102
+
+crs: ha=static,ha-rebalance-on-start=1
+## storage-1
+o- / ......................................................................................................................... [...]
+  o- backstores .............................................................................................................. [...]
+  | o- block .................................................................................................. [Storage Objects: 1]
+  | | o- shared ......................................................................... [/dev/sdb (250.0GiB) write-thru activated]
+  | |   o- alua ................................................................................................... [ALUA Groups: 1]
+  | |     o- default_tg_pt_gp ....................................................................... [ALUA state: Active/optimized]
+  | o- fileio ................................................................................................. [Storage Objects: 0]
+  | o- pscsi .................................................................................................. [Storage Objects: 0]
+  | o- ramdisk ................................................................................................ [Storage Objects: 0]
+  o- iscsi ............................................................................................................ [Targets: 1]
+  | o- iqn.2026-11.test.eam:storage-1 .................................................................................... [TPGs: 1]
+  |   o- tpg1 ............................................................................................... [no-gen-acls, no-auth]
+  |     o- acls .......................................................................................................... [ACLs: 3]
+  |     | o- iqn.2026-11.test.eam:pve-1 ........................................................................... [Mapped LUNs: 1]
+  |     | | o- mapped_lun0 ................................................................................ [lun0 block/shared (rw)]
+  |     | o- iqn.2026-11.test.eam:pve-2 ........................................................................... [Mapped LUNs: 1]
+  |     | | o- mapped_lun0 ................................................................................ [lun0 block/shared (rw)]
+  |     | o- iqn.2026-11.test.eam:pve-3 ........................................................................... [Mapped LUNs: 1]
+  |     |   o- mapped_lun0 ................................................................................ [lun0 block/shared (rw)]
+  |     o- luns .......................................................................................................... [LUNs: 1]
+  |     | o- lun0 ..................................................................... [block/shared (/dev/sdb) (default_tg_pt_gp)]
+  |     o- portals .................................................................................................... [Portals: 1]
+  |       o- 0.0.0.0:3260 ..................................................................................................... [OK]
+  o- loopback ......................................................................................................... [Targets: 0]
+  o- vhost ............................................................................................................ [Targets: 0]
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] 22/tcp                     ALLOW IN    10.50.0.1                 
+[ 2] 3260/tcp                   ALLOW IN    10.50.0.21                
+[ 3] 3260/tcp                   ALLOW IN    10.50.0.22                
+[ 4] 3260/tcp                   ALLOW IN    10.50.0.23                
+
+sda    30G disk
+sdb   250G disk
+sr0    56K rom
+enabled
+active

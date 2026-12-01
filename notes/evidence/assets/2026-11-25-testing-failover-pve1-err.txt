@@ -1,0 +1,8 @@
+error: timed out waiting for the condition
+Starting the probe site failed (exit code 1).
+At E:\Project\infra\lib\Assert-Ok.ps1:4 char:32
++ ... STEXITCODE -ne 0) { throw "$What failed (exit code $LASTEXITCODE)." }
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Starting the pr... (exit code 1).:String) [], RuntimeException
+    + FullyQualifiedErrorId : Starting the probe site failed (exit code 1).
+ 

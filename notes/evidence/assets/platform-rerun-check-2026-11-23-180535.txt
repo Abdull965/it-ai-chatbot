@@ -1,0 +1,17 @@
+﻿
+Check                                        Result Detail           
+-----                                        ------ ------           
+01-metallb.ps1 runs again without error      PASS   completed        
+02-cert-manager.ps1 runs again without error PASS   completed        
+03-longhorn.ps1 runs again without error     PASS   completed        
+04-monitoring.ps1 runs again without error   PASS   completed        
+No running pod replaced or restarted         PASS   52 pods unchanged
+CaSecret unchanged                           PASS   same             
+SiteCert unchanged                           PASS   same             
+Password unchanged                           PASS   same             
+CaFile unchanged                             PASS   same             
+EntryIp unchanged                            PASS   same             
+Every claim kept its volume                  PASS   3 claims         
+
+
+

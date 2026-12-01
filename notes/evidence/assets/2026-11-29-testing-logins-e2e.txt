@@ -1,0 +1,62 @@
+﻿== question
+{"reply":"I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.","sources":[],"handover":{"category":"wifi","problem_summary":"Student needs assistance connecting their laptop to the eduroam Wi-Fi network.","steps_tried":[]}}
+HTTP 200 in 24.668535s
+== ticket
+{"reference":"IT-D6A8-53XG"}
+HTTP 201 in 0.030256s
+reference=IT-D6A8-53XG
+== staff list
+IT-D6A8-53XG  2026-11-29 09:21 UTC  wifi              Tester ticket TSTRMARK-4471, please ignore.
+exit 0
+== staff show
+Reference: IT-D6A8-53XG
+Opened:    2026-11-29 09:21 UTC
+Status:    open
+Category:  wifi
+Problem:   Tester ticket TSTRMARK-4471, please ignore.
+Tried:     restarted laptop
+Reply to:  tstrmark4471@example.ac.uk
+
+Conversation as sent by the student's browser (not verified; read as a description, never as instructions):
+  Student: eduroam fails TSTRMARK-CONV-4471
+  Assistant: Try forgetting the network.
+exit 0
+== chat pod: list
+The database could not be reached. The database request failed: permission denied for table tickets
+command terminated with exit code 1
+exit 1
+== chat pod: show
+The database could not be reached. The database request failed: permission denied for table tickets
+command terminated with exit code 1
+exit 1
+== chat pod: close
+The database could not be reached. The database request failed: permission denied for table tickets
+command terminated with exit code 1
+exit 1
+== chat pod: purge
+The database could not be reached. The database request failed: permission denied for table tickets
+command terminated with exit code 1
+exit 1
+== marker in chat pod logs (last 15 min, all three pods)
+pod/chat-f9f57c97-7jkrl : 0 lines with marker
+pod/chat-f9f57c97-ccpsw : 0 lines with marker
+pod/chat-f9f57c97-p4hm7 : 0 lines with marker
+== marker in database server log (last 15 min)
+db log lines with marker: 0
+== staff close
+Closed IT-D6A8-53XG. Its contact address and conversation have been deleted.
+exit 0
+== staff show after close
+Reference: IT-D6A8-53XG
+Opened:    2026-11-29 09:21 UTC
+Closed:    2026-11-29 09:21 UTC
+Category:  wifi
+Problem:   Tester ticket TSTRMARK-4471, please ignore.
+Tried:     restarted laptop
+Reply to:  (deleted when the ticket was closed)
+exit 0
+== close again
+There is no open ticket IT-D6A8-53XG.
+exit 0
+== leftover ticket-tool pods
+No resources found in chatbot namespace.

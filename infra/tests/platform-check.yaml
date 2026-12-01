@@ -1,0 +1,74 @@
+# A throwaway site used by Test-Platform.ps1 to prove the platform works end to end:
+# it stores a page on replicated storage and serves it over HTTPS through the cluster's entry point.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: check-data
+spec:
+  storageClassName: longhorn
+  accessModes: [ReadWriteOnce]
+  resources:
+    requests:
+      storage: 1Gi
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: check-site
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: check-site }
+  template:
+    metadata:
+      labels: { app: check-site }
+    spec:
+      # Write a known page onto the volume first, so the answer we get back proves the storage was used.
+      initContainers:
+        - name: write-page
+          image: nginx:1.29-alpine
+          command: ["sh", "-c", "echo platform-check-ok > /data/index.html"]
+          volumeMounts:
+            - { name: data, mountPath: /data }
+      containers:
+        - name: web
+          image: nginx:1.29-alpine
+          ports:
+            - containerPort: 80
+          volumeMounts:
+            - { name: data, mountPath: /usr/share/nginx/html }
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: check-data
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: check-site
+spec:
+  selector: { app: check-site }
+  ports:
+    - port: 80
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: check-site
+  annotations:
+    cert-manager.io/cluster-issuer: eam-ca
+spec:
+  ingressClassName: traefik
+  tls:
+    - secretName: check-site-tls
+      hosts: [check.eam.test]
+  rules:
+    - host: check.eam.test
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: check-site
+                port: { number: 80 }

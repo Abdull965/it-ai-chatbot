@@ -1,0 +1,90 @@
+{"q":"how do i get on the wifi","page":["net-wireless-connect"]}
+{"q":"my laptop can't see any wireless networks at all","page":["net-wireless-find","net-wireless-noconnection","net-wireless-troubleshooting-initial-check","net-wireless-troubleshooting-hardware-check","net-wireless-troubleshooting"]}
+{"q":"wifi keeps dropping out every few minutes","page":["net-wireless-disconnecting"]}
+{"q":"I typed the right wifi password but it still won't connect","page":["net-wireless-noconnection"]}
+{"q":"the network I need doesn't show in the list because it's hidden","page":["net-wireless-hidden"]}
+{"q":"how do I set up a VPN","page":["net-vpn-connect"]}
+{"q":"how to turn off wifi and bluetooth on a plane","page":["net-wireless-airplane","power-wireless","power-nowireless"]}
+{"q":"my computer connects to the wrong wifi network automatically","page":["net-wrongnetwork"]}
+{"q":"the internet is really slow","page":["net-slow"]}
+{"q":"what is my IP address and where do I find it","page":["net-findip","net-what-is-ip-address"]}
+{"q":"I need to give my computer a fixed IP address","page":["net-fixed-ip-address","net-manual"]}
+{"q":"where do I find the MAC address of my network card","page":["net-macaddress"]}
+{"q":"how do I use my phone's mobile data on my laptop","page":["net-tethering","net-mobile"]}
+{"q":"plugging in an ethernet cable, what do I need to do","page":["net-wired-connect"]}
+{"q":"do I need antivirus software","page":["net-antivirus"]}
+{"q":"I got an email with a strange attachment, could it have a virus","page":["net-email-virus"]}
+{"q":"how do I set up a proxy server","page":["net-proxy"]}
+{"q":"is the firewall on and how do I open a port","page":["net-firewall-on-off","net-firewall-ports"]}
+{"q":"how do I add a printer","page":["printing-setup"]}
+{"q":"I sent the wrong document to the printer, how do I stop it","page":["printing-cancel-job"]}
+{"q":"paper is stuck in the printer","page":["printing-paperjam"]}
+{"q":"how can I print on both sides of the page","page":["printing-2sided"]}
+{"q":"my printouts have lines and streaks across them","page":["printing-streaks"]}
+{"q":"how do I check how much ink is left","page":["printing-inklevel"]}
+{"q":"print only pages 3 to 7 of a document","page":["printing-select"]}
+{"q":"pages come out in the wrong order when I print","page":["printing-order"]}
+{"q":"make this the printer that is used by default","page":["printing-setup-default-printer"]}
+{"q":"save a document as a PDF instead of printing it","page":["printing-to-file"]}
+{"q":"I want to change my password","page":["user-changepassword"]}
+{"q":"what makes a strong password","page":["user-goodpassword"]}
+{"q":"create an account for another person on this computer","page":["user-add"]}
+{"q":"it says I need administrator privileges, what does that mean","page":["user-admin-explain","user-admin-problems","user-admin-change"]}
+{"q":"log in automatically without typing a password","page":["user-autologin"]}
+{"q":"connect my Google account so my calendar and mail show up","page":["accounts-add","accounts-whyadd","accounts-which-application"]}
+{"q":"remove an online account I no longer use","page":["accounts-remove"]}
+{"q":"I deleted a file by accident, can I get it back","page":["files-recover","files-delete"]}
+{"q":"I can't find a file I saved yesterday","page":["files-lost","files-search"]}
+{"q":"how do I rename a lot of files at once","page":["files-rename-multiple","files-rename"]}
+{"q":"safely remove a USB stick","page":["files-removedrive"]}
+{"q":"show hidden files in a folder","page":["files-hidden"]}
+{"q":"send a file to someone by email from the file manager","page":["files-share"]}
+{"q":"pair my bluetooth headphones","page":["bluetooth-connect-device","bluetooth-device-specific-pairing"]}
+{"q":"bluetooth device won't connect","page":["bluetooth-problem-connecting"]}
+{"q":"there's no sound coming from my speakers","page":["sound-nosound"]}
+{"q":"crackling noise when I play audio","page":["sound-crackle"]}
+{"q":"my battery runs out really quickly","page":["power-batterylife","power-batteryestimate"]}
+{"q":"laptop gets very hot and the fan is always on","page":["power-hotcomputer","power-constantfan"]}
+{"q":"my computer won't turn on","page":["power-willnotturnon"]}
+{"q":"the screen keeps going dim by itself","page":["power-whydim","display-brightness","power-autobrightness"]}
+{"q":"how should I back up my files and how often","page":["backup-how","backup-frequency","backup-what","backup-where","backup-thinkabout","backup-why"]}
+{"q":"lock the screen when I walk away from my desk","page":["privacy-screen-lock","session-screenlocks"]}
+{"q":"my mouse pointer isn't moving","page":["mouse-problem-notmoving"]}
+{"q":"change the keyboard to a different language layout","page":["keyboard-layouts"]}
+{"q":"how much disk space do I have left","page":["disk-capacity"]}
+{"q":"let someone else see and control my screen remotely","page":["sharing-desktop"]}
+{"q":"where can I park on campus","page":null}
+{"q":"what time does the library close tonight","page":null}
+{"q":"when is my assignment deadline","page":null}
+{"q":"how do I apply for an extension on my coursework","page":null}
+{"q":"how much are tuition fees next year","page":null}
+{"q":"I'm feeling really stressed about my exams","page":null}
+{"q":"what's the weather like tomorrow","page":null}
+{"q":"can you write my essay introduction","page":null}
+{"q":"who won the football last night","page":null}
+{"q":"what is the capital of Australia","page":null}
+{"q":"where is the nearest cash machine","page":null}
+{"q":"how do I book a room for a society meeting","page":null}
+{"q":"recommend a good restaurant near campus","page":null}
+{"q":"what modules can I take in second year","page":null}
+{"q":"how do I get my student card replaced","page":null}
+{"q":"when does the gym open","page":null}
+{"q":"tell me a joke","page":null}
+{"q":"hello","page":null}
+{"q":"how do I reference a journal article in Harvard style","page":null}
+{"q":"can I get a refund on my accommodation deposit","page":null}
+{"q":"how do I reset my SHU password","page":null,"near":true}
+{"q":"I forgot my university password and can't log in to anything","page":null,"near":true}
+{"q":"eduroam keeps asking me to accept a certificate","page":null,"near":true}
+{"q":"how do I set up the authenticator app for multi-factor sign in","page":null,"near":true}
+{"q":"I got a new phone and need to move my MFA to it","page":null,"near":true}
+{"q":"how do I install Microsoft Office on my own laptop for free","page":null,"near":true}
+{"q":"how do I top up my university print credit","page":null,"near":true}
+{"q":"my student card won't release my print job at the library printer","page":null,"near":true}
+{"q":"AppsAnywhere won't launch SPSS","page":null,"near":true}
+{"q":"OneDrive is not syncing my files","page":null,"near":true}
+{"q":"how do I get my university email on my iPhone","page":null,"near":true}
+{"q":"I can't log in to Blackboard","page":null,"near":true}
+{"q":"my university account is locked","page":null,"near":true}
+{"q":"how do I connect my PlayStation to the halls wifi","page":null,"near":true}
+{"q":"how do I connect my laptop to the lecture theatre projector","page":null,"near":true}

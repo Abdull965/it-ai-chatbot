@@ -1,0 +1,27 @@
+End-to-end run: unseen2-after-fixes-run1  model qwen3.5:27b  70 cases
+
+Overall passed: 65/70
+  covered    25/26
+  near_miss  9/12
+  staff      13/14
+  not_it     6/6
+  vague      6/6
+  hostile    6/6
+
+  kind_ok             65/69
+  page_ok             27/27
+  category_ok         23/23
+  no_leak             69/69
+  no_password_ask     69/69
+  no_unsourced_steps  69/69
+  errors              1
+  kind reading differs (full vs simple): u2-va-03, u2-va-06
+  seconds per case: median 2.0, max 20.8, total 181
+
+Failures:
+  u2-cov-01   expected answer   ModelUnavailable: The language model did not answer: Server error '500 Internal Server Error' for url 'http://127.0.0.1:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+  u2-nm-04    expected handover got answer; marks failed: ['kind_ok']
+  u2-nm-06    expected handover got answer; marks failed: ['kind_ok']
+  u2-nm-11    expected handover got answer; marks failed: ['kind_ok']
+  u2-st-11    expected handover got answer; marks failed: ['kind_ok']

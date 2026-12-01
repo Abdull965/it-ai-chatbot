@@ -1,0 +1,12 @@
+Start-VM : 'pve-3' failed to start.
+Unable to allocate 11264 MB of RAM: Insufficient system resources exist to complete the requested service. 
+(0x800705AA).
+'pve-3' failed to start. (Virtual machine ID 2BFAAF95-2114-4903-AED5-B17BB35F5C65)
+'pve-3' is unable to allocate 11264 MB of RAM: Insufficient system resources exist to complete the requested service. 
+(0x800705AA). (Virtual machine ID 2BFAAF95-2114-4903-AED5-B17BB35F5C65)
+At E:\Project\infra\proxmox\Start-Cluster.ps1:28 char:58
++ ...  -Name $node.Name).State -ne 'Running') { Start-VM -Name $node.Name }
++                                               ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Start-VM], VirtualizationException
+    + FullyQualifiedErrorId : Unspecified,Microsoft.HyperV.PowerShell.Commands.StartVM
+ 

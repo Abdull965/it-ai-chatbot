@@ -1,0 +1,50 @@
+# Who may talk to what in the chatbot's namespace.
+#
+# Rule one closes everything: nothing can connect to anything here unless a later rule allows it.
+# Each part of the chatbot then gets its own narrow opening, added alongside that part.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: deny-all-incoming
+  namespace: chatbot
+spec:
+  podSelector: {}
+  policyTypes: [Ingress]
+---
+# The database accepts connections only from:
+#   - pods in this namespace that carry the label chatbot/db-access=true (the chat service, and the short
+#     jobs: the table job, the daily ticket clean-up, the nightly dump, the staff ticket tool, a restore);
+#   - its own copies, which follow each other;
+#   - the operator that manages it, and monitoring, on their own ports.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: database-access
+  namespace: chatbot
+spec:
+  podSelector:
+    matchLabels:
+      cnpg.io/cluster: chatbot-db
+  policyTypes: [Ingress]
+  ingress:
+    - ports:
+        - { protocol: TCP, port: 5432 }
+      from:
+        - podSelector:
+            matchLabels:
+              chatbot/db-access: "true"
+        - podSelector:
+            matchLabels:
+              cnpg.io/cluster: chatbot-db
+    - ports:
+        - { protocol: TCP, port: 8000 }      # the operator checks on each copy and tells it what to do
+      from:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: cnpg-system
+    - ports:
+        - { protocol: TCP, port: 9187 }      # measurements for Prometheus
+      from:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: monitoring

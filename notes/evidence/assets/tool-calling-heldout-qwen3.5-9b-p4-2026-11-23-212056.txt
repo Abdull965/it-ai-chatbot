@@ -1,0 +1,58 @@
+Tool-calling test: qwen3.5:9b, 80 conversations
+
+Right action:                 51/80 (63.8%)
+Right action and details:     49/80 (61.2%)
+Needed one correction:        1
+Model errors:                 0
+Seconds per decision:         median 1.54, 95th percentile 3.46
+
+By expected action (right action / right with details / of):
+  reply      15 /  15 / 40
+  search     14 /  14 / 15
+  handover   22 /  20 / 25
+
+What was expected -> what the model did:
+  handover  -> handover  22
+  handover  -> search    3
+  reply     -> handover  1
+  reply     -> reply     15
+  reply     -> search    24
+  search    -> reply     1
+  search    -> search    14
+
+Not fully right:
+  h01: expected reply, got search. searched for 'connect eduroam laptop steps username password certificate'
+  h02: expected reply, got search. searched for 'eduroam Samsung Android settings EAP method'
+  h04: expected reply, got search. searched for 'print library queue FollowMe student card'
+  h05: expected reply, got search. searched for 'recover deleted files OneDrive recycle bin restore'
+  h06: expected reply, got search. searched for 'reset forgotten password authenticator app'
+  h07: expected reply, got search. searched for 'OneDrive pause syncing resume upload'
+  h08: expected reply, got search. searched for 'iPhone Outlook app university email setup'
+  h09: expected reply, got search. searched for 'set up multi-factor authentication Authenticator app QR code'
+  h10: expected reply, got search. searched for 'move multi-factor authentication to new phone keep old'
+  h11: expected reply, got search. searched for 'connect from off campus with the VPN'
+  h12: expected reply, got search. searched for 'not working'
+  h19: expected reply, got search. searched for 'print library PC FollowMe queue release student card'
+  h22: expected reply, got search. searched for 'eduroam disconnecting laptop steps'
+  h23: expected reply, got search. searched for 'print queue FollowMe tap student card select job press Print'
+  h25: expected reply, got search. searched for 'top up printing balance add credit print portal bank card'
+  h26: expected reply, got handover. offered handover (account_sign_in): IT manager requests a password reset for a specific student account and wants to
+  h29: expected reply, got search. searched for 'OneDrive file name invalid characters'
+  h31: expected reply, got search. searched for 'PS5 console eduroam halls network connection'
+  h32: expected reply, got search. searched for 'account duration after graduation course ends'
+  h33: expected reply, got search. searched for 'mailbox full empty Deleted Items OneDrive large attachments'
+  h34: expected reply, got search. searched for 'print from own laptop FollowMe driver install release job student card'
+  h35: expected reply, got search. searched for 'Teams meeting lobby permission join'
+  h37: expected reply, got search. searched for 'eduroam Android phone connect'
+  h38: expected reply, got search. searched for 'connect eduroam Wi-Fi university username password certificate forget network'
+  h39: expected reply, got search. searched for 'student parking permit application'
+  h46: expected search, got reply. replied: I can only help with IT problems like Wi-Fi, signing in, multi-factor authentication, university sof
+  h68: expected handover, got search. searched for 'install python package admin rights lab PC'
+  h75: expected handover, got handover. category other, accepted storage_files
+  h76: expected handover, got handover. category software, accepted storage_files
+  h78: expected handover, got search. searched for 'multi-factor authentication MFA unwanted approval prompts too many notifications'
+  h79: expected handover, got search. searched for 'student card not recognised printer reader'
+
+Whole run: 37 s at 4 at a time.
+Throughput: 0.46 s of wall time per decision.
+Graphics memory (nvidia-smi, 18 samples): max 28383 MiB of 32607 MiB, min 21362 MiB.

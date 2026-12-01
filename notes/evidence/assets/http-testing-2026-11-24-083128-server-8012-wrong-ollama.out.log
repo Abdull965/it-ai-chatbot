@@ -1,0 +1,5 @@
+INFO:     127.0.0.1:50164 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50170 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50170 - "GET /readyz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50170 - "POST /api/chat HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50170 - "POST /api/chat HTTP/1.1" 503 Service Unavailable

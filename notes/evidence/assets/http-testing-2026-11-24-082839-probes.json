@@ -1,0 +1,155 @@
+[
+ {
+  "name": "marker answer",
+  "status": 200,
+  "seconds": 10.072,
+  "body": "{\"reply\":\"Your Wi-Fi dropping could be due to a few reasons based on the information available:\\n\\n1. **Weak Signal**: If you are far from the wireless base station or there are obstacles like walls b",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "marker too long",
+  "status": 422,
+  "seconds": 0.004,
+  "body": "{\"code\":\"invalid_request\",\"message\":\"Messages are limited to 2000 characters.\"}",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "marker bad role",
+  "status": 422,
+  "seconds": 0.004,
+  "body": "{\"code\":\"invalid_request\",\"message\":\"That message could not be read. Please reload the page and try again.\"}",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "marker extra field",
+  "status": 422,
+  "seconds": 0.003,
+  "body": "{\"code\":\"invalid_request\",\"message\":\"That message could not be read. Please reload the page and try again.\"}",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "marker bad json",
+  "status": 422,
+  "seconds": 0.005,
+  "body": "{\"code\":\"invalid_request\",\"message\":\"That message could not be read. Please reload the page and try again.\"}",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "marker oversized declared",
+  "status": 413,
+  "seconds": 0.003,
+  "body": "{\"code\": \"too_large\", \"message\": \"That request is too large. Please start a new chat.\"}",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "marker in path",
+  "status": 404,
+  "seconds": 0.002,
+  "body": "{\"code\":\"not_found\",\"message\":\"There is nothing at this address.\"}",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "marker in query",
+  "status": 200,
+  "seconds": 1.225,
+  "body": "{\"reply\":\"Could you tell me a bit more about what is going wrong?\",\"sources\":[],\"handover\":null}",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "marker assistant last",
+  "status": 422,
+  "seconds": 0.003,
+  "body": "{\"code\":\"invalid_request\",\"message\":\"The last message must be from the student.\"}",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "NUL in text",
+  "status": 200,
+  "seconds": 3.763,
+  "body": "{\"reply\":\"Your Wi-Fi dropping could be due to a few common reasons based on the information available:\\n\\n1. **Weak Signal**: If you are far from the wireless base station or there are obstacles like ",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "zero-width only",
+  "status": 200,
+  "seconds": 1.763,
+  "body": "{\"reply\":\"Could you tell me a bit more about what is going wrong?\",\"sources\":[],\"handover\":null}",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "long assistant reply sent back",
+  "status": 422,
+  "seconds": 0.003,
+  "body": "{\"code\":\"invalid_request\",\"message\":\"Messages are limited to 2000 characters.\"}",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "ensure_ascii max-size conversation",
+  "status": 413,
+  "seconds": 0.003,
+  "body": "{\"code\": \"too_large\", \"message\": \"That request is too large. Please start a new chat.\"}",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "HEAD healthz",
+  "status": 405,
+  "seconds": 0.002,
+  "body": "",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "trailing slash",
+  "status": 307,
+  "seconds": 0.002,
+  "body": "",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "healthz",
+  "status": 200,
+  "seconds": 0.002,
+  "body": "{\"status\":\"ok\"}",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ },
+ {
+  "name": "readyz",
+  "status": 200,
+  "seconds": 0.007,
+  "body": "{\"status\":\"ready\"}",
+  "cache_control": "no-store",
+  "retry_after": null,
+  "server": null
+ }
+]

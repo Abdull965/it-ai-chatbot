@@ -1,0 +1,2 @@
+﻿replies 122; median 3.84s; slowest 10.37s; over 10 s 1; over 20 s 0
+basis counts {'none': 51, 'general': 52, 'library': 11, 'mixed': 8}; hand-overs 18; non-200 15

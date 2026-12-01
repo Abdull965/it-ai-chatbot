@@ -1,0 +1,52 @@
+﻿
+Check                                                                                          Result Detail                                                                                            
+-----                                                                                          ------ ------                                                                                            
+Login WEB connects, encrypted, with the server's certificate checked                           PASS   connected as: chat_web                                                                            
+Login STAFF connects, encrypted, with the server's certificate checked                         PASS   connected as: ticket_staff                                                                        
+Login BACKUP connects, encrypted, with the server's certificate checked                        PASS   connected as: backup_reader                                                                       
+chat_web can read help pages and passages                                                      PASS   898                                                                                               
+chat_web can count open tickets                                                                PASS   0                                                                                                 
+chat_web can add a ticket                                                                      PASS                                                                                                     
+chat_web cannot add a ticket that is already closed (hidden from the limit on open tickets)    PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot add a ticket with a date of its choosing (out of reach of the 90-day clean-up) PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot read a ticket's contact address                                                PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot read a ticket's summary or conversation                                        PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot read a whole ticket row                                                        PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot change a ticket                                                                PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot delete tickets                                                                 PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+chat_web cannot change a help page                                                             PASS   psql:<stdin>:1: ERROR:  permission denied for table documents command terminated with exit code 3 
+chat_web cannot delete help pages                                                              PASS   psql:<stdin>:1: ERROR:  permission denied for table documents command terminated with exit code 3 
+chat_web cannot empty a table                                                                  PASS   psql:<stdin>:1: ERROR:  permission denied for table passages command terminated with exit code 3  
+chat_web cannot create a table                                                                 PASS   psql:<stdin>:1: ERROR:  permission denied for schema public LINE 1: create table                  
+                                                                                                      tester_should_not_exist (n int)                      ^ command terminated with exit code 3        
+chat_web cannot drop a table                                                                   PASS   psql:<stdin>:1: ERROR:  must be owner of table tickets command terminated with exit code 3        
+chat_web cannot create a temporary table                                                       PASS   psql:<stdin>:1: ERROR:  permission denied to create temporary tables in database "chatbot" LINE   
+                                                                                                      1: create temporary table tester_scratch (n int)                                ^ command         
+                                                                                                      terminated with exit code 3                                                                       
+chat_web cannot store a file in the database                                                   PASS   psql:<stdin>:1: ERROR:  permission denied for function lo_from_bytea command terminated with exit 
+                                                                                                      code 3                                                                                            
+chat_web cannot connect to the server's other database                                         PASS   psql: error: connection to server at "chatbot-db-rw.chatbot" (10.43.35.214), port 5432 failed:    
+                                                                                                      FATAL:  permission denied for database "postgres" DETAIL:  User does not have CONNECT privilege.  
+                                                                                                      command terminated with exit code 2                                                               
+chat_web statements are cut off after 30 seconds even if the service set no limit              PASS   statement_timeout: 30s                                                                            
+ticket_staff can read tickets in full                                                          PASS   259                                                                                               
+ticket_staff can close a ticket                                                                PASS                                                                                                     
+ticket_staff can delete old tickets                                                            PASS                                                                                                     
+ticket_staff cannot rewrite a ticket's summary, reference or date                              PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+ticket_staff cannot read help pages                                                            PASS   psql:<stdin>:1: ERROR:  permission denied for table documents command terminated with exit code 3 
+ticket_staff cannot change help pages                                                          PASS   psql:<stdin>:1: ERROR:  permission denied for table passages command terminated with exit code 3  
+ticket_staff cannot create a table                                                             PASS   psql:<stdin>:1: ERROR:  permission denied for schema public LINE 1: create table                  
+                                                                                                      tester_should_not_exist (n int)                      ^ command terminated with exit code 3        
+backup_reader can read every table                                                             PASS   1157                                                                                              
+backup_reader cannot add a ticket                                                              PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+backup_reader cannot delete tickets                                                            PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3   
+backup_reader cannot change help pages                                                         PASS   psql:<stdin>:1: ERROR:  permission denied for table documents command terminated with exit code 3 
+backup_reader cannot create a table                                                            PASS   psql:<stdin>:1: ERROR:  permission denied for schema public LINE 1: create table                  
+                                                                                                      tester_should_not_exist (n int)                      ^ command terminated with exit code 3        
+No narrow login holds an administrator flag                                                    PASS   backup_reader:false chat_web:false ticket_staff:false                                             
+All three copies of the chat service are connected as chat_web, and nothing as the owner       PASS   chat_web=3                                                                                        
+The database refuses a ticket beyond 2,000 open ones, whoever sends it                         PASS   psql:<stdin>:5: ERROR:  there are already 2000 open tickets                                       
+The test left no ticket behind                                                                 PASS   test tickets found: 0                                                                             
+
+
+

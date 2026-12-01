@@ -1,0 +1,75 @@
+# Used by Test-BackupRestore.ps1. A volume restored from the off-site backup, and a pod that loads the
+# dump on it into a throwaway PostgreSQL of its own and reports what it finds. Nothing here touches
+# the live database: the chatbot namespace's network rules refuse it, and it has no password for it.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: restored-dump
+  namespace: backup-restore-test
+spec:
+  accessModes: [ReadWriteOnce]
+  storageClassName: "{{STORAGE_CLASS}}"
+  resources:
+    requests:
+      storage: 1Gi
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: restore
+  namespace: backup-restore-test
+spec:
+  restartPolicy: Never
+  automountServiceAccountToken: false
+  enableServiceLinks: false
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 26
+    runAsGroup: 26
+    fsGroup: 26
+    seccompProfile: { type: RuntimeDefault }
+  containers:
+    - name: restore
+      image: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+      imagePullPolicy: IfNotPresent
+      command: ["/bin/sh", "-ec"]
+      args:
+        - |
+          export PATH=/usr/lib/postgresql/18/bin:$PATH PGHOST=/work PGUSER=postgres
+          echo "TAKEN_AT $(cat /dump/taken-at.txt)"
+          echo "DUMP_BYTES $(stat -c %s /dump/chatbot.dump)"
+          initdb --pgdata=/work/data --username=postgres --auth=trust > /dev/null
+          pg_ctl --pgdata=/work/data --wait --log=/work/server.log \
+                 --options="-c listen_addresses='' -c unix_socket_directories=/work" start > /dev/null
+          createdb restored
+          pg_restore --no-owner --exit-on-error --dbname=restored /dump/chatbot.dump
+          psql --dbname=restored -At --set=ON_ERROR_STOP=1 <<'SQL'
+          select 'DOCUMENTS ' || count(*) from documents;
+          select 'PASSAGES ' || count(*) from passages;
+          select 'TICKETS ' || count(*) from tickets;
+          select 'DOCUMENTS_MD5 ' || coalesce(md5(string_agg(md5(documents::text), '' order by documents::text)), 'none') from documents;
+          select 'PASSAGES_MD5 ' || coalesce(md5(string_agg(md5(passages::text), '' order by passages::text)), 'none') from passages;
+          select 'TICKETS_MD5 ' || coalesce(md5(string_agg(md5(tickets::text), '' order by tickets::text)), 'none') from tickets;
+          select 'VECTOR ' || extversion from pg_extension where extname = 'vector';
+          SQL
+          pg_ctl --pgdata=/work/data --wait stop > /dev/null
+          echo RESTORE_DONE
+      volumeMounts:
+        - { name: dump, mountPath: /dump, readOnly: true }
+        - { name: work, mountPath: /work }
+        - { name: tmp, mountPath: /tmp }
+      securityContext:
+        allowPrivilegeEscalation: false
+        readOnlyRootFilesystem: true
+        capabilities: { drop: [ALL] }
+      resources:
+        requests: { cpu: 100m, memory: 256Mi }
+        limits: { memory: 1Gi }
+  volumes:
+    - name: dump
+      persistentVolumeClaim:
+        claimName: restored-dump
+    - name: work
+      emptyDir: {}
+    - name: tmp
+      emptyDir: {}

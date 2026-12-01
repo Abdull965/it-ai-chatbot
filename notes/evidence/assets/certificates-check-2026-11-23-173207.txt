@@ -1,0 +1,14 @@
+﻿
+Check                                                     Result Detail                                                                                         
+-----                                                     ------ ------                                                                                         
+CA file on this PC matches the cluster CA                 PASS   file 17562AD15B2C8972B667847D341271BF00011C3B, cluster 17562AD15B2C8972B667847D341271BF00011C3B
+CA certificate is marked as a CA and outlives the project PASS   subject 'CN=EAM Project Private CA', valid until 2027-11-23                                    
+Served certificate is signed by our CA                    PASS   issuer 'CN=EAM Project Private CA'                                                             
+Served certificate names grafana.eam.test                 PASS   names: DNS Name=grafana.eam.test                                                               
+Served certificate is valid now and for 30 more days      PASS   valid 2026-11-23 to 2027-02-21                                                                 
+Site certificate has a renewal scheduled                  PASS   renewal time: 2027-01-22T14:21:36Z                                                             
+Unpublished name is not trusted                           PASS   curl exit code 60 (60 = certificate not trusted)                                               
+Plain HTTP redirects to HTTPS                             PASS   http status 301, redirect 'https://grafana.eam.test/'                                          
+
+
+

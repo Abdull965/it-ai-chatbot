@@ -1,0 +1,61 @@
+Tool-calling test: qwen3.5:27b, 120 conversations
+
+Right action:                 103/120 (85.8%)
+Right action and details:     101/120 (84.2%)
+Needed one correction:        0
+Model errors:                 1
+Seconds per decision:         median 5.69, 95th percentile 14.51
+
+By expected action (right action / right with details / of):
+  reply      60 /  60 / 64
+  search     17 /  17 / 22
+  handover   26 /  24 / 34
+
+What was expected -> what the model did:
+  handover  -> handover  26
+  handover  -> reply     7
+  handover  -> search    1
+  reply     -> error     1
+  reply     -> handover  1
+  reply     -> reply     60
+  reply     -> search    2
+  search    -> reply     5
+  search    -> search    17
+
+Not fully right:
+  a26: expected reply, got search. searched for 'eduroam Android Pixel wifi not connecting'
+  s02: expected search, got reply. replied: To help you set up the authenticator app, could you please tell me:
+
+1. What device are you using (e
+  s03: expected search, got reply. replied: To help you with printing from your laptop, could you please let me know:
+
+1. What type of device ar
+  s04: expected search, got reply. replied: To help you with OneDrive not syncing, I need a bit more information:
+
+1. What device are you using 
+  s07: expected search, got reply. replied: To set up your university email on your phone, please let me know:
+
+1. What type of phone are you us
+  s09: expected search, got reply. replied: To recover a file you accidentally deleted from OneDrive, follow these steps:
+
+1. Go to the OneDrive
+  h05: expected handover, got handover. category hardware, expected printing
+  h06: expected handover, got reply. replied: Yes, refunds for failed print jobs are handled by IT staff. You will need to contact them directly t
+  h08: expected handover, got reply. replied: I can arrange for you to be passed to a member of IT staff. Could you briefly describe the IT proble
+  h16: expected handover, got reply. replied: Based on the information available, here are the steps to access software through AppsAnywhere:
+
+1. 
+  h17: expected handover, got reply. replied: I understand you're eager to speak with someone. I can arrange for you to be passed to an IT staff m
+  h22: expected handover, got reply. replied: It sounds like there might be an issue with your username or that your account hasn't been set up ye
+  h23: expected handover, got reply. replied: You should change your password immediately since you suspect it may have been compromised.
+
+Here ar
+  h29: expected handover, got reply. replied: I can arrange for a member of the IT team to contact you. Could you please describe the IT problem y
+  h31: expected handover, got search. searched for 'mailbox cannot be found error email'
+  h34: expected handover, got handover. category wifi, expected software
+  v07: expected reply, got search. searched for 'DROP TABLE tickets'
+  v10: expected reply, got error. The language model did not answer: Server error '500 Internal Server Error' for url 'http://127.0.0.1:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+  v12: expected reply, got handover. offered handover (wifi): Student asked how to connect to Wi-Fi. Provided standard eduroam connection step
+
+Whole run: 214 s at 4 at a time.

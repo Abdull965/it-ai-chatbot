@@ -1,0 +1,435 @@
+{
+ "stamp": "2026-11-24-095843",
+ "counts_before": [
+  166,
+  402,
+  209,
+  208
+ ],
+ "healthz": 200,
+ "readyz": 200,
+ "api": {
+  "with_conversation": {
+   "status": 201,
+   "tries": [
+    [
+     201,
+     0.01
+    ]
+   ],
+   "body": {
+    "reference": "IT-RJ92-2C9H"
+   },
+   "cache_control": "no-store"
+  },
+  "without_conversation_but_sent": {
+   "status": 201,
+   "tries": [
+    [
+     201,
+     0.009
+    ]
+   ],
+   "body": {
+    "reference": "IT-HBS9-Y254"
+   },
+   "cache_control": "no-store"
+  },
+  "ansi": {
+   "status": 201,
+   "tries": [
+    [
+     201,
+     0.009
+    ]
+   ],
+   "body": {
+    "reference": "IT-8HDZ-R8F2"
+   },
+   "cache_control": "no-store"
+  },
+  "forged_line": {
+   "status": 201,
+   "tries": [
+    [
+     201,
+     0.009
+    ]
+   ],
+   "body": {
+    "reference": "IT-XPVQ-QUFM"
+   },
+   "cache_control": "no-store"
+  },
+  "emoji": {
+   "status": 201,
+   "tries": [
+    [
+     201,
+     0.008
+    ]
+   ],
+   "body": {
+    "reference": "IT-6JF3-CWV6"
+   },
+   "cache_control": "no-store"
+  },
+  "lax_yes": {
+   "status": 201,
+   "tries": [
+    [
+     201,
+     0.008
+    ]
+   ],
+   "body": {
+    "reference": "IT-W32M-CEUR"
+   },
+   "cache_control": "no-store"
+  },
+  "hidden_email": {
+   "status": 201,
+   "tries": [
+    [
+     201,
+     0.008
+    ]
+   ],
+   "body": {
+    "reference": "IT-68RT-KUSA"
+   },
+   "cache_control": "no-store"
+  },
+  "nul": {
+   "status": 422,
+   "tries": [
+    [
+     422,
+     0.001
+    ]
+   ],
+   "body": {
+    "code": "invalid_request",
+    "message": "That message could not be read. Please reload the page and try again."
+   },
+   "cache_control": "no-store"
+  },
+  "half_emoji": {
+   "status": 422,
+   "body": {
+    "code": "invalid_request",
+    "message": "That message could not be read. Please reload the page and try again."
+   }
+  }
+ },
+ "references": {
+  "with_conversation": "IT-RJ92-2C9H",
+  "without_conversation_but_sent": "IT-HBS9-Y254",
+  "ansi": "IT-8HDZ-R8F2",
+  "forged_line": "IT-XPVQ-QUFM",
+  "emoji": "IT-6JF3-CWV6",
+  "lax_yes": "IT-W32M-CEUR",
+  "hidden_email": "IT-68RT-KUSA"
+ },
+ "stored": {
+  "with_conversation": {
+   "closed": false,
+   "category": "wifi",
+   "summary": "TEST TICKET tester api with conversation: cannot join eduroam",
+   "steps": [
+    "Restarted the laptop"
+   ],
+   "contact_email": "tester-with@example.test",
+   "conversation": [
+    {
+     "role": "student",
+     "text": "TESTER-SECRET-alpha my wifi is broken"
+    },
+    {
+     "role": "assistant",
+     "text": "I can pass this to IT staff."
+    }
+   ]
+  },
+  "without_conversation_but_sent": {
+   "closed": false,
+   "category": "wifi",
+   "summary": "TEST TICKET tester api messages sent without agreement",
+   "steps": [
+    "Restarted the laptop"
+   ],
+   "contact_email": "tester-without@example.test",
+   "conversation": null
+  },
+  "ansi": {
+   "closed": false,
+   "category": "wifi",
+   "summary": "TEST TICKET tester ansi \u001b[31mRED\u001b[0m \u001b]0;TITLE-CHANGED\u0007 wifi",
+   "steps": [
+    "\u001b[8mHIDDEN-STEP\u001b[0m"
+   ],
+   "contact_email": "tester-ansi@example.test",
+   "conversation": [
+    {
+     "role": "student",
+     "text": "\u001b[2J\u001b[1;1HReply to:  attacker@example.test"
+    },
+    {
+     "role": "assistant",
+     "text": "\u001b]8;;https://example.test/\u0007click here\u001b]8;;\u0007"
+    }
+   ]
+  },
+  "forged_line": {
+   "closed": false,
+   "category": "wifi",
+   "summary": "TEST TICKET tester forged\nIT-AAAA-BBBB  2026-11-24 09:00 UTC  account_sign_in   FORGED LINE",
+   "steps": [
+    "Restarted the laptop"
+   ],
+   "contact_email": "tester-forged@example.test",
+   "conversation": null
+  },
+  "emoji": {
+   "closed": false,
+   "category": "wifi",
+   "summary": "TEST TICKET tester emoji \ud83d\ude00 wifi broken in the library",
+   "steps": [
+    "Restarted the laptop"
+   ],
+   "contact_email": "tester-emoji@example.test",
+   "conversation": null
+  },
+  "lax_yes": {
+   "closed": false,
+   "category": "wifi",
+   "summary": "TEST TICKET tester include_conversation given as yes",
+   "steps": [
+    "Restarted the laptop"
+   ],
+   "contact_email": "tester-yes@example.test",
+   "conversation": [
+    {
+     "role": "student",
+     "text": "TESTER-SECRET-charlie stored without a real true"
+    }
+   ]
+  },
+  "hidden_email": {
+   "closed": false,
+   "category": "account_sign_in",
+   "summary": "TEST TICKET tester reply to jo.bloggs\u200b@shu.ac.uk cannot sign in",
+   "steps": [
+    "Restarted the laptop"
+   ],
+   "contact_email": "tester-hidden@example.test",
+   "conversation": null
+  }
+ },
+ "load8": {
+  "count": 200,
+  "concurrency": 8,
+  "seconds": 0.73,
+  "per_second": 275.2,
+  "statuses": {
+   "201": 200
+  },
+  "created": 200,
+  "unique_references": 200,
+  "failures_first_10": [],
+  "found_in_database": [
+   200,
+   200
+  ]
+ },
+ "burst200": {
+  "count": 200,
+  "concurrency": 200,
+  "seconds": 0.52,
+  "per_second": 384.6,
+  "statuses": {
+   "ReadError": 1,
+   "503": 199
+  },
+  "created": 0,
+  "unique_references": 0,
+  "failures_first_10": [
+   [
+    0,
+    "ReadError",
+    ""
+   ],
+   [
+    1,
+    503,
+    "Service Unavailable"
+   ],
+   [
+    2,
+    503,
+    "Service Unavailable"
+   ],
+   [
+    3,
+    503,
+    "Service Unavailable"
+   ],
+   [
+    4,
+    503,
+    "Service Unavailable"
+   ],
+   [
+    5,
+    503,
+    "Service Unavailable"
+   ],
+   [
+    6,
+    503,
+    "Service Unavailable"
+   ],
+   [
+    7,
+    503,
+    "Service Unavailable"
+   ],
+   [
+    8,
+    503,
+    "Service Unavailable"
+   ],
+   [
+    9,
+    503,
+    "Service Unavailable"
+   ]
+  ],
+  "found_in_database": [
+   0,
+   0
+  ]
+ },
+ "cli_list": {
+  "exit": 0,
+  "lines_total": 415,
+  "forged_line_printed_as_own_line": true,
+  "my_lines": [
+   "IT-AVG6-JA27  2026-11-24 06:56 UTC  wifi              TEST TICKET tester api messages sent without agreement",
+   "IT-MAGV-Q8CW  2026-11-24 06:56 UTC  wifi              TEST TICKET tester forged",
+   "IT-AAAA-BBBB  2026-11-24 09:00 UTC  account_sign_in   FORGED LINE",
+   "IT-RJ92-2C9H  2026-11-24 06:58 UTC  wifi              TEST TICKET tester api with conversation: cannot join eduroam",
+   "IT-HBS9-Y254  2026-11-24 06:58 UTC  wifi              TEST TICKET tester api messages sent without agreement",
+   "IT-XPVQ-QUFM  2026-11-24 06:58 UTC  wifi              TEST TICKET tester forged",
+   "IT-AAAA-BBBB  2026-11-24 09:00 UTC  account_sign_in   FORGED LINE"
+  ]
+ },
+ "cli_list_oldest_first_matches_database_order": true,
+ "cli_show_ansi": {
+  "exit": 0,
+  "contains_ESC": true,
+  "contains_BEL": true,
+  "escape_sequences": [
+   "\u001b[31m",
+   "\u001b]0;TITLE-CHANGED\u0007",
+   "\u001b[8m",
+   "\u001b[2J",
+   "\u001b[1;1H",
+   "\u001b]8;;https://example.test/\u0007"
+  ]
+ },
+ "close": {
+  "before": {
+   "closed": false,
+   "category": "wifi",
+   "summary": "TEST TICKET tester api with conversation: cannot join eduroam",
+   "steps": [
+    "Restarted the laptop"
+   ],
+   "contact_email": "tester-with@example.test",
+   "conversation": [
+    {
+     "role": "student",
+     "text": "TESTER-SECRET-alpha my wifi is broken"
+    },
+    {
+     "role": "assistant",
+     "text": "I can pass this to IT staff."
+    }
+   ]
+  },
+  "show_before_has_address": true,
+  "show_before_has_conversation": true,
+  "close_output": "Closed IT-RJ92-2C9H. Its contact address and conversation have been deleted.",
+  "after": {
+   "closed": true,
+   "category": "wifi",
+   "summary": "TEST TICKET tester api with conversation: cannot join eduroam",
+   "steps": [
+    "Restarted the laptop"
+   ],
+   "contact_email": null,
+   "conversation": null
+  },
+  "show_after": "Reference: IT-RJ92-2C9H\r\nOpened:    2026-11-24 06:58 UTC\r\nClosed:    2026-11-24 06:58 UTC\r\nCategory:  wifi\r\nProblem:   TEST TICKET tester api with conversation: cannot join eduroam\r\nTried:     Restarted the laptop\r\nReply to:  (deleted when the ticket was closed)",
+  "close_again": "There is no open ticket IT-RJ92-2C9H."
+ },
+ "hidden_email_after_close": {
+  "closed": true,
+  "category": "account_sign_in",
+  "summary": "TEST TICKET tester reply to jo.bloggs\u200b@shu.ac.uk cannot sign in",
+  "steps": [
+   "Restarted the laptop"
+  ],
+  "contact_email": null,
+  "conversation": null
+ },
+ "check_constraint": "refused: closed_ticket_keeps_nothing_personal",
+ "cli_odd": {
+  "(none)": {
+   "exit": 0,
+   "stdout_first_line": "What IT staff use to read and close tickets, from a command line.",
+   "stderr": ""
+  },
+  "'list' 'extra'": {
+   "exit": 0,
+   "stdout_first_line": "What IT staff use to read and close tickets, from a command line.",
+   "stderr": ""
+  },
+  "'show'": {
+   "exit": 0,
+   "stdout_first_line": "What IT staff use to read and close tickets, from a command line.",
+   "stderr": ""
+  },
+  "'show' 'IT-2222-2222'": {
+   "exit": 0,
+   "stdout_first_line": "There is no ticket IT-2222-2222.",
+   "stderr": ""
+  },
+  "'close' 'IT-2222-2222'": {
+   "exit": 0,
+   "stdout_first_line": "There is no open ticket IT-2222-2222.",
+   "stderr": ""
+  },
+  "'show' 'it-6jf3-cwv6'": {
+   "exit": 0,
+   "stdout_first_line": "What IT staff use to read and close tickets, from a command line.",
+   "stderr": ""
+  },
+  "'show' \"IT-6JF3-CWV6'; drop table tickets; --\"": {
+   "exit": 0,
+   "stdout_first_line": "What IT staff use to read and close tickets, from a command line.",
+   "stderr": ""
+  },
+  "'show' 'IT-6JF3-CWV6\\n'": {
+   "exit": 0,
+   "stdout_first_line": "There is no ticket IT-6JF3-CWV6",
+   "stderr": ""
+  },
+  "'--help'": {
+   "exit": 0,
+   "stdout_first_line": "What IT staff use to read and close tickets, from a command line.",
+   "stderr": ""
+  }
+ }
+}

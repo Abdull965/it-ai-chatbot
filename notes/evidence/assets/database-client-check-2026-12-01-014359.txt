@@ -1,0 +1,27 @@
+﻿
+Check                                                                                 Result Detail                                                                                                     
+-----                                                                                 ------ ------                                                                                                     
+App login works via chatbot-db-rw from an allowed pod, certificate verified           FAIL   sslmode=verify-full, user: Error from server (NotFound): pods "tester-db-client" not found                 
+Application connection is encrypted                                                   FAIL   Error from server (NotFound): pods "tester-db-client" not found                                            
+Unencrypted login is refused                                                          PASS   Error from server (NotFound): pods "tester-db-client" not found                                            
+Wrong password is refused                                                             FAIL   Error from server (NotFound): pods "tester-db-client" not found                                            
+Database port open to the allowed pod                                                 FAIL   pod tester-db-client, label chatbot/db-access=true                                                         
+Database port closed to a pod in another namespace                                    PASS   pod outsider in tester-dbclient                                                                            
+Database port closed to an unlabelled pod in the same namespace                       PASS   pod tester-db-unlabelled in chatbot                                                                        
+App account can create a table with a vector column and write to it                   FAIL   Error from server (NotFound): pods "tester-db-client" not found                                            
+Vector of the wrong size is rejected                                                  FAIL   Error from server (NotFound): pods "tester-db-client" not found                                            
+App account holds no administrator flags                                              FAIL   super,createrole,createdb,replication,bypassrls = Error from server (NotFound): pods "tester-db-client"    
+                                                                                             not found                                                                                                  
+App account cannot create roles, change settings, read server files or add extensions PASS   all four refused                                                                                           
+hnsw index builds on 3000 vectors of 1024 dimensions                                  FAIL   rows: Error from server (NotFound): pods "tester-db-client" not found; build 0.1 s including about 0.5 s   
+                                                                                             of kubectl overhead Error from server (NotFound): pods "tester-db-client" not found                        
+Nearest-neighbour query uses the hnsw index                                           FAIL   execution time -1 ms                                                                                       
+Index answers match an exact search (at least 8 of the top 10 at ef_search 400)       FAIL   shared with exact top 10: 1 at ef_search 40, 1 at ef_search 400                                            
+Client writes resume within 60 s of losing the primary                                FAIL   0 writes, 0 failed, writes interrupted for 0.0 s; primary chatbot-db-2 -> chatbot-db-1; first error:       
+No acknowledged write lost in the takeover                                            FAIL   0 acknowledged, 1 stored, 0 acknowledged but missing                                                       
+Back to three healthy copies after the takeover                                       PASS   Cluster in healthy state                                                                                   
+A write succeeds while one follower is gone                                           FAIL   followers attached at the time: 1; write took 0.08 s including kubectl                                     
+Back to three healthy copies after losing a follower                                  PASS   deleted chatbot-db-2                                                                                       
+
+
+

@@ -1,0 +1,31 @@
+#cloud-config
+# First-boot settings for a machine made by 02-create-node.ps1 (now only the storage machine), which
+# fills in the values in double braces.
+
+hostname: {{HOSTNAME}}
+timezone: Europe/London
+
+# One admin account, reachable only with our SSH key. No passwords anywhere.
+users:
+  - name: eam
+    gecos: Cluster admin
+    groups: [sudo]
+    sudo: "ALL=(ALL) NOPASSWD:ALL"
+    shell: /bin/bash
+    lock_passwd: true
+    ssh_authorized_keys:
+      - {{SSH_PUBLIC_KEY}}
+
+ssh_pwauth: false
+disable_root: true
+
+# The base image is a fixed build, so bring it up to date with security fixes on first boot.
+package_update: true
+package_upgrade: true
+packages:
+  - linux-cloud-tools-virtual   # lets Hyper-V see the VM's address and shut it down cleanly
+  - open-iscsi                  # needed later by the replicated storage layer
+  - nfs-common
+
+runcmd:
+  - systemctl enable --now iscsid

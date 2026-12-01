@@ -1,0 +1,242 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261129232017
+Username: DESKTOP-K92PP5L\User
+RunAs User: DESKTOP-K92PP5L\User
+Configuration Name: 
+Machine: DESKTOP-K92PP5L (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command $__script = $env:SHELL_LAUNCHER_SCRIPT; $env:SHELL_LAUNCHER_SCRIPT = $null; Invoke-Expression -Command $__script
+Process ID: 39708
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+########## Prepare image and SSH key
+Image checksum matches.
+Ready. Next: 01-network.ps1 (as administrator, once), then 02-create-node.ps1 for each node.
+
+########## Storage machine, shared disk
+Started storage-1. Waiting for it to finish first boot and answer on 10.50.0.30 ...
+storage-1 is up. Log in with:  ssh -i C:\Users\User\.ssh\eam_cluster eam@10.50.0.30
+Attached the shared disk: E:\eam-vms\storage-1\shared.vhdx
+
+
+
+########## Proxmox installer discs
+All installer discs already exist.
+
+########## Create the Proxmox nodes
+ssh-keygen : Host 10.50.0.21 not found in C:\\Users\\User/.ssh/known_hosts
+At E:\Project\infra\proxmox\02-create-node.ps1:76 char:46
++ ... ErrorActionPreference = 'Continue'; ssh-keygen -R $Ip 2>$null | Out-N ...
++                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Host 10.50.0.21...ssh/known_hosts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+Started pve-1. Proxmox is installing itself; waiting for it to answer on 10.50.0.21 ...
+pve-1 is up after 125 s. Web interface: https://10.50.0.21:8006
+ssh-keygen : Host 10.50.0.22 not found in C:\\Users\\User/.ssh/known_hosts
+At E:\Project\infra\proxmox\02-create-node.ps1:76 char:46
++ ... ErrorActionPreference = 'Continue'; ssh-keygen -R $Ip 2>$null | Out-N ...
++                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Host 10.50.0.22...ssh/known_hosts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+Started pve-2. Proxmox is installing itself; waiting for it to answer on 10.50.0.22 ...
+pve-2 is up after 126 s. Web interface: https://10.50.0.22:8006
+ssh-keygen : Host 10.50.0.23 not found in C:\\Users\\User/.ssh/known_hosts
+At E:\Project\infra\proxmox\02-create-node.ps1:76 char:46
++ ... ErrorActionPreference = 'Continue'; ssh-keygen -R $Ip 2>$null | Out-N ...
++                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Host 10.50.0.23...ssh/known_hosts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+Started pve-3. Proxmox is installing itself; waiting for it to answer on 10.50.0.23 ...
+pve-3 is up after 126 s. Web interface: https://10.50.0.23:8006
+
+########## Form the Proxmox cluster
+
+=== pve-1 ===
+
+
+
+=== pve-2 ===
+
+
+
+
+
+=== pve-3 ===
+
+
+
+
+
+=== Shared disk ===
+
+
+pve-1: shared storage active
+pve-2: shared storage active
+pve-3: shared storage active
+
+=== Management access ===
+
+
+
+
+
+
+
+
+########## Kubernetes machines in Proxmox
+
+
+
+
+=== k3s-1 on pve-1 ===
+
+ssh-keygen : Host 10.50.0.11 not found in C:\\Users\\User/.ssh/known_hosts
+At E:\Project\infra\proxmox\04-create-guests.ps1:52 char:46
++ ... ctionPreference = 'Continue'; ssh-keygen -R $guest.Ip 2>$null | Out-N ...
++                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Host 10.50.0.11...ssh/known_hosts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+
+=== k3s-2 on pve-2 ===
+
+ssh-keygen : Host 10.50.0.12 not found in C:\\Users\\User/.ssh/known_hosts
+At E:\Project\infra\proxmox\04-create-guests.ps1:52 char:46
++ ... ctionPreference = 'Continue'; ssh-keygen -R $guest.Ip 2>$null | Out-N ...
++                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Host 10.50.0.12...ssh/known_hosts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+
+=== k3s-3 on pve-3 ===
+
+ssh-keygen : Host 10.50.0.13 not found in C:\\Users\\User/.ssh/known_hosts
+At E:\Project\infra\proxmox\04-create-guests.ps1:52 char:46
++ ... ctionPreference = 'Continue'; ssh-keygen -R $guest.Ip 2>$null | Out-N ...
++                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Host 10.50.0.13...ssh/known_hosts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+Waiting for k3s-1 to finish first boot ...
+k3s-1 is up on 10.50.0.11.
+Waiting for k3s-2 to finish first boot ...
+k3s-2 is up on 10.50.0.12.
+Waiting for k3s-3 to finish first boot ...
+k3s-3 is up on 10.50.0.13.
+
+########## High availability for them
+
+
+
+########## Form the Kubernetes cluster
+
+=== k3s-1: first  ===
+
+
+
+
+=== k3s-2: join 10.50.0.11 ===
+
+
+
+
+=== k3s-3: join 10.50.0.11 ===
+
+
+
+
+Cluster credentials saved to C:\Users\User\.kube\eam-cluster.yaml
+
+
+
+########## Load balancer (MetalLB)
+
+
+
+
+
+
+########## Certificates (cert-manager)
+
+
+
+
+CA certificate saved to C:\Users\User\.eam\eam-ca.crt
+
+########## Replicated storage (Longhorn)
+
+
+Monitoring is not installed yet: run this script again after 04-monitoring.ps1 so that storage health is watched.
+
+
+
+
+
+########## Monitoring
+
+
+
+
+
+
+
+########## Storage health into monitoring
+
+
+
+
+
+
+
+########## Entry point and DNS on 3 nodes
+
+
+
+
+
+
+
+########## Database (PostgreSQL x3)
+
+
+
+
+
+
+
+
+PS>TerminatingError(): "Waiting for the database to be ready failed (exit code 1)."
+>> TerminatingError(): "Waiting for the database to be ready failed (exit code 1)."
+>> TerminatingError(): "Waiting for the database to be ready failed (exit code 1)."
+
+Step                           Seconds
+----                           -------
+Prepare image and SSH key            1
+Storage machine, shared disk       178
+Proxmox installer discs              0
+Create the Proxmox nodes           397
+Form the Proxmox cluster            41
+Kubernetes machines in Proxmox     172
+High availability for them           6
+Form the Kubernetes cluster        258
+Load balancer (MetalLB)             43
+Certificates (cert-manager)         24
+Replicated storage (Longhorn)       45
+Monitoring                         196
+Storage health into monitoring      19
+Entry point and DNS on 3 nodes      50
+**********************
+Windows PowerShell transcript end
+End time: 20261129235445
+**********************

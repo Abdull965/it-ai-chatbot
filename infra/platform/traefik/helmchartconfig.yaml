@@ -1,0 +1,38 @@
+# Adjusts the Traefik that k3s installs. k3s owns that install, so changes go through this object
+# rather than by editing Traefik directly, and they survive k3s upgrades and restarts.
+apiVersion: helm.cattle.io/v1
+kind: HelmChartConfig
+metadata:
+  name: traefik
+  namespace: kube-system
+spec:
+  valuesContent: |-
+    # Three copies, so the entry point survives a node failing.
+    deployment:
+      replicas: 3
+    # Force the copies onto different nodes. Without this rule the scheduler may put two on one node,
+    # for example after a node has been away and come back, and losing that node would take out two at once.
+    topologySpreadConstraints:
+      - maxSkew: 1
+        topologyKey: kubernetes.io/hostname
+        whenUnsatisfiable: DoNotSchedule
+        labelSelector:
+          matchLabels:
+            app.kubernetes.io/name: traefik
+        # Count only copies of the same version. During an update the old and new copies overlap,
+        # and counting both together lets two new copies settle on one node.
+        matchLabelKeys:
+          - pod-template-hash
+    # During planned maintenance, never let fewer than two copies be running.
+    podDisruptionBudget:
+      enabled: true
+      minAvailable: 2
+    # Nothing is served unencrypted: anything arriving on port 80 is sent to HTTPS.
+    ports:
+      web:
+        http:
+          redirections:
+            entryPoint:
+              to: websecure
+              scheme: https
+              permanent: true

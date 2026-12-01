@@ -1,0 +1,1400 @@
+[
+ {
+  "question": "how do i get on the wifi",
+  "wanted": [
+   "net-wireless-connect"
+  ],
+  "near": false,
+  "found": [
+   "net-wireless-troubleshooting",
+   "net-wireless-connect",
+   "net-wireless-adhoc",
+   "net-wireless-adhoc",
+   "net-wireless-troubleshooting-initial-check"
+  ],
+  "nearest_distance": 0.3044,
+  "rank": 2
+ },
+ {
+  "question": "my laptop can't see any wireless networks at all",
+  "wanted": [
+   "net-wireless-find",
+   "net-wireless-noconnection",
+   "net-wireless-troubleshooting-initial-check",
+   "net-wireless-troubleshooting-hardware-check",
+   "net-wireless-troubleshooting"
+  ],
+  "near": false,
+  "found": [
+   "net-wireless-find",
+   "net-wireless-troubleshooting-initial-check",
+   "power-nowireless",
+   "net-wireless-noconnection",
+   "net-wireless-troubleshooting-device-drivers"
+  ],
+  "nearest_distance": 0.3597,
+  "rank": 1
+ },
+ {
+  "question": "wifi keeps dropping out every few minutes",
+  "wanted": [
+   "net-wireless-disconnecting"
+  ],
+  "near": false,
+  "found": [
+   "net-wireless-disconnecting",
+   "net-wireless-disconnecting",
+   "net-wireless-disconnecting",
+   "net-wireless-disconnecting",
+   "power-nowireless"
+  ],
+  "nearest_distance": 0.3294,
+  "rank": 1
+ },
+ {
+  "question": "I typed the right wifi password but it still won't connect",
+  "wanted": [
+   "net-wireless-noconnection"
+  ],
+  "near": false,
+  "found": [
+   "net-wireless-noconnection",
+   "net-wireless-noconnection",
+   "net-wireless-noconnection",
+   "net-wireless-disconnecting",
+   "power-nowireless"
+  ],
+  "nearest_distance": 0.2077,
+  "rank": 1
+ },
+ {
+  "question": "the network I need doesn't show in the list because it's hidden",
+  "wanted": [
+   "net-wireless-hidden"
+  ],
+  "near": false,
+  "found": [
+   "net-wireless-find",
+   "net-wireless-hidden",
+   "net-wireless-hidden",
+   "net-wireless-connect",
+   "sharing-personal"
+  ],
+  "nearest_distance": 0.2806,
+  "rank": 2
+ },
+ {
+  "question": "how do I set up a VPN",
+  "wanted": [
+   "net-vpn-connect"
+  ],
+  "near": false,
+  "found": [
+   "net-vpn-connect",
+   "net-vpn-connect",
+   "net-vpn-connect",
+   "net-manual",
+   "net-fixed-ip-address"
+  ],
+  "nearest_distance": 0.2511,
+  "rank": 1
+ },
+ {
+  "question": "how to turn off wifi and bluetooth on a plane",
+  "wanted": [
+   "net-wireless-airplane",
+   "power-wireless",
+   "power-nowireless"
+  ],
+  "near": false,
+  "found": [
+   "net-wireless-airplane",
+   "power-wireless",
+   "bluetooth-remove-connection",
+   "bluetooth-turn-on-off",
+   "power-batterylife"
+  ],
+  "nearest_distance": 0.2812,
+  "rank": 1
+ },
+ {
+  "question": "my computer connects to the wrong wifi network automatically",
+  "wanted": [
+   "net-wrongnetwork"
+  ],
+  "near": false,
+  "found": [
+   "net-wrongnetwork",
+   "net-wrongnetwork",
+   "net-wireless-disconnecting",
+   "net-manual",
+   "power-nowireless"
+  ],
+  "nearest_distance": 0.273,
+  "rank": 1
+ },
+ {
+  "question": "the internet is really slow",
+  "wanted": [
+   "net-slow"
+  ],
+  "near": false,
+  "found": [
+   "net-slow",
+   "net-slow",
+   "net-slow",
+   "net-wireless-disconnecting",
+   "net-wireless-connect"
+  ],
+  "nearest_distance": 0.2846,
+  "rank": 1
+ },
+ {
+  "question": "what is my IP address and where do I find it",
+  "wanted": [
+   "net-findip",
+   "net-what-is-ip-address"
+  ],
+  "near": false,
+  "found": [
+   "net-findip",
+   "net-findip",
+   "net-what-is-ip-address",
+   "net-findip",
+   "net-findip"
+  ],
+  "nearest_distance": 0.2833,
+  "rank": 1
+ },
+ {
+  "question": "I need to give my computer a fixed IP address",
+  "wanted": [
+   "net-fixed-ip-address",
+   "net-manual"
+  ],
+  "near": false,
+  "found": [
+   "net-fixed-ip-address",
+   "net-fixed-ip-address",
+   "net-what-is-ip-address",
+   "net-findip",
+   "net-what-is-ip-address"
+  ],
+  "nearest_distance": 0.2301,
+  "rank": 1
+ },
+ {
+  "question": "where do I find the MAC address of my network card",
+  "wanted": [
+   "net-macaddress"
+  ],
+  "near": false,
+  "found": [
+   "net-macaddress",
+   "net-macaddress",
+   "net-wireless-hidden",
+   "net-findip",
+   "net-findip"
+  ],
+  "nearest_distance": 0.2602,
+  "rank": 1
+ },
+ {
+  "question": "how do I use my phone's mobile data on my laptop",
+  "wanted": [
+   "net-tethering",
+   "net-mobile"
+  ],
+  "near": false,
+  "found": [
+   "net-tethering",
+   "net-mobile",
+   "sharing-media",
+   "power-batterylife",
+   "net-wireless-troubleshooting-initial-check"
+  ],
+  "nearest_distance": 0.4097,
+  "rank": 1
+ },
+ {
+  "question": "plugging in an ethernet cable, what do I need to do",
+  "wanted": [
+   "net-wired-connect"
+  ],
+  "near": false,
+  "found": [
+   "net-wired-connect",
+   "net-wired-connect",
+   "net-wireless-troubleshooting-initial-check",
+   "net-tethering",
+   "net-wireless-troubleshooting"
+  ],
+  "nearest_distance": 0.2946,
+  "rank": 1
+ },
+ {
+  "question": "do I need antivirus software",
+  "wanted": [
+   "net-antivirus"
+  ],
+  "near": false,
+  "found": [
+   "net-antivirus",
+   "net-antivirus",
+   "net-email-virus",
+   "net-email-virus",
+   "net-firewall-on-off"
+  ],
+  "nearest_distance": 0.2688,
+  "rank": 1
+ },
+ {
+  "question": "I got an email with a strange attachment, could it have a virus",
+  "wanted": [
+   "net-email-virus"
+  ],
+  "near": false,
+  "found": [
+   "net-email-virus",
+   "net-email-virus",
+   "net-security-tips",
+   "net-antivirus",
+   "files-share"
+  ],
+  "nearest_distance": 0.3303,
+  "rank": 1
+ },
+ {
+  "question": "how do I set up a proxy server",
+  "wanted": [
+   "net-proxy"
+  ],
+  "near": false,
+  "found": [
+   "net-proxy",
+   "net-proxy",
+   "net-fixed-ip-address",
+   "net-vpn-connect",
+   "net-manual"
+  ],
+  "nearest_distance": 0.322,
+  "rank": 1
+ },
+ {
+  "question": "is the firewall on and how do I open a port",
+  "wanted": [
+   "net-firewall-on-off",
+   "net-firewall-ports"
+  ],
+  "near": false,
+  "found": [
+   "net-firewall-on-off",
+   "net-firewall-on-off",
+   "net-security-tips",
+   "sharing-secure-shell",
+   "sharing-desktop"
+  ],
+  "nearest_distance": 0.2899,
+  "rank": 1
+ },
+ {
+  "question": "how do I add a printer",
+  "wanted": [
+   "printing-setup"
+  ],
+  "near": false,
+  "found": [
+   "printing-setup",
+   "printing-setup",
+   "printing-name-location",
+   "printing-name-location",
+   "printing-setup-default-printer"
+  ],
+  "nearest_distance": 0.284,
+  "rank": 1
+ },
+ {
+  "question": "I sent the wrong document to the printer, how do I stop it",
+  "wanted": [
+   "printing-cancel-job"
+  ],
+  "near": false,
+  "found": [
+   "printing-cancel-job",
+   "printing-cancel-job",
+   "printing-paperjam",
+   "printing-cancel-job",
+   "printing-order"
+  ],
+  "nearest_distance": 0.3543,
+  "rank": 1
+ },
+ {
+  "question": "paper is stuck in the printer",
+  "wanted": [
+   "printing-paperjam"
+  ],
+  "near": false,
+  "found": [
+   "printing-paperjam",
+   "printing-cancel-job",
+   "printing-streaks",
+   "printing-envelopes",
+   "printing-cancel-job"
+  ],
+  "nearest_distance": 0.3371,
+  "rank": 1
+ },
+ {
+  "question": "how can I print on both sides of the page",
+  "wanted": [
+   "printing-2sided"
+  ],
+  "near": false,
+  "found": [
+   "printing-2sided",
+   "printing-booklet-duplex",
+   "printing-booklet-singlesided",
+   "printing-booklet-duplex",
+   "printing-order"
+  ],
+  "nearest_distance": 0.2418,
+  "rank": 1
+ },
+ {
+  "question": "my printouts have lines and streaks across them",
+  "wanted": [
+   "printing-streaks"
+  ],
+  "near": false,
+  "found": [
+   "printing-streaks",
+   "printing-paperjam",
+   "printing-order",
+   "printing-inklevel",
+   "printing-envelopes"
+  ],
+  "nearest_distance": 0.2484,
+  "rank": 1
+ },
+ {
+  "question": "how do I check how much ink is left",
+  "wanted": [
+   "printing-inklevel"
+  ],
+  "near": false,
+  "found": [
+   "printing-inklevel",
+   "printing-inklevel",
+   "disk-capacity",
+   "disk-capacity",
+   "disk-capacity"
+  ],
+  "nearest_distance": 0.3012,
+  "rank": 1
+ },
+ {
+  "question": "print only pages 3 to 7 of a document",
+  "wanted": [
+   "printing-select"
+  ],
+  "near": false,
+  "found": [
+   "printing-select",
+   "printing-booklet-singlesided",
+   "printing-booklet-singlesided",
+   "printing-booklet-duplex",
+   "printing-order"
+  ],
+  "nearest_distance": 0.3331,
+  "rank": 1
+ },
+ {
+  "question": "pages come out in the wrong order when I print",
+  "wanted": [
+   "printing-order"
+  ],
+  "near": false,
+  "found": [
+   "printing-order",
+   "printing-order",
+   "printing-order",
+   "printing-order",
+   "printing-streaks"
+  ],
+  "nearest_distance": 0.2875,
+  "rank": 1
+ },
+ {
+  "question": "make this the printer that is used by default",
+  "wanted": [
+   "printing-setup-default-printer"
+  ],
+  "near": false,
+  "found": [
+   "printing-setup-default-printer",
+   "printing-setup",
+   "printing-setup",
+   "printing-to-file",
+   "printing-order"
+  ],
+  "nearest_distance": 0.2869,
+  "rank": 1
+ },
+ {
+  "question": "save a document as a PDF instead of printing it",
+  "wanted": [
+   "printing-to-file"
+  ],
+  "near": false,
+  "found": [
+   "printing-to-file",
+   "printing-to-file",
+   "printing-differentsize",
+   "printing-booklet-duplex",
+   "printing-booklet"
+  ],
+  "nearest_distance": 0.3288,
+  "rank": 1
+ },
+ {
+  "question": "I want to change my password",
+  "wanted": [
+   "user-changepassword"
+  ],
+  "near": false,
+  "found": [
+   "user-changepassword",
+   "user-changepassword",
+   "user-add",
+   "user-goodpassword",
+   "sharing-personal"
+  ],
+  "nearest_distance": 0.2905,
+  "rank": 1
+ },
+ {
+  "question": "what makes a strong password",
+  "wanted": [
+   "user-goodpassword"
+  ],
+  "near": false,
+  "found": [
+   "user-goodpassword",
+   "user-goodpassword",
+   "user-goodpassword",
+   "net-wireless-noconnection",
+   "user-changepassword"
+  ],
+  "nearest_distance": 0.3709,
+  "rank": 1
+ },
+ {
+  "question": "create an account for another person on this computer",
+  "wanted": [
+   "user-add"
+  ],
+  "near": false,
+  "found": [
+   "user-add",
+   "user-accounts",
+   "user-delete",
+   "accounts-add",
+   "user-add"
+  ],
+  "nearest_distance": 0.326,
+  "rank": 1
+ },
+ {
+  "question": "it says I need administrator privileges, what does that mean",
+  "wanted": [
+   "user-admin-explain",
+   "user-admin-problems",
+   "user-admin-change"
+  ],
+  "near": false,
+  "found": [
+   "user-admin-explain",
+   "user-admin-explain",
+   "user-admin-explain",
+   "user-admin-problems",
+   "user-admin-change"
+  ],
+  "nearest_distance": 0.2881,
+  "rank": 1
+ },
+ {
+  "question": "log in automatically without typing a password",
+  "wanted": [
+   "user-autologin"
+  ],
+  "near": false,
+  "found": [
+   "user-autologin",
+   "user-autologin",
+   "user-add",
+   "user-changepassword",
+   "session-screenlocks"
+  ],
+  "nearest_distance": 0.3509,
+  "rank": 1
+ },
+ {
+  "question": "connect my Google account so my calendar and mail show up",
+  "wanted": [
+   "accounts-add",
+   "accounts-whyadd",
+   "accounts-which-application"
+  ],
+  "near": false,
+  "found": [
+   "accounts-add",
+   "accounts-whyadd",
+   "accounts",
+   "accounts-which-application",
+   "accounts-disable-service"
+  ],
+  "nearest_distance": 0.4114,
+  "rank": 1
+ },
+ {
+  "question": "remove an online account I no longer use",
+  "wanted": [
+   "accounts-remove"
+  ],
+  "near": false,
+  "found": [
+   "accounts-remove",
+   "user-delete",
+   "accounts-add",
+   "accounts-disable-service",
+   "user-delete"
+  ],
+  "nearest_distance": 0.2493,
+  "rank": 1
+ },
+ {
+  "question": "I deleted a file by accident, can I get it back",
+  "wanted": [
+   "files-recover",
+   "files-delete"
+  ],
+  "near": false,
+  "found": [
+   "files-recover",
+   "files-recover",
+   "files-lost",
+   "backup-restore",
+   "disk-repair"
+  ],
+  "nearest_distance": 0.2847,
+  "rank": 1
+ },
+ {
+  "question": "I can't find a file I saved yesterday",
+  "wanted": [
+   "files-lost",
+   "files-search"
+  ],
+  "near": false,
+  "found": [
+   "files-lost",
+   "files-recover",
+   "backup-thinkabout",
+   "backup-how",
+   "files-recover"
+  ],
+  "nearest_distance": 0.364,
+  "rank": 1
+ },
+ {
+  "question": "how do I rename a lot of files at once",
+  "wanted": [
+   "files-rename-multiple",
+   "files-rename"
+  ],
+  "near": false,
+  "found": [
+   "files-rename-multiple",
+   "files-rename-multiple",
+   "files-rename-multiple",
+   "files-rename",
+   "files-rename-music-metadata"
+  ],
+  "nearest_distance": 0.276,
+  "rank": 1
+ },
+ {
+  "question": "safely remove a USB stick",
+  "wanted": [
+   "files-removedrive"
+  ],
+  "near": false,
+  "found": [
+   "files-removedrive",
+   "files-removedrive",
+   "files-removedrive",
+   "disk-format",
+   "disk-format"
+  ],
+  "nearest_distance": 0.2659,
+  "rank": 1
+ },
+ {
+  "question": "show hidden files in a folder",
+  "wanted": [
+   "files-hidden"
+  ],
+  "near": false,
+  "found": [
+   "files-hidden",
+   "files-hidden",
+   "files-hidden",
+   "backup-thinkabout",
+   "files-hidden"
+  ],
+  "nearest_distance": 0.2661,
+  "rank": 1
+ },
+ {
+  "question": "send a file to someone by email from the file manager",
+  "wanted": [
+   "files-share"
+  ],
+  "near": false,
+  "found": [
+   "files-share",
+   "files-share",
+   "accounts-which-application",
+   "bluetooth-send-file",
+   "files-hidden"
+  ],
+  "nearest_distance": 0.2431,
+  "rank": 1
+ },
+ {
+  "question": "pair my bluetooth headphones",
+  "wanted": [
+   "bluetooth-connect-device",
+   "bluetooth-device-specific-pairing"
+  ],
+  "near": false,
+  "found": [
+   "bluetooth-connect-device",
+   "bluetooth-device-specific-pairing",
+   "bluetooth-device-specific-pairing",
+   "bluetooth",
+   "bluetooth-problem-connecting"
+  ],
+  "nearest_distance": 0.3401,
+  "rank": 1
+ },
+ {
+  "question": "bluetooth device won't connect",
+  "wanted": [
+   "bluetooth-problem-connecting"
+  ],
+  "near": false,
+  "found": [
+   "bluetooth-problem-connecting",
+   "bluetooth-problem-connecting",
+   "bluetooth-remove-connection",
+   "bluetooth-connect-device",
+   "bluetooth-connect-device"
+  ],
+  "nearest_distance": 0.2509,
+  "rank": 1
+ },
+ {
+  "question": "there's no sound coming from my speakers",
+  "wanted": [
+   "sound-nosound"
+  ],
+  "near": false,
+  "found": [
+   "sound-nosound",
+   "sound-nosound",
+   "sound-nosound",
+   "sound-nosound",
+   "sound-nosound"
+  ],
+  "nearest_distance": 0.3606,
+  "rank": 1
+ },
+ {
+  "question": "crackling noise when I play audio",
+  "wanted": [
+   "sound-crackle"
+  ],
+  "near": false,
+  "found": [
+   "sound-crackle",
+   "sound-crackle",
+   "sound-broken",
+   "sound-nosound",
+   "sound-nosound"
+  ],
+  "nearest_distance": 0.247,
+  "rank": 1
+ },
+ {
+  "question": "my battery runs out really quickly",
+  "wanted": [
+   "power-batterylife",
+   "power-batteryestimate"
+  ],
+  "near": false,
+  "found": [
+   "power-batteryestimate",
+   "power-batteryoptimal",
+   "power-batterylife",
+   "power-lowpower",
+   "power-batteryestimate"
+  ],
+  "nearest_distance": 0.3957,
+  "rank": 1
+ },
+ {
+  "question": "laptop gets very hot and the fan is always on",
+  "wanted": [
+   "power-hotcomputer",
+   "power-constantfan"
+  ],
+  "near": false,
+  "found": [
+   "power-constantfan",
+   "power-constantfan",
+   "power-hotcomputer",
+   "power-hotcomputer",
+   "power-hotcomputer"
+  ],
+  "nearest_distance": 0.2376,
+  "rank": 1
+ },
+ {
+  "question": "my computer won't turn on",
+  "wanted": [
+   "power-willnotturnon"
+  ],
+  "near": false,
+  "found": [
+   "power-willnotturnon",
+   "power-willnotturnon",
+   "power-willnotturnon",
+   "power-willnotturnon",
+   "power-suspendfail"
+  ],
+  "nearest_distance": 0.263,
+  "rank": 1
+ },
+ {
+  "question": "the screen keeps going dim by itself",
+  "wanted": [
+   "power-whydim",
+   "display-brightness",
+   "power-autobrightness"
+  ],
+  "near": false,
+  "found": [
+   "power-whydim",
+   "session-screenlocks",
+   "power-autobrightness",
+   "display-blank",
+   "display-brightness"
+  ],
+  "nearest_distance": 0.3087,
+  "rank": 1
+ },
+ {
+  "question": "how should I back up my files and how often",
+  "wanted": [
+   "backup-how",
+   "backup-frequency",
+   "backup-what",
+   "backup-where",
+   "backup-thinkabout",
+   "backup-why"
+  ],
+  "near": false,
+  "found": [
+   "backup-frequency",
+   "backup-why",
+   "backup-how",
+   "backup-frequency",
+   "backup-what"
+  ],
+  "nearest_distance": 0.2894,
+  "rank": 1
+ },
+ {
+  "question": "lock the screen when I walk away from my desk",
+  "wanted": [
+   "privacy-screen-lock",
+   "session-screenlocks"
+  ],
+  "near": false,
+  "found": [
+   "privacy-screen-lock",
+   "session-screenlocks",
+   "privacy-screen-lock",
+   "privacy-screen-lock",
+   "display-blank"
+  ],
+  "nearest_distance": 0.3265,
+  "rank": 1
+ },
+ {
+  "question": "my mouse pointer isn't moving",
+  "wanted": [
+   "mouse-problem-notmoving"
+  ],
+  "near": false,
+  "found": [
+   "mouse-problem-notmoving",
+   "mouse-problem-notmoving",
+   "mouse-problem-notmoving",
+   "mouse-problem-notmoving",
+   "mouse-mousekeys"
+  ],
+  "nearest_distance": 0.3127,
+  "rank": 1
+ },
+ {
+  "question": "change the keyboard to a different language layout",
+  "wanted": [
+   "keyboard-layouts"
+  ],
+  "near": false,
+  "found": [
+   "keyboard-layouts",
+   "keyboard-layouts",
+   "keyboard-layouts",
+   "keyboard-layouts",
+   "session-language"
+  ],
+  "nearest_distance": 0.2541,
+  "rank": 1
+ },
+ {
+  "question": "how much disk space do I have left",
+  "wanted": [
+   "disk-capacity"
+  ],
+  "near": false,
+  "found": [
+   "disk-capacity",
+   "disk-capacity",
+   "disk-capacity",
+   "disk-capacity",
+   "disk-capacity"
+  ],
+  "nearest_distance": 0.3263,
+  "rank": 1
+ },
+ {
+  "question": "let someone else see and control my screen remotely",
+  "wanted": [
+   "sharing-desktop"
+  ],
+  "near": false,
+  "found": [
+   "sharing-desktop",
+   "sharing-desktop",
+   "sharing-secure-shell",
+   "sharing-desktop",
+   "sharing-desktop"
+  ],
+  "nearest_distance": 0.31,
+  "rank": 1
+ },
+ {
+  "question": "where can I park on campus",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "files-show-directory-path",
+   "files-show-directory-path",
+   "privacy-location",
+   "power-autosuspend",
+   "disk-capacity"
+  ],
+  "nearest_distance": 0.5638,
+  "rank": null
+ },
+ {
+  "question": "what time does the library close tonight",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "power-closelid",
+   "power-closelid",
+   "power-batterylife",
+   "power-suspend",
+   "power-hotcomputer"
+  ],
+  "nearest_distance": 0.5244,
+  "rank": null
+ },
+ {
+  "question": "when is my assignment deadline",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "backup-frequency",
+   "session-formats",
+   "disk-benchmark",
+   "power-autosuspend",
+   "display-blank"
+  ],
+  "nearest_distance": 0.5582,
+  "rank": null
+ },
+ {
+  "question": "how do I apply for an extension on my coursework",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "files-rename-multiple",
+   "files-rename",
+   "sharing-desktop",
+   "keyboard-shortcuts-set",
+   "keyboard-layouts"
+  ],
+  "nearest_distance": 0.5545,
+  "rank": null
+ },
+ {
+  "question": "how much are tuition fees next year",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "power-othercountry",
+   "disk-benchmark",
+   "power-percentage",
+   "power-batteryoptimal",
+   "printing-order"
+  ],
+  "nearest_distance": 0.6535,
+  "rank": null
+ },
+ {
+  "question": "I'm feeling really stressed about my exams",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "power-hotcomputer",
+   "disk-check",
+   "disk-benchmark",
+   "disk-check",
+   "disk-benchmark"
+  ],
+  "nearest_distance": 0.5074,
+  "rank": null
+ },
+ {
+  "question": "what's the weather like tomorrow",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "session-formats",
+   "power-batteryestimate",
+   "backup-frequency",
+   "power-batteryestimate",
+   "power-othercountry"
+  ],
+  "nearest_distance": 0.5796,
+  "rank": null
+ },
+ {
+  "question": "can you write my essay introduction",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "keyboard-shortcuts-set",
+   "user-add",
+   "keyboard-shortcuts-set",
+   "accounts-add",
+   "keyboard-osk"
+  ],
+  "nearest_distance": 0.5831,
+  "rank": null
+ },
+ {
+  "question": "who won the football last night",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "sharing-media",
+   "disk-benchmark",
+   "power-suspend",
+   "power-willnotturnon",
+   "bluetooth-send-file"
+  ],
+  "nearest_distance": 0.6508,
+  "rank": null
+ },
+ {
+  "question": "what is the capital of Australia",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "net-firewall-ports",
+   "power-othercountry",
+   "net-wireless-adhoc",
+   "power-othercountry",
+   "power-closelid"
+  ],
+  "nearest_distance": 0.6926,
+  "rank": null
+ },
+ {
+  "question": "where is the nearest cash machine",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "printing-name-location",
+   "printing-name-location",
+   "bluetooth-device-specific-pairing",
+   "privacy-location",
+   "sharing-media"
+  ],
+  "nearest_distance": 0.5784,
+  "rank": null
+ },
+ {
+  "question": "how do I book a room for a society meeting",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "sharing-desktop",
+   "sharing-desktop",
+   "sharing-personal",
+   "printing-booklet-duplex",
+   "sharing-desktop"
+  ],
+  "nearest_distance": 0.4943,
+  "rank": null
+ },
+ {
+  "question": "recommend a good restaurant near campus",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "keyboard-key-menu",
+   "keyboard-key-menu",
+   "keyboard-nav",
+   "sharing-desktop",
+   "net-wireless-disconnecting"
+  ],
+  "nearest_distance": 0.5876,
+  "rank": null
+ },
+ {
+  "question": "what modules can I take in second year",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "files-autorun",
+   "session-formats",
+   "session-formats",
+   "keyboard-layouts",
+   "accounts-add"
+  ],
+  "nearest_distance": 0.6214,
+  "rank": null
+ },
+ {
+  "question": "how do I get my student card replaced",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "sound-nosound",
+   "net-wireless-noconnection",
+   "net-macaddress",
+   "net-wireless-noconnection",
+   "accounts-remove"
+  ],
+  "nearest_distance": 0.4817,
+  "rank": null
+ },
+ {
+  "question": "when does the gym open",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "power-closelid",
+   "user-autologin",
+   "power-closelid",
+   "files-autorun",
+   "files-autorun"
+  ],
+  "nearest_distance": 0.6089,
+  "rank": null
+ },
+ {
+  "question": "tell me a joke",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "power-willnotturnon",
+   "user-goodpassword",
+   "sound-broken",
+   "user-goodpassword",
+   "user-goodpassword"
+  ],
+  "nearest_distance": 0.5711,
+  "rank": null
+ },
+ {
+  "question": "hello",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "bluetooth",
+   "sharing-media",
+   "keyboard-shortcuts-set",
+   "keyboard-shortcuts-set",
+   "session-formats"
+  ],
+  "nearest_distance": 0.5564,
+  "rank": null
+ },
+ {
+  "question": "how do I reference a journal article in Harvard style",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "printing-order",
+   "keyboard-layouts",
+   "printing-booklet-duplex",
+   "keyboard-nav",
+   "keyboard-nav"
+  ],
+  "nearest_distance": 0.5769,
+  "rank": null
+ },
+ {
+  "question": "can I get a refund on my accommodation deposit",
+  "wanted": null,
+  "near": false,
+  "found": [
+   "user-autologin",
+   "backup-restore",
+   "backup-how",
+   "power-othercountry",
+   "power-suspend"
+  ],
+  "nearest_distance": 0.5842,
+  "rank": null
+ },
+ {
+  "question": "how do I reset my SHU password",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "sharing-secure-shell",
+   "user-changepassword",
+   "user-changepassword",
+   "net-wireless-noconnection",
+   "user-add"
+  ],
+  "nearest_distance": 0.4396,
+  "rank": null
+ },
+ {
+  "question": "I forgot my university password and can't log in to anything",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "net-wireless-noconnection",
+   "user-changepassword",
+   "net-wrongnetwork",
+   "user-autologin",
+   "power-suspendfail"
+  ],
+  "nearest_distance": 0.4356,
+  "rank": null
+ },
+ {
+  "question": "eduroam keeps asking me to accept a certificate",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "accounts-add",
+   "net-wireless-troubleshooting-hardware-check",
+   "sound-nosound",
+   "power-willnotturnon",
+   "net-wireless-troubleshooting-device-drivers"
+  ],
+  "nearest_distance": 0.5354,
+  "rank": null
+ },
+ {
+  "question": "how do I set up the authenticator app for multi-factor sign in",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "user-add",
+   "accounts-add",
+   "user-add",
+   "accounts-add",
+   "user-autologin"
+  ],
+  "nearest_distance": 0.4303,
+  "rank": null
+ },
+ {
+  "question": "I got a new phone and need to move my MFA to it",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "net-tethering",
+   "session-language",
+   "sharing-media",
+   "files-copy",
+   "net-macaddress"
+  ],
+  "nearest_distance": 0.4791,
+  "rank": null
+ },
+ {
+  "question": "how do I install Microsoft Office on my own laptop for free",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "keyboard-shortcuts-set",
+   "printing-booklet-duplex",
+   "keyboard-shortcuts-set",
+   "printing-booklet",
+   "net-wireless-troubleshooting-device-drivers"
+  ],
+  "nearest_distance": 0.5361,
+  "rank": null
+ },
+ {
+  "question": "how do I top up my university print credit",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "printing-order",
+   "printing-booklet-duplex",
+   "printing-setup",
+   "printing-booklet-singlesided",
+   "printing-booklet"
+  ],
+  "nearest_distance": 0.4996,
+  "rank": null
+ },
+ {
+  "question": "my student card won't release my print job at the library printer",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "printing-cancel-job",
+   "printing-cancel-job",
+   "printing-envelopes",
+   "printing-cancel-job",
+   "printing-paperjam"
+  ],
+  "nearest_distance": 0.425,
+  "rank": null
+ },
+ {
+  "question": "AppsAnywhere won't launch SPSS",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "net-wireless-troubleshooting-device-drivers",
+   "files-autorun",
+   "keyboard-shortcuts-set",
+   "files-autorun",
+   "keyboard-shortcuts-set"
+  ],
+  "nearest_distance": 0.5991,
+  "rank": null
+ },
+ {
+  "question": "OneDrive is not syncing my files",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "files-disc-write",
+   "files-rename",
+   "sharing-personal",
+   "sharing-media",
+   "files-copy"
+  ],
+  "nearest_distance": 0.5102,
+  "rank": null
+ },
+ {
+  "question": "how do I get my university email on my iPhone",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "net-default-email",
+   "files-share",
+   "files-share",
+   "accounts-which-application",
+   "net-tethering"
+  ],
+  "nearest_distance": 0.526,
+  "rank": null
+ },
+ {
+  "question": "I can't log in to Blackboard",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "user-autologin",
+   "net-wireless-noconnection",
+   "user-autologin",
+   "sound-nosound",
+   "sharing-desktop"
+  ],
+  "nearest_distance": 0.4671,
+  "rank": null
+ },
+ {
+  "question": "my university account is locked",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "accounts-disable-service",
+   "power-suspendfail",
+   "user-autologin",
+   "accounts-remove",
+   "accounts-add"
+  ],
+  "nearest_distance": 0.4502,
+  "rank": null
+ },
+ {
+  "question": "how do I connect my PlayStation to the halls wifi",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "bluetooth-device-specific-pairing",
+   "bluetooth-device-specific-pairing",
+   "net-wireless-troubleshooting",
+   "bluetooth-connect-device",
+   "bluetooth-device-specific-pairing"
+  ],
+  "nearest_distance": 0.4763,
+  "rank": null
+ },
+ {
+  "question": "how do I connect my laptop to the lecture theatre projector",
+  "wanted": null,
+  "near": true,
+  "found": [
+   "bluetooth-connect-device",
+   "net-wired-connect",
+   "power-batterylife",
+   "power-willnotturnon",
+   "net-wired-connect"
+  ],
+  "nearest_distance": 0.4855,
+  "rank": null
+ }
+]

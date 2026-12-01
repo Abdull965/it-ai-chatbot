@@ -1,0 +1,38 @@
+
+=== pve-1 ===
+pve-1 is already in a cluster.
+Name:             eam
+Nodes:            3
+Quorate:          Yes
+
+=== pve-2 ===
+pve-2 is already in a cluster.
+Name:             eam
+Nodes:            3
+Quorate:          Yes
+
+=== pve-3 ===
+pve-3 is already in a cluster.
+Name:             eam
+Nodes:            3
+Quorate:          Yes
+
+=== Shared disk ===
+Name             Type     Status     Total (KiB)      Used (KiB) Available (KiB)        %
+local             dir     active        26557412         4313596        20869404   16.24%
+local-lvm     lvmthin     active        20803584               0        20803584    0.00%
+san             iscsi     active               0               0               0    0.00%
+shared            lvm     active       262135808       188755968        73379840   72.01%
+pve-1: shared storage active
+pve-2: shared storage active
+pve-3: shared storage active
+Name:             eam
+Nodes:            3
+Quorate:          Yes
+
+Membership information
+----------------------
+    Nodeid      Votes Name
+         1          1 pve-1 (local)
+         2          1 pve-2
+         3          1 pve-3

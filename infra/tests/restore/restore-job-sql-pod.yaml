@@ -1,0 +1,114 @@
+﻿# Used by Test-RestoreJobSql.ps1. A throwaway PostgreSQL in a pod of its own, set up like the live one
+# (an owner login "chatbot" that is not an administrator; pgvector created by the administrator), and
+# a dump made from the chat service's own schema files by a read-only login, with the same pg_dump
+# options as the nightly dump. Then the restore JOB's own shell script (from
+# infra\platform\restore\restore-database.yaml, mounted from a ConfigMap) is run against it several ways.
+# Each case prints "CASE <name> exit=<code> tables=<count>" and, for the good case, the job's own lines.
+# Nothing here reaches the live database: no network is used, only a local socket.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: restore-sql
+  namespace: "{{NAMESPACE}}"
+spec:
+  restartPolicy: Never
+  automountServiceAccountToken: false
+  enableServiceLinks: false
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 26
+    runAsGroup: 26
+    fsGroup: 26
+    seccompProfile: { type: RuntimeDefault }
+  containers:
+    - name: restore
+      image: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+      imagePullPolicy: IfNotPresent
+      command: ["/bin/sh", "-ec"]
+      args:
+        - |
+          export PATH=/usr/lib/postgresql/18/bin:$PATH PGHOST=/work
+          su_sql() { psql -U postgres -At -v ON_ERROR_STOP=1 "$@"; }
+          tables() { psql -U postgres -d "$1" -At -c "select count(*) from pg_tables where schemaname = 'public'"; }
+          initdb --pgdata=/work/data --username=postgres --auth=trust > /dev/null
+          pg_ctl --pgdata=/work/data --wait --log=/work/server.log \
+                 --options="-c listen_addresses='' -c unix_socket_directories=/work" start > /dev/null
+
+          # The source: the chat service's schema, a few rows, dumped by a login that may only read.
+          su_sql -d postgres -c "create role chatbot login" -c "create role backup_reader login" -c "create database src owner chatbot"
+          su_sql -d src -c "create extension vector"
+          psql -U chatbot -d src -v ON_ERROR_STOP=1 -q -f /schema/knowledge.sql -f /schema/tickets.sql
+          psql -U chatbot -d src -v ON_ERROR_STOP=1 -q <<'SQL'
+          insert into documents (source, url, title, licence) values ('ncsc', 'https://example.test/a', 'A', 'OGL'), ('ms', 'https://example.test/b', 'B', 'CC-BY');
+          insert into passages (document_id, position, text, embedding)
+            select d.id, 1, 'text ' || d.id, array_fill(0.1::real, array[1024])::vector from documents d;
+          insert into tickets (reference, category, problem_summary, steps_tried, contact_email) values ('IT-TEST-0001', 'wifi', 's', '[]', 'x@example.test');
+          grant select on documents, passages, tickets to backup_reader;
+          grant select on all sequences in schema public to backup_reader;
+          SQL
+          mkdir -p /work/dump
+          pg_dump -U backup_reader -d src --format=custom --no-owner --no-privileges --file=/work/dump/chatbot.dump
+          date -u +%Y-%m-%dT%H:%M:%SZ > /work/dump/taken-at.txt
+          echo "LIST_EXTENSION_LINES $(pg_restore --list /work/dump/chatbot.dump | grep -c ' EXTENSION ')"
+
+          # An empty target the way the live one is made: owned by "chatbot", vector made by the administrator.
+          new_target() { su_sql -d postgres -c "create database $1 owner chatbot"; su_sql -d "$1" -c "create extension vector ${2:-}"; }
+          run_job() { db=$1; dump=$2; set +e
+            mkdir -p /run/$db && cp "$dump" /run/$db/chatbot.dump && cp /work/dump/taken-at.txt /run/$db/
+            sed "s#/dump/#/run/$db/#g" /job/restore.sh > /tmp/job-$db.sh
+            PGUSER=chatbot PGDATABASE=$db sh -ec "$(cat /tmp/job-$db.sh)" > /work/out-$db.txt 2>&1; code=$?; set -e
+            echo "CASE $db exit=$code tables=$(tables $db) functions=$(psql -U postgres -d $db -At -c "select count(*) from pg_proc where proname = 'refuse_tickets_beyond_the_limit'")"; }
+
+          # 1. The normal case.
+          new_target good
+          run_job good /work/dump/chatbot.dump
+          sed 's/^/  good: /' /work/out-good.txt
+
+          # 2. Fails half way through the tables: the vector type is not where the dump expects it.
+          su_sql -d postgres -c "create database typemissing owner chatbot"
+          su_sql -d typemissing -c "create schema ext" -c "create extension vector schema ext"
+          run_job typemissing /work/dump/chatbot.dump
+          tail -3 /work/out-typemissing.txt | sed 's/^/  typemissing: /'
+
+          # 3. Fails while loading data: the file was cut short (a partial download). Only the end is cut,
+          #    so the list of contents is whole, the tables get made, and the failure comes in the data.
+          new_target truncated
+          size=$(stat -c %s /work/dump/chatbot.dump); head -c $((size - 64)) /work/dump/chatbot.dump > /work/cut.dump
+          run_job truncated /work/cut.dump
+          tail -3 /work/out-truncated.txt | sed 's/^/  truncated: /'
+
+          # 4. Control: without leaving the extension out, can the owner load it? (Shows whether the filter is needed.)
+          new_target unfiltered
+          set +e
+          PGUSER=chatbot pg_restore --no-owner --exit-on-error --single-transaction --dbname=unfiltered /work/dump/chatbot.dump > /work/out-unfiltered.txt 2>&1; code=$?
+          set -e
+          echo "CASE unfiltered exit=$code tables=$(tables unfiltered)"
+          tail -3 /work/out-unfiltered.txt | sed 's/^/  unfiltered: /'
+
+          # 5. The same job run a second time on the database it has just filled.
+          run_job good /work/dump/chatbot.dump
+          tail -2 /work/out-good.txt | sed 's/^/  again: /'
+
+          pg_ctl --pgdata=/work/data --wait stop > /dev/null
+          echo SQL_TEST_DONE
+      volumeMounts:
+        - { name: work, mountPath: /work }
+        - { name: tmp, mountPath: /tmp }
+        - { name: run, mountPath: /run }
+        - { name: job, mountPath: /job, readOnly: true }
+        - { name: schema, mountPath: /schema, readOnly: true }
+      securityContext:
+        allowPrivilegeEscalation: false
+        readOnlyRootFilesystem: true
+        capabilities: { drop: [ALL] }
+      resources:
+        requests: { cpu: 100m, memory: 256Mi }
+        limits: { memory: 1Gi }
+  volumes:
+    - { name: work, emptyDir: {} }
+    - { name: tmp, emptyDir: {} }
+    - { name: run, emptyDir: {} }
+    - name: job
+      configMap: { name: restore-job-script }
+    - name: schema
+      configMap: { name: chat-schema }

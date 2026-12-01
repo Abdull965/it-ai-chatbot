@@ -1,0 +1,60 @@
+﻿=== BEFORE
+deployment/chat rv=56859 gen=3
+pdb/chat rv=56856 gen=1
+service/chat rv=53082 gen=
+ingress/chat rv=53094 gen=1
+networkpolicy/chat-from-entry-point rv=53089 gen=1
+networkpolicy/chat-outgoing rv=53090 gen=1
+cronjob/purge-old-tickets rv=58564 gen=3
+middleware/chat-limits rv=53091 gen=1
+middleware/chat-in-flight rv=53092 gen=1
+pod/chat-5fb58848b-jf5fv
+pod/chat-5fb58848b-lhhln
+pod/chat-5fb58848b-vv4r2
+replicaset.apps/chat-5fb58848b
+replicaset.apps/chat-658d57f455
+replicaset.apps/chat-7df454588c
+
+=== RUN
+Image for this version of the service: localhost/eam/chat:3b1b78c0e9f0
+Every node already has this image.
+deployment.apps/chat configured
+poddisruptionbudget.policy/chat configured
+service/chat unchanged
+networkpolicy.networking.k8s.io/chat-from-entry-point unchanged
+networkpolicy.networking.k8s.io/chat-outgoing unchanged
+middleware.traefik.io/chat-limits unchanged
+middleware.traefik.io/chat-in-flight unchanged
+ingress.networking.k8s.io/chat unchanged
+cronjob.batch/purge-old-tickets unchanged
+deployment "chat" successfully rolled out
+certificate.cert-manager.io/chat-tls condition met
+NAME                   READY   STATUS    RESTARTS   AGE     IP           NODE    NOMINATED NODE   READINESS GATES
+chat-5fb58848b-jf5fv   1/1     Running   0          7m59s   10.42.1.71   k3s-2   <none>           <none>
+chat-5fb58848b-lhhln   1/1     Running   0          8m2s    10.42.0.89   k3s-1   <none>           <none>
+chat-5fb58848b-vv4r2   1/1     Running   0          7m57s   10.42.2.84   k3s-3   <none>           <none>
+
+The chatbot is at https://chat.eam.test (entry point 10.50.0.200).
+
+=== AFTER
+deployment/chat rv=56859 gen=3
+pdb/chat rv=56856 gen=1
+service/chat rv=53082 gen=
+ingress/chat rv=53094 gen=1
+networkpolicy/chat-from-entry-point rv=53089 gen=1
+networkpolicy/chat-outgoing rv=53090 gen=1
+cronjob/purge-old-tickets rv=58564 gen=3
+middleware/chat-limits rv=53091 gen=1
+middleware/chat-in-flight rv=53092 gen=1
+pod/chat-5fb58848b-jf5fv
+pod/chat-5fb58848b-lhhln
+pod/chat-5fb58848b-vv4r2
+replicaset.apps/chat-5fb58848b
+replicaset.apps/chat-658d57f455
+replicaset.apps/chat-7df454588c
+
+=== IDENTICAL: True
+=== DEPLOYMENT DIFF
+
+=== PDB DIFF
+

@@ -1,0 +1,7 @@
+{
+ "127.0.0.1": "HTTP 200 {\"status\":\"ok\"}",
+ "10.50.0.1": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+ "192.168.8.215": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+ "172.24.64.1": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+ "localhost": "HTTP 200 {\"status\":\"ok\"}"
+}

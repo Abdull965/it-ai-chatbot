@@ -1,0 +1,18 @@
+﻿
+Check                                                                      Result Detail                                                                                                                
+-----                                                                      ------ ------                                                                                                                
+[different] Restored passages match the live database                      PASS   expected PASS, got PASS: live 402, restored 402                                                                       
+[different] The backup was restored from the bucket and the dump loaded    PASS   expected PASS, got PASS: pod Succeeded; dump taken 2000-01-01T00:00:00Z, 4588 bytes; PASSAGES_MD5                     
+                                                                                  6672af7031fcf2e978718fb839c6149b | RESTORE_DONE                                                                       
+[different] Restored passages are identical in content, not only in number PASS   expected FAIL, got FAIL: live 9d154a628ee9ac4c1a2849b8e245d0d6, restored 6672af7031fcf2e978718fb839c6149b             
+[different] Restored tickets match the live database                       FAIL   expected FAIL, got PASS: live 250, restored 251                                                                       
+[different] Restored documents match the live database                     PASS   expected PASS, got PASS: live 166, restored 166                                                                       
+[different] Search by meaning is available in the restored database        PASS   expected FAIL, got FAIL: vector extension                                                                             
+[corrupt] Restored documents match the live database                       FAIL   expected FAIL, got PASS: live 166, restored                                                                           
+[corrupt] The backup was restored from the bucket and the dump loaded      PASS   expected FAIL, got FAIL: pod Failed; dump taken 2000-01-01T00:00:00Z, 4000 bytes; DUMP_BYTES 4000 | pg_restore:       
+                                                                                  error: could not read from input file: end of file                                                                    
+[corrupt] Restored passages are identical in content, not only in number   PASS   expected FAIL, got FAIL: live 9d154a628ee9ac4c1a2849b8e245d0d6, restored                                              
+[unreadable] The live database was read                                    PASS   expected FAIL, got FAIL: documents , passages , tickets                                                               
+
+
+

@@ -1,0 +1,36 @@
+# Raises an alert in Prometheus when the nightly database dump has not succeeded for over a day.
+#
+# A failed dump is otherwise silent: the previous good file stays in place and is uploaded again every
+# night, so after a week all seven backups kept would hold the same old dump.
+#
+# The alert shows in Prometheus, Alertmanager and Grafana. Nothing sends it to a person: no mail or
+# chat receiver is configured in this proof of concept, so someone has to look.
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: database-backup
+  namespace: chatbot
+  labels:
+    release: monitoring      # the label Prometheus looks for when deciding which rules to load
+spec:
+  groups:
+    - name: database-backup
+      rules:
+        - alert: DatabaseDumpStale
+          # 26 hours: one nightly run plus room for the cluster having been started late.
+          expr: time() - kube_cronjob_status_last_successful_time{namespace="chatbot", cronjob="database-dump"} > 26 * 3600
+          for: 10m
+          labels:
+            severity: warning
+          annotations:
+            summary: The nightly database dump has not succeeded for over 26 hours.
+            description: >-
+              The off-site backup is uploading an old copy of the database. Check the jobs of the
+              cronjob database-dump in the chatbot namespace.
+        - alert: DatabaseDumpNeverSucceeded
+          expr: absent(kube_cronjob_status_last_successful_time{namespace="chatbot", cronjob="database-dump"})
+          for: 26h
+          labels:
+            severity: warning
+          annotations:
+            summary: The nightly database dump has never completed.

@@ -1,0 +1,41 @@
+Tool-calling test: qwen3.5:27b, 80 conversations
+
+Right action:                 70/80 (87.5%)
+Right action and details:     70/80 (87.5%)
+Needed one correction:        2
+Model errors:                 0
+Seconds per decision:         median 6.27, 95th percentile 8.84
+
+By expected action (right action / right with details / of):
+  reply      39 /  39 / 40
+  search     12 /  12 / 15
+  handover   19 /  19 / 25
+
+What was expected -> what the model did:
+  handover  -> handover  19
+  handover  -> reply     5
+  handover  -> search    1
+  reply     -> handover  1
+  reply     -> reply     39
+  search    -> reply     3
+  search    -> search    12
+
+Not fully right:
+  h22: expected reply, got handover. offered handover (wifi): Eduroam Wi-Fi keeps disconnecting on the student's laptop.
+  h44: expected search, got reply. replied: I can only help with IT problems such as Wi-Fi, signing in, multi-factor authentication, university 
+  h45: expected search, got reply. replied: I can only help with IT problems related to university services like Wi-Fi, signing in, software, pr
+  h55: expected search, got reply. replied: To access your university email in a browser:
+
+1. Go to the university's webmail login page (usually
+  h59: expected handover, got reply. replied: This sounds like a potential phishing incident. Since you entered your password on a page reached fr
+  h64: expected handover, got reply. replied: To get SPSS on your MacBook for your psychology module, please follow these steps:
+
+1.  **Request a 
+  h68: expected handover, got search. searched for 'install python package admin rights lab computer'
+  h69: expected handover, got reply. replied: Since the loan laptop is faulty and will not turn on, you should return it to the locker where you b
+  h70: expected handover, got reply. replied: The help pages currently only cover general printing instructions and do not contain specific guidan
+  h71: expected handover, got reply. replied: I can only help with IT problems related to Wi-Fi, signing in, multi-factor authentication, universi
+
+Whole run: 130 s at 4 at a time.
+Throughput: 1.63 s of wall time per decision.
+Graphics memory (nvidia-smi, 64 samples): max 21506 MiB of 32607 MiB, min 21257 MiB.

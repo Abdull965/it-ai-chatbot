@@ -1,0 +1,10 @@
+﻿
+Check                                                          Result Detail                                       
+-----                                                          ------ ------                                       
+One test pod on each of three nodes                            FAIL   nodes:                                       
+Every pod resolves cluster names and reaches a service by name FAIL   0 of 0 pods                                  
+Every pod reaches every pod, across nodes                      FAIL   0 of 0 pairs ok (0 cross-node); failed:      
+Deny-all network policy blocks cross-node traffic              FAIL   0 of 0 cross-node pairs blocked; still open: 
+
+
+

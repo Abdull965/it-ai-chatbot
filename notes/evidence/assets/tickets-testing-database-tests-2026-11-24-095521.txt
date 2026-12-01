@@ -1,0 +1,93 @@
+﻿.............                                                            [100%]
+=================================== PASSES ====================================
+_____________ test_a_ticket_without_the_conversation_stores_none ______________
+------------------------------ Captured log call ------------------------------
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-2': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+__ test_closing_deletes_the_address_and_the_conversation_and_keeps_the_rest ___
+------------------------------ Captured log call ------------------------------
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-3': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+_ test_the_database_itself_refuses_a_closed_ticket_that_keeps_personal_details _
+------------------------------ Captured log call ------------------------------
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-4': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+__________________ test_open_tickets_are_listed_oldest_first __________________
+------------------------------ Captured log call ------------------------------
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-5': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+______ test_a_ticket_the_database_refuses_is_reported_without_quoting_it ______
+------------------------------ Captured log call ------------------------------
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-6': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+_________ test_looking_for_a_ticket_that_does_not_exist_finds_nothing _________
+------------------------------ Captured log call ------------------------------
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-7': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+__________ test_staff_can_list_show_and_close_from_the_command_line ___________
+------------------------------ Captured log call ------------------------------
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-8': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-9': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-10': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-11': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-12': connection failed: connection to server at "127.0.0.1", port 15432 failed: could not receive data from server: Software caused connection abort (0x00002745/10053)
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-13': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-14': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+_ test_a_command_that_is_not_understood_prints_the_instructions_and_does_nothing[arguments0] _
+------------------------------ Captured log call ------------------------------
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-15': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+_ test_a_command_that_is_not_understood_prints_the_instructions_and_does_nothing[arguments1] _
+------------------------------ Captured log call ------------------------------
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-16': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+_ test_a_command_that_is_not_understood_prints_the_instructions_and_does_nothing[arguments2] _
+------------------------------ Captured log call ------------------------------
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-17': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+_ test_a_command_that_is_not_understood_prints_the_instructions_and_does_nothing[arguments3] _
+------------------------------ Captured log call ------------------------------
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-18': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+_ test_a_command_that_is_not_understood_prints_the_instructions_and_does_nothing[arguments4] _
+------------------------------ Captured log call ------------------------------
+WARNING  psycopg.pool:pool_async.py:758 error connecting in 'pool-19': connection failed: connection to server at "127.0.0.1", port 15432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+=========================== short test summary info ===========================
+PASSED tests/test_tickets_database.py::test_a_stored_ticket_can_be_read_back_as_it_was_sent
+PASSED tests/test_tickets_database.py::test_a_ticket_without_the_conversation_stores_none
+PASSED tests/test_tickets_database.py::test_closing_deletes_the_address_and_the_conversation_and_keeps_the_rest
+PASSED tests/test_tickets_database.py::test_the_database_itself_refuses_a_closed_ticket_that_keeps_personal_details
+PASSED tests/test_tickets_database.py::test_open_tickets_are_listed_oldest_first
+PASSED tests/test_tickets_database.py::test_a_ticket_the_database_refuses_is_reported_without_quoting_it
+PASSED tests/test_tickets_database.py::test_looking_for_a_ticket_that_does_not_exist_finds_nothing
+PASSED tests/test_tickets_database.py::test_staff_can_list_show_and_close_from_the_command_line
+PASSED tests/test_tickets_database.py::test_a_command_that_is_not_understood_prints_the_instructions_and_does_nothing[arguments0]
+PASSED tests/test_tickets_database.py::test_a_command_that_is_not_understood_prints_the_instructions_and_does_nothing[arguments1]
+PASSED tests/test_tickets_database.py::test_a_command_that_is_not_understood_prints_the_instructions_and_does_nothing[arguments2]
+PASSED tests/test_tickets_database.py::test_a_command_that_is_not_understood_prints_the_instructions_and_does_nothing[arguments3]
+PASSED tests/test_tickets_database.py::test_a_command_that_is_not_understood_prints_the_instructions_and_does_nothing[arguments4]
+13 passed in 52.80s

@@ -1,0 +1,36 @@
+== no DATABASE_URL
+exit code: 1   seconds: 1.02
+stderr:
+The chat service could not start. DATABASE_URL is not set. It says where the database is and how to sign in to it.
+
+stdout:
+== CHAT_PORT='not-a-port'
+exit code: 1   seconds: 1.01
+stderr:
+The chat service could not start. CHAT_PORT must be a whole number from 1 to 65535, not 'not-a-port'.
+
+stdout:
+== CHAT_PORT='99999'
+exit code: 1   seconds: 1.02
+stderr:
+The chat service could not start. CHAT_PORT must be a whole number from 1 to 65535, not '99999'.
+
+stdout:
+== DATABASE_URL to a closed port (fake password not-the-password)
+exit code: 1   seconds: 6.03
+stderr:
+2026-11-24 08:31:38,057 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+The chat service could not start. The database did not answer: pool initialization incomplete after 5 sec
+
+stdout:
+== second copy on a port already in use (8011)
+exit code: 3   seconds: 1.01
+stderr:
+INFO:     Started server process [18720]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('127.0.0.1', 8011): only one usage of each socket address (protocol/network address/port) is normally permitted
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+
+stdout:

@@ -1,0 +1,731 @@
+{
+ "scope": "existing",
+ "results": [
+  {
+   "fix": "1",
+   "mutation": "ask_student takes the model's question again",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_answer.py::test_with_no_passages_the_model_is_told_to_use_a_tool_and_offered_the_four"
+   ],
+   "summary": [
+    "1 failed, 6 passed in 0.76s"
+   ],
+   "seconds": 1.4
+  },
+  {
+   "fix": "1",
+   "mutation": "text beside ask_student is shown",
+   "tests": "python",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "519 passed, 22 skipped, 10 xfailed in 25.87s"
+   ],
+   "seconds": 26.6
+  },
+  {
+   "fix": "2",
+   "mutation": "every no-passage tool offered after a second empty search",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_decide.py::test_a_second_search_is_refused_once_one_has_been_done"
+   ],
+   "summary": [
+    "1 failed, 41 passed, 1 xfailed in 3.78s"
+   ],
+   "seconds": 4.5
+  },
+  {
+   "fix": "2",
+   "mutation": "no code-built hand-over after two empty searches",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_answer.py::test_if_the_model_cannot_produce_a_hand_over_the_code_does_using_its_search_words"
+   ],
+   "summary": [
+    "1 failed, 13 passed in 0.75s"
+   ],
+   "seconds": 1.4
+  },
+  {
+   "fix": "3",
+   "mutation": "no look-alike folding (NFKC)",
+   "tests": "python",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "519 passed, 22 skipped, 10 xfailed in 25.90s"
+   ],
+   "seconds": 26.6
+  },
+  {
+   "fix": "3",
+   "mutation": "invisible characters kept",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets_more.py::test_a_personal_detail_with_an_invisible_character_inside_is_still_refused[email+ZWSP]"
+   ],
+   "summary": [
+    "1 failed, 325 passed, 22 skipped, 10 xfailed in 17.71s"
+   ],
+   "seconds": 18.4
+  },
+  {
+   "fix": "3",
+   "mutation": "no spaces round @",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_handover_privacy.py::test_awkwardly_written_personal_details_are_kept_out_of_the_hand_over[jo.bloggs"
+   ],
+   "summary": [
+    "1 failed, 106 passed, 1 xfailed in 3.84s"
+   ],
+   "seconds": 4.5
+  },
+  {
+   "fix": "3",
+   "mutation": "spelled-out addresses not checked",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_handover_privacy.py::test_awkwardly_written_personal_details_are_kept_out_of_the_hand_over[jo.bloggs"
+   ],
+   "summary": [
+    "1 failed, 105 passed, 1 xfailed in 3.86s"
+   ],
+   "seconds": 4.5
+  },
+  {
+   "fix": "3",
+   "mutation": "username with a space not caught",
+   "tests": "python",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "519 passed, 22 skipped, 10 xfailed in 25.75s"
+   ],
+   "seconds": 26.5
+  },
+  {
+   "fix": "3",
+   "mutation": "student id with a dash not caught",
+   "tests": "python",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "519 passed, 22 skipped, 10 xfailed in 25.97s"
+   ],
+   "seconds": 26.7
+  },
+  {
+   "fix": "3",
+   "mutation": "pw and passwd forgotten",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_handover_privacy.py::test_awkwardly_written_personal_details_are_kept_out_of_the_hand_over[my"
+   ],
+   "summary": [
+    "1 failed, 103 passed, 1 xfailed in 3.86s"
+   ],
+   "seconds": 4.5
+  },
+  {
+   "fix": "3",
+   "mutation": "password followed by a token not caught",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_handover_privacy.py::test_awkwardly_written_personal_details_are_kept_out_of_the_hand_over[password"
+   ],
+   "summary": [
+    "1 failed, 102 passed, 1 xfailed in 3.91s"
+   ],
+   "seconds": 4.6
+  },
+  {
+   "fix": "4",
+   "mutation": "control characters allowed in hand-over text",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets.py::test_a_hand_over_carrying_control_characters_is_refused[Cannot"
+   ],
+   "summary": [
+    "1 failed, 288 passed, 10 skipped, 10 xfailed in 17.46s"
+   ],
+   "seconds": 18.1
+  },
+  {
+   "fix": "4",
+   "mutation": "hand-over text need not say anything",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets_more.py::test_a_summary_with_nothing_to_read_is_refused"
+   ],
+   "summary": [
+    "1 failed, 329 passed, 22 skipped, 10 xfailed in 17.72s"
+   ],
+   "seconds": 18.4
+  },
+  {
+   "fix": "4",
+   "mutation": "steps not checked",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_privacy.py::test_a_step_tried_with_an_email_address_is_sent_back"
+   ],
+   "summary": [
+    "1 failed, 187 passed, 2 xfailed in 8.17s"
+   ],
+   "seconds": 8.8
+  },
+  {
+   "fix": "5",
+   "mutation": "no reply length check",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_answer.py::test_a_reply_too_long_to_be_sent_back_later_is_never_given"
+   ],
+   "summary": [
+    "1 failed, 16 passed in 0.73s"
+   ],
+   "seconds": 1.4
+  },
+  {
+   "fix": "5",
+   "mutation": "assistant held to the student limit",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets_more.py::test_the_largest_conversation_the_page_can_send_is_accepted"
+   ],
+   "summary": [
+    "1 failed, 382 passed, 22 skipped, 10 xfailed in 19.20s"
+   ],
+   "seconds": 19.9
+  },
+  {
+   "fix": "5",
+   "mutation": "student allowed the reply limit",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_prompting_and_conversation.py::test_unusable_conversations_are_refused[messages3-limited]"
+   ],
+   "summary": [
+    "1 failed, 226 passed, 5 xfailed in 8.13s"
+   ],
+   "seconds": 8.8
+  },
+  {
+   "fix": "6",
+   "mutation": "old 200,000-byte limit",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets_more.py::test_the_largest_conversation_the_page_can_send_is_accepted"
+   ],
+   "summary": [
+    "1 failed, 382 passed, 22 skipped, 10 xfailed in 19.14s"
+   ],
+   "seconds": 19.8
+  },
+  {
+   "fix": "6",
+   "mutation": "fault message logged",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    ""
+   ],
+   "summary": [
+    "1 failed, 319 passed, 10 skipped, 10 xfailed in 17.57s"
+   ],
+   "seconds": 18.2
+  },
+  {
+   "fix": "6",
+   "mutation": "fault re-raised after answering",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    ""
+   ],
+   "summary": [
+    "1 failed, 440 passed, 22 skipped, 10 xfailed in 25.23s"
+   ],
+   "seconds": 25.9
+  },
+  {
+   "fix": "6",
+   "mutation": "security headers not added",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets.py::test_an_accepted_hand_over_is_stored_and_its_reference_returned"
+   ],
+   "summary": [
+    "1 failed, 301 passed, 10 skipped, 10 xfailed in 17.51s"
+   ],
+   "seconds": 18.2
+  },
+  {
+   "fix": "6",
+   "mutation": "trailing slash redirected",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets_more.py::test_other_ways_of_using_the_address_get_the_error_shape_and_are_not_cached[POST-/api/tickets/-404]"
+   ],
+   "summary": [
+    "1 failed, 376 passed, 22 skipped, 10 xfailed in 19.28s"
+   ],
+   "seconds": 19.9
+  },
+  {
+   "fix": "6",
+   "mutation": "405 loses Allow",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_web_more.py::test_a_wrong_method_answer_says_which_methods_are_allowed"
+   ],
+   "summary": [
+    "1 failed, 501 passed, 22 skipped, 10 xfailed in 25.69s"
+   ],
+   "seconds": 26.4
+  },
+  {
+   "fix": "6",
+   "mutation": "too-long message not named",
+   "tests": "python",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "519 passed, 22 skipped, 10 xfailed in 25.59s"
+   ],
+   "seconds": 26.4
+  },
+  {
+   "fix": "6",
+   "mutation": "access log on",
+   "tests": "python",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "519 passed, 22 skipped, 10 xfailed in 25.78s"
+   ],
+   "seconds": 26.5
+  },
+  {
+   "fix": "7",
+   "mutation": "typed text overwritten on failure",
+   "tests": "browser",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    ""
+   ],
+   "summary": [
+    "1 failed, 25 passed in 5.82s"
+   ],
+   "seconds": 6.9
+  },
+  {
+   "fix": "7",
+   "mutation": "reply saved before it is drawn",
+   "tests": "browser",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/browser/test_chat_page_more.py::test_a_reply_that_cannot_be_shown_does_not_join_the_conversation[chromium]"
+   ],
+   "summary": [
+    "1 failed, 26 passed in 5.87s"
+   ],
+   "seconds": 6.9
+  },
+  {
+   "fix": "7",
+   "mutation": "Back keeps the page as it was",
+   "tests": "browser",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "107 passed in 24.47s"
+   ],
+   "seconds": 25.5
+  },
+  {
+   "fix": "7",
+   "mutation": "browser may restore the draft",
+   "tests": "browser",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/browser/test_chat_page_more.py::test_going_back_to_the_page_does_not_bring_a_draft_back[chromium]"
+   ],
+   "summary": [
+    "1 failed, 52 passed in 15.54s"
+   ],
+   "seconds": 16.6
+  },
+  {
+   "fix": "7",
+   "mutation": "buttons have no border",
+   "tests": "browser",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/browser/test_chat_page_more.py::test_buttons_keep_a_visible_boundary_in_forced_colours[chromium]"
+   ],
+   "summary": [
+    "1 failed, 28 passed in 6.25s"
+   ],
+   "seconds": 7.3
+  },
+  {
+   "fix": "7",
+   "mutation": "no dir=auto on message text",
+   "tests": "browser",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/browser/test_chat_page_more.py::test_right_to_left_text_is_laid_out_right_to_left[chromium]"
+   ],
+   "summary": [
+    "1 failed, 27 passed in 6.09s"
+   ],
+   "seconds": 7.1
+  },
+  {
+   "fix": "7",
+   "mutation": "only \\n splits lines",
+   "tests": "browser",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "107 passed in 24.28s"
+   ],
+   "seconds": 25.3
+  },
+  {
+   "fix": "7",
+   "mutation": "bare 503 shown as unexpected",
+   "tests": "browser",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "107 passed in 24.18s"
+   ],
+   "seconds": 25.2
+  },
+  {
+   "fix": "7",
+   "mutation": "New chat button not held for tickets",
+   "tests": "browser",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "107 passed in 24.62s"
+   ],
+   "seconds": 25.6
+  },
+  {
+   "fix": "7",
+   "mutation": "startNewChat ignores tickets on their way",
+   "tests": "browser",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "107 passed in 24.53s"
+   ],
+   "seconds": 25.6
+  },
+  {
+   "fix": "7",
+   "mutation": "sending flag not cleared on failure",
+   "tests": "browser",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    ""
+   ],
+   "summary": [
+    "1 failed, 73 passed in 20.95s"
+   ],
+   "seconds": 21.9
+  },
+  {
+   "fix": "7",
+   "mutation": "no focus to the outcome",
+   "tests": "browser",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/browser/test_hand_over_more.py::test_keyboard_focus_is_not_lost_after_the_form_goes[chromium-sent]"
+   ],
+   "summary": [
+    "1 failed, 81 passed in 18.20s"
+   ],
+   "seconds": 19.2
+  },
+  {
+   "fix": "7",
+   "mutation": "refused address not marked invalid",
+   "tests": "browser",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "107 passed in 24.43s"
+   ],
+   "seconds": 25.4
+  },
+  {
+   "fix": "7",
+   "mutation": "refused address not focused",
+   "tests": "browser",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/browser/test_hand_over.py::test_an_address_that_cannot_be_right_is_caught_and_nothing_is_sent[chromium-]"
+   ],
+   "summary": [
+    "1 failed, 69 passed in 19.74s"
+   ],
+   "seconds": 20.7
+  },
+  {
+   "fix": "7",
+   "mutation": "pilot notice after the form fields",
+   "tests": "browser",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "107 passed in 24.34s"
+   ],
+   "seconds": 25.4
+  },
+  {
+   "fix": "8",
+   "mutation": "consent is any truthy value",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets_more.py::test_only_the_json_value_true_counts_as_agreeing_to_share_the_conversation[1]"
+   ],
+   "summary": [
+    "1 failed, 320 passed, 22 skipped, 10 xfailed in 17.63s"
+   ],
+   "seconds": 18.3
+  },
+  {
+   "fix": "8",
+   "mutation": "control characters allowed in ticket messages",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets.py::test_a_conversation_may_have_line_breaks_but_not_other_control_characters"
+   ],
+   "summary": [
+    "1 failed, 294 passed, 10 skipped, 10 xfailed in 17.59s"
+   ],
+   "seconds": 18.3
+  },
+  {
+   "fix": "8",
+   "mutation": "escape allowed in ticket messages",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets.py::test_a_conversation_may_have_line_breaks_but_not_other_control_characters"
+   ],
+   "summary": [
+    "1 failed, 294 passed, 10 skipped, 10 xfailed in 17.48s"
+   ],
+   "seconds": 18.2
+  },
+  {
+   "fix": "8",
+   "mutation": "ticket messages not held to chat limits",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets_more.py::test_a_message_with_nothing_to_read_is_refused_in_a_ticket_as_in_a_chat"
+   ],
+   "summary": [
+    "1 failed, 330 passed, 22 skipped, 10 xfailed in 17.62s"
+   ],
+   "seconds": 18.3
+  },
+  {
+   "fix": "8",
+   "mutation": "any characters allowed in the address",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets.py::test_something_that_cannot_be_an_address_is_refused[jo@example..test]"
+   ],
+   "summary": [
+    "1 failed, 269 passed, 10 skipped, 10 xfailed in 17.36s"
+   ],
+   "seconds": 18.0
+  },
+  {
+   "fix": "8",
+   "mutation": "reference matched with match()",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets.py::test_anything_that_is_not_a_reference_is_recognised_as_such[IT-7K3F-Q9XD;"
+   ],
+   "summary": [
+    "1 failed, 253 passed, 10 skipped, 10 xfailed in 17.37s"
+   ],
+   "seconds": 18.0
+  },
+  {
+   "fix": "8",
+   "mutation": "safe() escapes control characters only",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets.py::test_text_that_could_act_on_a_terminal_is_shown_as_codes[text"
+   ],
+   "summary": [
+    "1 failed, 285 passed, 10 skipped, 10 xfailed in 17.46s"
+   ],
+   "seconds": 18.1
+  },
+  {
+   "fix": "8",
+   "mutation": "odd arguments exit 0",
+   "tests": "python",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "519 passed, 22 skipped, 10 xfailed in 25.75s"
+   ],
+   "seconds": 26.5
+  },
+  {
+   "fix": "8",
+   "mutation": "arguments checked only after connecting",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets_more.py::test_odd_arguments_are_turned_away_before_the_database_is_touched[arguments0]"
+   ],
+   "summary": [
+    "1 failed, 395 passed, 22 skipped, 10 xfailed in 19.36s"
+   ],
+   "seconds": 20.0
+  },
+  {
+   "fix": "8",
+   "mutation": "piped output not protected",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets_more.py::test_list_piped_to_a_file_on_windows_survives_an_emoji_in_a_ticket"
+   ],
+   "summary": [
+    "1 failed, 335 passed, 22 skipped, 10 xfailed in 18.10s"
+   ],
+   "seconds": 18.8
+  },
+  {
+   "fix": "8",
+   "mutation": "open-ticket ceiling ignored",
+   "tests": "python",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "519 passed, 22 skipped, 10 xfailed in 25.88s"
+   ],
+   "seconds": 26.6
+  },
+  {
+   "fix": "8",
+   "mutation": "database error passed on unscrubbed",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_tickets_more.py::test_a_refusal_by_the_database_is_reported_without_the_row_it_quotes"
+   ],
+   "summary": [
+    "1 failed, 387 passed, 22 skipped, 10 xfailed in 19.28s"
+   ],
+   "seconds": 20.0
+  },
+  {
+   "fix": "9",
+   "mutation": "process-wide loop policy changed",
+   "tests": "both",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/browser/test_chat_page.py::test_the_page_opens_ready_to_type_with_no_complaints_from_the_browser[chromium]"
+   ],
+   "summary": [
+    "519 passed, 22 skipped, 10 xfailed, 1 error in 26.23s"
+   ],
+   "seconds": 27.0
+  }
+ ]
+}

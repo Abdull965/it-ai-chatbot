@@ -1,0 +1,7 @@
+﻿namespace labels: {"kubernetes.io/metadata.name":"chatbot","pod-security.kubernetes.io/enforce":"restricted"}
+cronjob pod securityContext: {"fsGroup":26,"runAsGroup":26,"runAsNonRoot":true,"runAsUser":26,"seccompProfile":{"type":"RuntimeDefault"}}
+container securityContext: {"allowPrivilegeEscalation":false,"capabilities":{"drop":["ALL"]},"readOnlyRootFilesystem":true}
+=== dump pod spec as in the CronJob (exit 0)
+pod/tester-backup-psa created (server dry run)
+=== same spec with allowPrivilegeEscalation true and runAsUser 0 (control: must be refused) (exit 1)
+Error from server (Forbidden): error when creating "C:\\Users\\User\\AppData\\Local\\Temp\\work\\7526c322010bebb4\\b7430e8b-07fd-4324-bf63-4b8ecb6776c9\\scratchpad\\psa.json": pods "tester-backup-psa" is forbidden: violates PodSecurity "restricted:latest": allowPrivilegeEscalation != false (container "dump" must set securityContext.allowPrivilegeEscalation=false), runAsNonRoot != true (pod or container "dump" must set securityContext.runAsNonRoot=true), runAsUser=0 (pod must not set runAsUser=0)

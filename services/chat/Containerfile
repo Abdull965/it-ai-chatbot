@@ -1,0 +1,25 @@
+# The chat service as a container image, for running inside the cluster.
+# Built by infra\platform\07-chat-service.ps1; the build needs only this folder.
+
+# An exact build of Python 3.11 (Debian, "slim"), named by its checksum so that a later rebuild starts
+# from the same files. 3.11.18 on 2026-11-25.
+FROM docker.io/library/python@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+
+# Nothing in the image runs as root, and the service writes no files.
+RUN useradd --system --uid 10001 --no-create-home chat
+
+WORKDIR /build
+COPY pyproject.toml requirements.lock ./
+COPY src ./src
+# requirements.lock fixes the version of every library, including the ones ours pull in.
+# Only what the service needs to run is installed: no test tools, no browser.
+RUN pip install --no-cache-dir --disable-pip-version-check -c requirements.lock . \
+    && rm -rf /build
+
+WORKDIR /
+USER 10001
+# Inside a container the service must listen on every address of the pod; settings.py's default is
+# this machine only, which is right on a developer's PC.
+ENV CHAT_HOST=0.0.0.0 CHAT_PORT=8000 PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
+EXPOSE 8000
+CMD ["python", "-m", "chat.web"]

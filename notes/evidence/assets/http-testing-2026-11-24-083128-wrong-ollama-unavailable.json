@@ -1,0 +1,32 @@
+[
+ {
+  "request": "GET /healthz",
+  "status": 200,
+  "seconds": 0.032,
+  "body": "{\"status\":\"ok\"}",
+  "retry_after": null
+ },
+ {
+  "request": "GET /readyz",
+  "status": 200,
+  "seconds": 0.01,
+  "body": "{\"status\":\"ready\"}",
+  "retry_after": null
+ },
+ {
+  "request": "POST /api/chat",
+  "status": 503,
+  "seconds": 2.056,
+  "body": "{\"code\":\"unavailable\",\"message\":\"The IT help assistant is not available at the moment. Please try again in a minute.\"}",
+  "retry_after": "30",
+  "cache_control": "no-store"
+ },
+ {
+  "request": "POST /api/chat",
+  "status": 503,
+  "seconds": 2.054,
+  "body": "{\"code\":\"unavailable\",\"message\":\"The IT help assistant is not available at the moment. Please try again in a minute.\"}",
+  "retry_after": "30",
+  "cache_control": "no-store"
+ }
+]

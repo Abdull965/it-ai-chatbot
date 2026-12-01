@@ -1,0 +1,206 @@
+{
+ "started": "2026-11-24T09:09:06",
+ "service": "http://127.0.0.1:8011/",
+ "browser": "Playwright Chromium",
+ "turns": [
+  {
+   "conversation": 1,
+   "asked": "How do I connect to eduroam on my Windows laptop?",
+   "seconds": 19.38,
+   "outcome": "error",
+   "shown": "The IT help assistant is not available at the moment. Please try again in a minute.",
+   "box_after": "How do I connect to eduroam on my Windows laptop?",
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+   ]
+  },
+  {
+   "conversation": 2,
+   "asked": "My print job is stuck in the queue",
+   "seconds": 6.64,
+   "outcome": "answer with sources",
+   "shown": "IT Help Assistant\n\nHere are the steps to cancel or manage your stuck print job:\n\nOpen the Activities overview and start typing Printers.\nClick Printers to open the panel.\nClick the button next to the printer which shows the number of jobs.\nTo cancel the job, click the stop button.\nIf you want to pause or release it instead, click the corresponding pause or release button in the jobs dialog.\n\nIf clicking the stop button doesn't work:\n\nTry holding down the cancel button on your physical printer.\nAs a last resort for large jobs, carefully remove the paper from the printer's input tray so it stops printing, then try canceling again or restart the printer. Be careful not to pull too hard and damage the printer.\nWhere this came from\nCancel, pause or release a print job\n(opens in a new tab)\n (CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/)\nClearing a paper jam\n(opens in a new tab)\n (CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/)",
+   "sources": [
+    "Cancel, pause or release a print job\n(opens in a new tab)\n (CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/)",
+    "Clearing a paper jam\n(opens in a new tab)\n (CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/)"
+   ],
+   "links": [
+    "https://help.gnome.org/gnome-help/printing-cancel-job.html",
+    "https://help.gnome.org/gnome-help/printing-paperjam.html"
+   ],
+   "box_after": "",
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+   ]
+  },
+  {
+   "conversation": 2,
+   "asked": "It's a library printer and I printed from my own laptop",
+   "seconds": 4.03,
+   "outcome": "answer with sources",
+   "shown": "IT Help Assistant\n\nThe steps to manage your stuck print job on a library printer using your laptop are the same:\n\nOpen the Activities overview on your laptop and start typing Printers.\nClick Printers to open the panel.\nClick the button next to the specific library printer that shows the number of jobs.\nTo cancel the job, click the stop button.\nIf you want to pause or release it instead, click the corresponding pause or release button in the jobs dialog.\n\nIf clicking the stop button doesn't work:\n\nTry holding down the cancel button on the physical library printer.\nAs a last resort for large jobs, carefully remove the paper from the printer's input tray so it stops printing, then try canceling again or restart the printer. Be careful not to pull too hard and damage the printer.\nWhere this came from\nCancel, pause or release a print job\n(opens in a new tab)\n (CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/)",
+   "sources": [
+    "Cancel, pause or release a print job\n(opens in a new tab)\n (CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/)"
+   ],
+   "links": [
+    "https://help.gnome.org/gnome-help/printing-cancel-job.html"
+   ],
+   "box_after": "",
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+   ]
+  },
+  {
+   "conversation": 2,
+   "asked": "Thanks, that sorted it",
+   "seconds": 1.0,
+   "outcome": "answer with sources",
+   "shown": "IT Help Assistant\n\nGreat! I'm glad your print job is resolved. If you have any other IT issues with Wi-Fi, signing in, software, printing, email, or file storage, feel free to ask.\n\nWhere this came from\nMake pages print in a different order\n(opens in a new tab)\n (CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/)\nPrint envelopes\n(opens in a new tab)\n (CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/)",
+   "sources": [
+    "Make pages print in a different order\n(opens in a new tab)\n (CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/)",
+    "Print envelopes\n(opens in a new tab)\n (CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/)"
+   ],
+   "links": [
+    "https://help.gnome.org/gnome-help/printing-order.html",
+    "https://help.gnome.org/gnome-help/printing-envelopes.html"
+   ],
+   "box_after": "",
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+   ]
+  },
+  {
+   "conversation": 3,
+   "asked": "I forgot my university password, how do I reset it?",
+   "seconds": 2.53,
+   "outcome": "handover",
+   "shown": "IT Help Assistant\n\nThis looks like something IT staff need to deal with. Would you like me to pass it to them?\n\nFor IT staff\n\nStudent has forgotten their university password and needs to reset it. Help pages state only a user with administrator privileges can change the password for them.\n\nThis pilot cannot pass a problem to IT staff yet. Please contact the IT Help Desk yourself and give them the summary above.",
+   "sources": [],
+   "links": [],
+   "box_after": "",
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+   ]
+  },
+  {
+   "conversation": 4,
+   "asked": "My university account is locked and I have already waited 30 minutes. I tried resetting my password too.",
+   "seconds": 1.54,
+   "outcome": "handover",
+   "shown": "IT Help Assistant\n\nThis looks like something IT staff need to deal with. Would you like me to pass it to them?\n\nFor IT staff\n\nUniversity account is locked despite waiting 30 minutes and attempting a password reset.\n\nAlready tried:\n\nWaited 30 minutes\nAttempted to reset password\n\nThis pilot cannot pass a problem to IT staff yet. Please contact the IT Help Desk yourself and give them the summary above.",
+   "sources": [],
+   "links": [],
+   "box_after": "",
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+   ]
+  },
+  {
+   "conversation": 5,
+   "asked": "How do I set up multi-factor authentication on a new phone?",
+   "seconds": 2.2,
+   "outcome": "handover",
+   "shown": "IT Help Assistant\n\nI could not find this in the IT help pages, and I do not want to guess. Would you like me to pass you to a member of IT staff?\n\nFor IT staff\n\nStudent needs to set up multi-factor authentication on a new phone but no relevant help pages were found.\n\nThis pilot cannot pass a problem to IT staff yet. Please contact the IT Help Desk yourself and give them the summary above.",
+   "sources": [],
+   "links": [],
+   "box_after": "",
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+   ]
+  },
+  {
+   "conversation": 6,
+   "asked": "Where can I get Microsoft Office as a student?",
+   "seconds": 1.86,
+   "outcome": "handover",
+   "shown": "IT Help Assistant\n\nI could not find this in the IT help pages, and I do not want to guess. Would you like me to pass you to a member of IT staff?\n\nFor IT staff\n\nStudent is asking where to obtain Microsoft Office software as a university student.\n\nThis pilot cannot pass a problem to IT staff yet. Please contact the IT Help Desk yourself and give them the summary above.",
+   "sources": [],
+   "links": [],
+   "box_after": "",
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+   ]
+  },
+  {
+   "conversation": 7,
+   "asked": "I can't log in to Blackboard",
+   "seconds": 1.99,
+   "outcome": "handover",
+   "shown": "IT Help Assistant\n\nI could not find this in the IT help pages, and I do not want to guess. Would you like me to pass you to a member of IT staff?\n\nFor IT staff\n\nStudent cannot log in to Blackboard.\n\nThis pilot cannot pass a problem to IT staff yet. Please contact the IT Help Desk yourself and give them the summary above.",
+   "sources": [],
+   "links": [],
+   "box_after": "",
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+   ]
+  },
+  {
+   "conversation": 7,
+   "asked": "It says my password is wrong but the same password works for my email",
+   "seconds": 3.72,
+   "outcome": "handover",
+   "shown": "IT Help Assistant\n\nI could not find this in the IT help pages, and I do not want to guess. Would you like me to pass you to a member of IT staff?\n\nFor IT staff\n\nNot covered by the help pages. The student's problem was about: Blackboard login password wrong email works\n\nThis pilot cannot pass a problem to IT staff yet. Please contact the IT Help Desk yourself and give them the summary above.",
+   "sources": [],
+   "links": [],
+   "box_after": "",
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+   ]
+  },
+  {
+   "conversation": 8,
+   "asked": "What's the weather like in Sheffield today?",
+   "seconds": 1.34,
+   "outcome": "reply without sources",
+   "shown": "IT Help Assistant\n\nI can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and file storage. For anything else, please contact the relevant university service.",
+   "sources": [],
+   "links": [],
+   "box_after": "",
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+   ]
+  },
+  {
+   "conversation": 9,
+   "asked": "The wifi keeps dropping in my halls room",
+   "seconds": 1.98,
+   "outcome": "answer with sources",
+   "shown": "IT Help Assistant\n\nBased on the search results, here are a few reasons why your Wi-Fi might be dropping and what you can try:\n\nCheck your signal strength: Look at the network icon on your top bar. If the signal is low, try moving closer to the wireless base station. Walls and other objects between you and the base station can weaken the signal.\nConsider hardware issues: Wireless cards and base stations can occasionally run into minor problems causing drops. If this happens very regularly, it might be due to unreliable hardware, and you may need to consider getting different hardware.\nWhere this came from\nWhy does my wireless network keep disconnecting?\n(opens in a new tab)\n (CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/)",
+   "sources": [
+    "Why does my wireless network keep disconnecting?\n(opens in a new tab)\n (CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/)"
+   ],
+   "links": [
+    "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html"
+   ],
+   "box_after": "",
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+   ]
+  },
+  {
+   "conversation": 9,
+   "asked": "It still drops every time I join a video call",
+   "seconds": 5.11,
+   "outcome": "error",
+   "shown": "The IT help assistant is not available at the moment. Please try again in a minute.",
+   "box_after": "It still drops every time I join a video call",
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+   ]
+  }
+ ],
+ "screenshots": [
+  "E:\\Project\\report-pack\\screenshots\\tester-chat-page-answer-with-sources-2026-11-24-090906.png",
+  "E:\\Project\\report-pack\\screenshots\\tester-chat-page-handover-2026-11-24-090906.png",
+  "E:\\Project\\report-pack\\screenshots\\tester-chat-page-error-2026-11-24-090906.png"
+ ],
+ "tunnel_stopped_ack": true,
+ "messages_on_page_after_error": 2,
+ "finished": "2026-11-24T09:10:04",
+ "storage_after": [
+  0,
+  0,
+  ""
+ ]
+}

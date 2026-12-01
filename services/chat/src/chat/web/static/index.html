@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IT Help Assistant (pilot)</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/chat.css">
+  <script type="module" src="/static/main.js"></script>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>IT Help Assistant</h1>
+      <p class="pilot">A pilot built by students for a university project. It is not an official university service.</p>
+    </div>
+    <button type="button" id="new-chat">New chat</button>
+  </header>
+
+  <main>
+    <!-- New messages are announced by screen readers as they arrive; nothing already read is repeated. -->
+    <div id="messages" role="log" aria-label="Conversation" aria-live="polite" aria-relevant="additions">
+      <p class="welcome">Tell me what is going wrong, for example “I can't connect to the Wi-Fi” or “I think I clicked a dodgy link”. I will work through it with you. Each answer says whether it came from the help library or from general IT knowledge, and you can ask for a member of IT staff at any time.</p>
+    </div>
+    <p id="status" role="status"></p>
+
+    <form id="ask" novalidate>
+      <label for="message">Your message</label>
+      <!-- The limit matches MAX_MESSAGE_CHARS in conversation.py; a test checks the two agree. -->
+      <textarea id="message" name="message" rows="3" maxlength="2000" required autocomplete="off" dir="auto" aria-describedby="count privacy"></textarea>
+      <div class="send-row">
+        <span id="count">0 / 2000</span>
+        <span class="actions">
+          <button type="button" id="ask-staff" class="quiet">Ask IT staff</button>
+          <button type="submit" id="send">Send</button>
+        </span>
+      </div>
+      <p id="privacy" class="hint">Never type a password or a verification code here. This chat is not saved unless you choose to send it to IT staff: closing or reloading the page clears it.</p>
+    </form>
+  </main>
+
+  <noscript><p class="notice">This page needs JavaScript to work.</p></noscript>
+</body>
+</html>

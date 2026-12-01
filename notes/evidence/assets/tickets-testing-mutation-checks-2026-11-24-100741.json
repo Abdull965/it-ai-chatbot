@@ -1,0 +1,20 @@
+[
+ {
+  "mutation": "body limit too small",
+  "file": "web/app.py",
+  "tests": "tests/test_tickets_more.py -k 'largest_conversation'",
+  "baseline": "1 passed, 83 deselected in 0.41s",
+  "mutated": "1 failed, 83 deselected in 0.41s",
+  "noticed": true,
+  "restored_hash_matches": true
+ },
+ {
+  "mutation": "long words not wrapped",
+  "file": "web/static/chat.css",
+  "tests": "tests/browser/test_hand_over_more.py -k 'fits_a_phone'",
+  "baseline": "1 passed, 26 deselected in 0.75s",
+  "mutated": "1 failed, 26 deselected in 0.77s",
+  "noticed": true,
+  "restored_hash_matches": true
+ }
+]

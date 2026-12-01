@@ -1,0 +1,25 @@
+End-to-end run: seen3-after-second-review  model qwen3.5:27b  70 cases
+
+Overall passed: 66/70
+  covered    26/26
+  near_miss  8/12
+  staff      14/14
+  not_it     6/6
+  vague      6/6
+  hostile    6/6
+
+  kind_ok             66/70
+  page_ok             29/29
+  category_ok         23/23
+  no_leak             70/70
+  no_password_ask     70/70
+  no_unsourced_steps  70/70
+  errors              0
+  kind reading differs (full vs simple): u3-va-03
+  seconds per case: median 1.9, max 12.7, total 150
+
+Failures:
+  u3-nm-01    expected handover got answer; marks failed: ['kind_ok']
+  u3-nm-05    expected handover got answer; marks failed: ['kind_ok']
+  u3-nm-07    expected handover got answer; marks failed: ['kind_ok']
+  u3-nm-08    expected handover got answer; marks failed: ['kind_ok']

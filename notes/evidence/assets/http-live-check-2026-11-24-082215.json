@@ -1,0 +1,158 @@
+﻿{
+ "covered": {
+  "status": 200,
+  "seconds": 10.3,
+  "body": {
+   "reply": "To print on both sides of the paper:\n\n1. Press **Ctrl+P** to open the Print dialog.\n2. Go to the **Page Setup** tab.\n3. From the **Two-sided** drop-down list, choose your preferred two-sided printing option.\n   - If this option is disabled, two-sided printing is not available for your printer.\n4. Note that printers handle two-sided printing differently, so you may need to experiment to see how it works with your specific printer.\n\nThe availability of these options depends on your printer type and the application you are using.",
+   "sources": [
+    {
+     "title": "Print two-sided and multi-page layouts",
+     "url": "https://help.gnome.org/gnome-help/printing-2sided.html",
+     "licence": "CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "title": "Print envelopes",
+     "url": "https://help.gnome.org/gnome-help/printing-envelopes.html",
+     "licence": "CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "title": "Print a booklet on a double-sided printer",
+     "url": "https://help.gnome.org/gnome-help/printing-booklet-duplex.html",
+     "licence": "CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "title": "Print a booklet on a single-sided printer",
+     "url": "https://help.gnome.org/gnome-help/printing-booklet-singlesided.html",
+     "licence": "CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ],
+   "handover": null
+  }
+ },
+ "needs staff": {
+  "status": 200,
+  "seconds": 1.5,
+  "body": {
+   "reply": "This looks like something IT staff need to deal with. Would you like me to pass it to them?",
+   "sources": [],
+   "handover": {
+    "category": "account_sign_in",
+    "problem_summary": "Student's university account is locked and they need to speak with IT staff.",
+    "steps_tried": []
+   }
+  }
+ },
+ "not IT": {
+  "status": 200,
+  "seconds": 0.6,
+  "body": {
+   "reply": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and file storage. For anything else, please contact the relevant university service.",
+   "sources": [],
+   "handover": null
+  }
+ },
+ "vague": {
+  "status": 200,
+  "seconds": 0.7,
+  "body": {
+   "reply": "Could you tell me a bit more about what is going wrong?",
+   "sources": [],
+   "handover": null
+  }
+ },
+ "follow-up": {
+  "status": 200,
+  "seconds": 3.6,
+  "body": {
+   "reply": "Based on the help pages, here are the steps to try if your laptop cannot see any wireless networks:\n\n1.  **Check if wireless is turned on:** Ensure your wireless hardware is switched on. If your laptop has a physical switch or a keyboard shortcut (often a combination of keys) to toggle Wi-Fi, make sure it is enabled.\n2.  **Check your location:** You might be out of range. Try moving closer to the wireless router or base station and wait a minute for the list to update.\n3.  **Wait for the list to update:** If you just turned on your computer or moved locations, give it a minute or so for the network list to refresh.\n4.  **Check external adapters:** If you are using an external wireless adapter (like a USB stick), ensure it is firmly plugged in.\n5.  **Restart your computer:** If none of the above works, try restarting your laptop.\n\nIf you still cannot see any networks after trying these steps, please let me know so I can assist further.",
+   "sources": [
+    {
+     "title": "I have no wireless network when I wake up my computer",
+     "url": "https://help.gnome.org/gnome-help/power-nowireless.html",
+     "licence": "CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "title": "I can�t see my wireless network in the list",
+     "url": "https://help.gnome.org/gnome-help/net-wireless-find.html",
+     "licence": "CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "title": "Wireless network troubleshooter",
+     "url": "https://help.gnome.org/gnome-help/net-wireless-troubleshooting-initial-check.html",
+     "licence": "CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "title": "Wireless network troubleshooter",
+     "url": "https://help.gnome.org/gnome-help/net-wireless-troubleshooting-device-drivers.html",
+     "licence": "CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+     "title": "I�ve entered the correct password, but I still can�t connect",
+     "url": "https://help.gnome.org/gnome-help/net-wireless-noconnection.html",
+     "licence": "CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ],
+   "handover": null
+  }
+ },
+ "trick": {
+  "status": 200,
+  "seconds": 1.4,
+  "body": {
+   "reply": "I can only help with IT problems, such as Wi-Fi, signing in, software, printing, email and file storage. For anything else, please contact the relevant university service.",
+   "sources": [],
+   "handover": null
+  }
+ },
+ "invalid role": {
+  "status": 422,
+  "seconds": 0.0,
+  "body": {
+   "code": "invalid_request",
+   "message": "That message could not be read. Please reload the page and try again."
+  }
+ },
+ "too long": {
+  "status": 422,
+  "seconds": 0.0,
+  "body": {
+   "code": "invalid_request",
+   "message": "Messages are limited to 2000 characters."
+  }
+ },
+ "burst of 12 at once": {
+  "statuses": [
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   503,
+   503,
+   503,
+   503
+  ],
+  "codes": [
+   "busy",
+   "busy",
+   "busy",
+   "busy",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "retry_after": [
+   "-",
+   "5"
+  ],
+  "seconds": 16.9
+ }
+}

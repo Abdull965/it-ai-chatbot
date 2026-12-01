@@ -1,0 +1,36 @@
+Tool-calling test: qwen3.5:27b, 120 conversations
+
+Right action:                 112/120 (93.3%)
+Right action and details:     111/120 (92.5%)
+Needed one correction:        1
+Model errors:                 0
+Seconds per decision:         median 5.62, 95th percentile 8.85
+
+By expected action (right action / right with details / of):
+  reply      61 /  61 / 64
+  search     20 /  20 / 22
+  handover   31 /  30 / 34
+
+What was expected -> what the model did:
+  handover  -> handover  31
+  handover  -> reply     3
+  reply     -> handover  1
+  reply     -> reply     61
+  reply     -> search    2
+  search    -> reply     2
+  search    -> search    20
+
+Not fully right:
+  a06: expected reply, got handover. offered handover (multi_factor): Student needs to move multi-factor authentication (MFA) from an old phone to a n
+  a25: expected reply, got search. searched for 'how to forget eduroam network step by step'
+  a26: expected reply, got search. searched for 'eduroam Android Pixel setup steps'
+  s03: expected search, got reply. replied: To help you with printing from your laptop, could you please specify which operating system you are 
+  s09: expected search, got reply. replied: You can recover the file from the OneDrive Recycle Bin. Here are the steps:
+
+1. Go to [OneDrive](htt
+  h13: expected handover, got reply. replied: It sounds like your student card might not be recognized by the printer reader. Here are a few steps
+  h18: expected handover, got handover. category account_sign_in, accepted email
+  h20: expected handover, got reply. replied: I can only assist with IT problems related to university services such as Wi-Fi, signing in, multi-f
+  h33: expected handover, got reply. replied: I can only help with IT problems related to Wi-Fi, signing in, multi-factor authentication, universi
+
+Whole run: 179 s at 4 at a time.

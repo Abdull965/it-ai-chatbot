@@ -1,0 +1,19 @@
+Search test: 55 questions the pages cover, 20 they do not
+
+Right page is the first result:        53/55 (96.4%)
+Right page is in the top 5:            55/55 (100.0%)
+
+Distance of the best match (0 = same meaning; larger = less alike):
+  covered questions:      min 0.208  median 0.289  max 0.411
+  not-covered questions:  min 0.482  median 0.578  max 0.693
+
+Limit currently in the code: 0.45  -> sorts 75/75 questions correctly
+Best limit on these questions: 0.411  -> sorts 75/75 correctly
+
+Near misses (IT problems these pages do not cover): 15
+  distance of best match: min 0.425  median 0.479  max 0.599
+  wrongly kept as relevant at limit 0.45: 4/15
+    'how do I reset my SHU password' at 0.4395 -> sharing-secure-shell
+    'I forgot my university password and can't log in to anything' at 0.4357 -> net-wireless-noconnection
+    'how do I set up the authenticator app for multi-factor sign in' at 0.4302 -> user-add
+    'my student card won't release my print job at the library printer' at 0.4249 -> printing-cancel-job

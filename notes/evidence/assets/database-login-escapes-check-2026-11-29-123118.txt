@@ -1,0 +1,40 @@
+﻿
+Check                                                                      Result Detail                                                                                                                
+-----                                                                      ------ ------                                                                                                                
+Login WEB connects                                                         PASS   connected as: chat_web                                                                                                
+Login STAFF connects                                                       PASS   connected as: ticket_staff                                                                                            
+Login BACKUP connects                                                      PASS   connected as: backup_reader                                                                                           
+chat_web cannot copy tickets out                                           PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3                       
+chat_web cannot read an address in a subquery                              PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3                       
+chat_web cannot learn addresses by filtering on them                       PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3                       
+chat_web cannot read a ticket in a code block                              PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets CONTEXT:  SQL statement "SELECT contact_email from        
+                                                                                  tickets limit 1" PL/pgSQL function inline_code_block line 1 at PERFORM command terminated with exit code 3            
+chat_web cannot read back the row it adds                                  PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3                       
+chat_web cannot change a ticket through ON CONFLICT                        PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3                       
+chat_web cannot choose a ticket's creation date                            FAIL   ALLOWED:                                                                                                              
+ticket_staff cannot add a ticket                                           PASS   psql:<stdin>:1: ERROR:  permission denied for table tickets command terminated with exit code 3                       
+chat_web cannot take the owner's role                                      PASS   psql:<stdin>:1: ERROR:  permission denied to set role "chatbot" command terminated with exit code 3                   
+chat_web cannot move a sequence                                            PASS   psql:<stdin>:1: ERROR:  permission denied for sequence tickets_id_seq command terminated with exit code 3             
+chat_web cannot create a schema                                            PASS   psql:<stdin>:1: ERROR:  permission denied for database chatbot command terminated with exit code 3                    
+chat_web cannot change its own password                                    FAIL   ALLOWED:                                                                                                              
+chat_web cannot store a large object                                       FAIL   ALLOWED: 41806                                                                                                        
+chat_web cannot connect to the postgres database                           FAIL   ALLOWED: 1                                                                                                            
+chat_web has a time limit on statements even when it does not set one      FAIL   statement_timeout = 0                                                                                                 
+ticket_staff cannot take the owner's role                                  PASS   psql:<stdin>:1: ERROR:  permission denied to set role "chatbot" command terminated with exit code 3                   
+ticket_staff cannot move a sequence                                        PASS   psql:<stdin>:1: ERROR:  permission denied for sequence tickets_id_seq command terminated with exit code 3             
+ticket_staff cannot create a schema                                        PASS   psql:<stdin>:1: ERROR:  permission denied for database chatbot command terminated with exit code 3                    
+ticket_staff cannot change its own password                                FAIL   ALLOWED:                                                                                                              
+ticket_staff cannot store a large object                                   FAIL   ALLOWED: 41807                                                                                                        
+ticket_staff cannot connect to the postgres database                       FAIL   ALLOWED: 1                                                                                                            
+ticket_staff has a time limit on statements even when it does not set one  FAIL   statement_timeout = 0                                                                                                 
+backup_reader cannot take the owner's role                                 PASS   psql:<stdin>:1: ERROR:  permission denied to set role "chatbot" command terminated with exit code 3                   
+backup_reader cannot move a sequence                                       PASS   psql:<stdin>:1: ERROR:  permission denied for sequence tickets_id_seq command terminated with exit code 3             
+backup_reader cannot create a schema                                       PASS   psql:<stdin>:1: ERROR:  permission denied for database chatbot command terminated with exit code 3                    
+backup_reader cannot change its own password                               FAIL   ALLOWED:                                                                                                              
+backup_reader cannot store a large object                                  FAIL   ALLOWED: 41808                                                                                                        
+backup_reader cannot connect to the postgres database                      FAIL   ALLOWED: 1                                                                                                            
+backup_reader has a time limit on statements even when it does not set one FAIL   statement_timeout = 0                                                                                                 
+backup_reader cannot read password hashes                                  FAIL   ALLOWED: 23                                                                                                           
+
+
+

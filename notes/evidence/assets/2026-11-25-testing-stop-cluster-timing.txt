@@ -1,0 +1,1 @@
+﻿Stop-Cluster exit=0 start=12:54:35 end=12:56:23 seconds=107.3

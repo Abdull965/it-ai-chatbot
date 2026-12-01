@@ -1,0 +1,28 @@
+﻿2026-11-25T12:27:24+00:00 pve-1 pve-ha-crm[1108]: successfully acquired lock 'ha_manager_lock'
+2026-11-25T12:27:24+00:00 pve-1 pve-ha-crm[1108]: watchdog active
+2026-11-25T12:27:24+00:00 pve-1 pve-ha-crm[1108]: status change slave => master
+2026-11-25T12:27:24+00:00 pve-1 pve-ha-crm[1108]: using scheduler mode 'static'
+2026-11-25T12:27:24+00:00 pve-1 pve-ha-crm[1108]: node 'pve-2': state changed from 'online' => 'unknown'
+2026-11-25T12:28:24+00:00 pve-1 pve-ha-crm[1108]: service 'vm:102': state changed from 'started' to 'fence'
+2026-11-25T12:28:24+00:00 pve-1 pve-ha-crm[1108]: node 'pve-2': state changed from 'unknown' => 'fence'
+2026-11-25T12:28:24+00:00 pve-1 perl[1108]: notified via target `mail-to-root`
+2026-11-25T12:28:34+00:00 pve-1 pve-ha-crm[1108]: successfully acquired lock 'ha_agent_pve-2_lock'
+2026-11-25T12:28:34+00:00 pve-1 pve-ha-crm[1108]: fencing: acknowledged - got agent lock for node 'pve-2'
+2026-11-25T12:28:34+00:00 pve-1 pve-ha-crm[1108]: node 'pve-2': state changed from 'fence' => 'unknown'
+2026-11-25T12:28:34+00:00 pve-1 perl[1108]: notified via target `mail-to-root`
+2026-11-25T12:28:34+00:00 pve-1 pve-ha-crm[1108]: service 'vm:102': state changed from 'fence' to 'recovery'
+2026-11-25T12:28:34+00:00 pve-1 pve-ha-crm[1108]: recover service 'vm:102' from fenced node 'pve-2' to node 'pve-1'
+2026-11-25T12:28:34+00:00 pve-1 pve-ha-crm[1108]: service 'vm:102': state changed from 'recovery' to 'started'  (node = pve-1)
+2026-11-25T12:28:44+00:00 pve-1 pve-ha-lrm[32378]: starting service vm:102
+2026-11-25T12:28:44+00:00 pve-1 pve-ha-lrm[32378]: <root@pam> starting task UPID:pve-1:00007E7B:0009F69D:6B06D47C:qmstart:102:root@pam:
+2026-11-25T12:28:44+00:00 pve-1 pve-ha-lrm[32379]: start VM 102: UPID:pve-1:00007E7B:0009F69D:6B06D47C:qmstart:102:root@pam:
+2026-11-25T12:28:45+00:00 pve-1 pve-ha-lrm[32379]: VM 102 started with PID 32435.
+2026-11-25T12:28:45+00:00 pve-1 pve-ha-lrm[32378]: <root@pam> end task UPID:pve-1:00007E7B:0009F69D:6B06D47C:qmstart:102:root@pam: OK
+2026-11-25T12:28:45+00:00 pve-1 pve-ha-lrm[32378]: service status vm:102 started
+2026-11-25T12:31:14+00:00 pve-1 pve-ha-crm[1108]: node 'pve-2': state changed from 'unknown' => 'online'
+2026-11-25T12:31:14+00:00 pve-1 pve-ha-crm[1108]: migrate service 'vm:102' to node 'pve-2' (running)
+2026-11-25T12:31:14+00:00 pve-1 pve-ha-crm[1108]: service 'vm:102': state changed from 'started' to 'migrate'  (node = pve-1, target = pve-2)
+2026-11-25T12:31:24+00:00 pve-1 pve-ha-lrm[33497]: <root@pam> starting task UPID:pve-1:000082DA:000A34EC:6B06D51C:qmigrate:102:root@pam:
+2026-11-25T12:31:29+00:00 pve-1 pve-ha-lrm[33497]: Task 'UPID:pve-1:000082DA:000A34EC:6B06D51C:qmigrate:102:root@pam:' still active, waiting
+2026-11-25T12:31:33+00:00 pve-1 pve-ha-lrm[33497]: <root@pam> end task UPID:pve-1:000082DA:000A34EC:6B06D51C:qmigrate:102:root@pam: OK
+2026-11-25T12:31:34+00:00 pve-1 pve-ha-crm[1108]: service 'vm:102': state changed from 'migrate' to 'started'  (node = pve-2)

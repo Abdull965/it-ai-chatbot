@@ -1,0 +1,6 @@
+......................F.                                                 [100%]
+================================== FAILURES ===================================
+E:\Project\services\chat\src\chat\database.py:89: chat.database.StoreUnavailable: The database did not answer: couldn't get a connection after 3.00 sec
+=========================== short test summary info ===========================
+FAILED tests/test_store_failures.py::test_a_connection_ended_by_the_server_is_replaced_and_the_search_still_answers
+1 failed, 23 passed in 124.44s (0:02:04)

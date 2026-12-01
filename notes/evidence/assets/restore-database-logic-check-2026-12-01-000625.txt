@@ -1,0 +1,18 @@
+﻿
+Check                                                                 Result Detail                                                                                                                     
+-----                                                                 ------ ------                                                                                                                     
+A database with tables is refused before anything is created          FAIL   error: A restore is already running, or one was interrupted (job restore-database exists in namespace chatbot). Nothing    
+                                                                             was changed. If none is running, delete that job and the claim restored-dump, then run this again.; applied 0              
+The real bucket (backups of two volumes) is refused, nothing created  FAIL   applied 0; A restore is already running, or one was interrupted (job restore-database exists in namespace chatbot).        
+                                                                             Nothing was changed. If none is running, delete that job and the claim restored-dump, then run this again.                 
+The refusal lists the newest backup of each volume, and only those    FAIL   listed:                                                                                                                    
+An empty bucket is refused after waiting, nothing created             FAIL   asked 0 times; error: A restore is already running, or one was interrupted (job restore-database exists in namespace       
+                                                                             chatbot). Nothing was changed. If none is running, delete that job and the claim restored-dump, then run this again.       
+Backups of one volume: the newest is loaded                           FAIL   storage class fromBackup: ; error: A restore is already running, or one was interrupted (job restore-database exists in    
+                                                                             namespace chatbot). Nothing was changed. If none is running, delete that job and the claim restored-dump, then run this    
+                                                                             again.                                                                                                                     
+The storage class keeps the encryption settings and gets its own name FAIL   checked in what was applied                                                                                                
+The job and its volume are removed afterwards                         FAIL                                                                                                                              
+
+
+

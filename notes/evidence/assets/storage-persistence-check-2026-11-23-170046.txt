@@ -1,0 +1,9 @@
+﻿
+Check                                             Result Detail                                                                                 
+-----                                             ------ ------                                                                                 
+Value written to the volume                       PASS   pod holder-686dfb7d4d-lw6bp on k3s-1                                                   
+Replacement pod runs on a different node          PASS   pod holder-bc75c4965-b8r22 on 'k3s-3', ready after 45 s                                
+Value read back after the move is the one written PASS   wrote 14540cea-f1df-48a3-aff8-5fa095d16c47, read '14540cea-f1df-48a3-aff8-5fa095d16c47'
+
+
+

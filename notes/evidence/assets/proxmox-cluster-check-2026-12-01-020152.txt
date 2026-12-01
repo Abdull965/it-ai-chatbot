@@ -1,0 +1,30 @@
+﻿
+Check                                                          Result Detail                                                                                
+-----                                                          ------ ------                                                                                
+pve-1 is in a quorate cluster of 3                             PASS   nodes: 3, quorate: True                                                               
+pve-2 is in a quorate cluster of 3                             PASS   nodes: 3, quorate: True                                                               
+pve-3 is in a quorate cluster of 3                             PASS   nodes: 3, quorate: True                                                               
+pve-1 has the shared storage active over iSCSI                 PASS   shared active: True, san active: True, session to iqn.2026-11.test.eam:storage-1: True
+pve-2 has the shared storage active over iSCSI                 PASS   shared active: True, san active: True, session to iqn.2026-11.test.eam:storage-1: True
+pve-3 has the shared storage active over iSCSI                 PASS   shared active: True, san active: True, session to iqn.2026-11.test.eam:storage-1: True
+HA manager has an active master                                PASS   master pve-1 (active, Mon Nov 30 23:01:46 2026) - static load CRS                     
+HA local manager active on pve-1                               PASS   lrm pve-1 (active, watchdog active, Mon Nov 30 23:01:45 2026)                         
+HA local manager active on pve-2                               PASS   lrm pve-2 (active, watchdog active, Mon Nov 30 23:01:47 2026)                         
+HA local manager active on pve-3                               PASS   lrm pve-3 (active, watchdog active, Mon Nov 30 23:01:39 2026)                         
+k3s-1 (vm:101) is started on its home node pve-1               PASS   service vm:101 (pve-1, started)                                                       
+k3s-2 (vm:102) is started on its home node pve-2               PASS   service vm:102 (pve-2, started)                                                       
+k3s-3 (vm:103) is started on its home node pve-3               PASS   service vm:103 (pve-3, started)                                                       
+home-101 prefers pve-1 and allows every other node             PASS   nodes pve-1:2,pve-2:1,pve-3:1;resources vm:101;;                                      
+home-102 prefers pve-2 and allows every other node             PASS   nodes pve-1:1,pve-2:2,pve-3:1;resources vm:102;;;                                     
+home-103 prefers pve-3 and allows every other node             PASS   nodes pve-1:1,pve-2:1,pve-3:2;resources vm:103;;                                      
+Restarts are placed by memory and processor (static CRS)       PASS   crs: ha=static,ha-rebalance-on-start=1                                                
+k3s-1 keeps every disk on the shared storage                   PASS   on pve-1: ide2=shared, scsi0=shared                                                   
+k3s-2 keeps every disk on the shared storage                   PASS   on pve-2: ide2=shared, scsi0=shared                                                   
+k3s-3 keeps every disk on the shared storage                   PASS   on pve-3: ide2=shared, scsi0=shared                                                   
+This PC cannot reach iSCSI on storage-1, but can reach its SSH PASS   port 3260 reachable: False; port 22 reachable: True                                   
+Old Hyper-V machine k3s-1 is not running                       PASS   does not exist                                                                        
+Old Hyper-V machine k3s-2 is not running                       PASS   does not exist                                                                        
+Old Hyper-V machine k3s-3 is not running                       PASS   does not exist                                                                        
+
+
+

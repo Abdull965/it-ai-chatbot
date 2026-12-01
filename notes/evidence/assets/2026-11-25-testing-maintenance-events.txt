@@ -1,0 +1,25 @@
+﻿13:16:55  Baseline 15 s. service vm:102 (pve-2, started)
+13:17:10  ha-manager crm-command node-maintenance enable pve-2
+13:17:11  HA: service vm:102 (pve-2, started)
+13:17:25  HA: service vm:102 (pve-2, migrate)
+13:17:44  HA: service vm:102 (pve-1, starting)
+13:17:54  HA: service vm:102 (pve-1, started)
+13:17:54  Away from pve-2: True, after 44 s
+13:18:04    Test-ProxmoxCluster while away: exit=1
+13:18:04    HA local manager active on pve-2                               FAIL   lrm pve-2 (maintenance mode, watchdog active, Wed Nov 25 10:17:55 2026)               
+13:18:04    k3s-2 (vm:102) is started on its home node pve-2               FAIL   service vm:102 (pve-1, started)                                                       
+13:18:04    Saved to E:\Project\infra\tests\lib\..\..\..\notes\evidence\assets\proxmox-cluster-check-2026-11-25-131804.txt
+13:18:04  ha-manager crm-command node-maintenance disable pve-2
+13:18:05  HA: service vm:102 (pve-1, started)
+13:18:25  HA: service vm:102 (pve-1, migrate)
+13:18:45  HA: service vm:102 (pve-2, starting)
+13:18:55  HA: service vm:102 (pve-2, started)
+13:18:55  Back on pve-2: True, after 50 s
+
+Site    Requests Failed LongestOutage                                               MedianMillis
+----    -------- ------ -------------                                               ------------
+site         129    129 130 s (13:16:54 to 13:19:04), still down when the log ended             
+grafana      129      0 none                                                        27          
+
+
+

@@ -1,0 +1,13 @@
+﻿
+Check                                                   Result Detail                                                                                      
+-----                                                   ------ ------                                                                                      
+Three ready database copies, one per node               PASS   ready on: k3s-1, k3s-2, k3s-3                                                               
+Both followers attached and confirming changes          PASS   chatbot-db-2:quorum, chatbot-db-3:quorum                                                    
+Search by meaning returns the nearest item              PASS   nearest: near                                                                               
+Change visible on follower chatbot-db-2                 PASS   rows seen: 3                                                                                
+Change visible on follower chatbot-db-3                 PASS   rows seen: 3                                                                                
+A follower refuses changes                              PASS   ERROR:  cannot execute INSERT in a read-only transaction command terminated with exit code 1
+Application account exists without administrator rights PASS   superuser,login = false,true                                                                
+
+
+

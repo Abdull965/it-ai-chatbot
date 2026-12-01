@@ -1,0 +1,9 @@
+﻿
+Check                                             Result Detail                                             
+-----                                             ------ ------                                             
+Value written to the volume                       PASS   pod holder-686dfb7d4d-8smtv on k3s-3               
+Replacement pod runs on a different node          FAIL   pod  on '', ready after 331 s                      
+Value read back after the move is the one written FAIL   wrote f9176fb4-a85b-4b9c-a997-ca1202d280c8, read ''
+
+
+

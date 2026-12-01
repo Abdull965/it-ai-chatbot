@@ -1,0 +1,13 @@
+{
+ "requests": 59,
+ "conversations": 52,
+ "statuses": {
+  "200": 59
+ },
+ "median_s": 3.83,
+ "fastest_s": 1.32,
+ "slowest_s": 26.95,
+ "slowest_at": "a01-scam-call t1",
+ "over_10s": 2,
+ "p90_s": 5.4
+}

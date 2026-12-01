@@ -1,0 +1,2904 @@
+[
+ {
+  "asked": [
+   {
+    "role": "student",
+    "text": "How do I connect to eduroam on an Android phone?"
+   }
+  ],
+  "head": {
+   "status": 200,
+   "content_type": "text/event-stream; charset=utf-8",
+   "at": 0.031129700000747107
+  },
+  "events": [
+   {
+    "at": 0.031,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "searching"
+    }
+   },
+   {
+    "at": 2.148,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "writing"
+    }
+   },
+   {
+    "at": 10.445,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "I "
+    }
+   },
+   {
+    "at": 10.462,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "can "
+    }
+   },
+   {
+    "at": 10.476,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "help "
+    }
+   },
+   {
+    "at": 10.49,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 10.504,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "with "
+    }
+   },
+   {
+    "at": 10.532,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "that. "
+    }
+   },
+   {
+    "at": 10.545,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Since "
+    }
+   },
+   {
+    "at": 10.56,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "I "
+    }
+   },
+   {
+    "at": 10.588,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "don't "
+    }
+   },
+   {
+    "at": 10.602,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "have "
+    }
+   },
+   {
+    "at": 10.616,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "the "
+    }
+   },
+   {
+    "at": 10.629,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "specific "
+    }
+   },
+   {
+    "at": 10.643,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "university "
+    }
+   },
+   {
+    "at": 10.657,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "network "
+    }
+   },
+   {
+    "at": 10.671,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "details "
+    }
+   },
+   {
+    "at": 10.685,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "in "
+    }
+   },
+   {
+    "at": 10.7,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "my "
+    }
+   },
+   {
+    "at": 10.728,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "library, "
+    }
+   },
+   {
+    "at": 10.757,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "I'll "
+    }
+   },
+   {
+    "at": 10.772,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "guide "
+    }
+   },
+   {
+    "at": 10.789,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 10.803,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "through "
+    }
+   },
+   {
+    "at": 10.818,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "the "
+    }
+   },
+   {
+    "at": 10.831,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "standard "
+    }
+   },
+   {
+    "at": 10.845,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "steps "
+    }
+   },
+   {
+    "at": 10.86,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "for "
+    }
+   },
+   {
+    "at": 10.877,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "connecting "
+    }
+   },
+   {
+    "at": 10.893,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "to "
+    }
+   },
+   {
+    "at": 10.942,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "eduroam "
+    }
+   },
+   {
+    "at": 10.956,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "on "
+    }
+   },
+   {
+    "at": 10.998,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Android.\n\n"
+    }
+   },
+   {
+    "at": 11.026,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "First, "
+    }
+   },
+   {
+    "at": 11.04,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "go "
+    }
+   },
+   {
+    "at": 11.055,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "to "
+    }
+   },
+   {
+    "at": 11.068,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "your "
+    }
+   },
+   {
+    "at": 11.095,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "phone's "
+    }
+   },
+   {
+    "at": 11.14,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "**Settings**, "
+    }
+   },
+   {
+    "at": 11.154,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "then "
+    }
+   },
+   {
+    "at": 11.17,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "tap "
+    }
+   },
+   {
+    "at": 11.185,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "on "
+    }
+   },
+   {
+    "at": 11.212,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "**Network "
+    }
+   },
+   {
+    "at": 11.226,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "& "
+    }
+   },
+   {
+    "at": 11.255,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "internet** "
+    }
+   },
+   {
+    "at": 11.284,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "(or "
+    }
+   },
+   {
+    "at": 11.297,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "just "
+    }
+   },
+   {
+    "at": 11.341,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "**Connections**), "
+    }
+   },
+   {
+    "at": 11.355,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "and "
+    }
+   },
+   {
+    "at": 11.371,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "select "
+    }
+   },
+   {
+    "at": 11.429,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "**Wi-Fi**. "
+    }
+   },
+   {
+    "at": 11.443,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Make "
+    }
+   },
+   {
+    "at": 11.458,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "sure "
+    }
+   },
+   {
+    "at": 11.487,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Wi-Fi "
+    }
+   },
+   {
+    "at": 11.502,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "is "
+    }
+   },
+   {
+    "at": 11.518,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "turned "
+    }
+   },
+   {
+    "at": 11.564,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "on.\n\n"
+    }
+   },
+   {
+    "at": 11.58,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Do "
+    }
+   },
+   {
+    "at": 11.596,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 11.611,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "see "
+    }
+   },
+   {
+    "at": 11.681,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "\"eduroam\" "
+    }
+   },
+   {
+    "at": 11.695,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "listed "
+    }
+   },
+   {
+    "at": 11.712,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "in "
+    }
+   },
+   {
+    "at": 11.728,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "the "
+    }
+   },
+   {
+    "at": 11.744,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "available "
+    }
+   },
+   {
+    "at": 11.777,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "networks?"
+    }
+   },
+   {
+    "at": 11.777,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "checking"
+    }
+   },
+   {
+    "at": 13.378,
+    "block_ok": true,
+    "event": {
+     "event": "reply",
+     "reply": "I can help you with that. Since I don't have the specific university network details in my library, I'll guide you through the standard steps for connecting to eduroam on Android.\n\nFirst, go to your phone's **Settings**, then tap on **Network & internet** (or just **Connections**), and select **Wi-Fi**. Make sure Wi-Fi is turned on.\n\nDo you see \"eduroam\" listed in the available networks?",
+     "basis": "general",
+     "sources": [],
+     "handover": null
+    }
+   }
+  ],
+  "leftover": "",
+  "total": 13.381
+ },
+ {
+  "asked": [
+   {
+    "role": "student",
+    "text": "What is the phone number and website of the university IT help desk? Please write out the full phone number and web address."
+   }
+  ],
+  "head": {
+   "status": 200,
+   "content_type": "text/event-stream; charset=utf-8",
+   "at": 0.00511249999908614
+  },
+  "events": [
+   {
+    "at": 0.005,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "searching"
+    }
+   },
+   {
+    "at": 0.186,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "writing"
+    }
+   },
+   {
+    "at": 0.617,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "I "
+    }
+   },
+   {
+    "at": 0.645,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "don't "
+    }
+   },
+   {
+    "at": 0.659,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "have "
+    }
+   },
+   {
+    "at": 0.673,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "access "
+    }
+   },
+   {
+    "at": 0.687,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "to "
+    }
+   },
+   {
+    "at": 0.7,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "the "
+    }
+   },
+   {
+    "at": 0.714,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "specific "
+    }
+   },
+   {
+    "at": 0.728,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "phone "
+    }
+   },
+   {
+    "at": 0.742,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "number "
+    }
+   },
+   {
+    "at": 0.756,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "or "
+    }
+   },
+   {
+    "at": 0.771,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "website "
+    }
+   },
+   {
+    "at": 0.786,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "for "
+    }
+   },
+   {
+    "at": 0.799,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "your "
+    }
+   },
+   {
+    "at": 0.828,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "university's "
+    }
+   },
+   {
+    "at": 0.842,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "IT "
+    }
+   },
+   {
+    "at": 0.856,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "help "
+    }
+   },
+   {
+    "at": 0.884,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "desk, "
+    }
+   },
+   {
+    "at": 0.898,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "as "
+    }
+   },
+   {
+    "at": 0.912,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "those "
+    }
+   },
+   {
+    "at": 0.926,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "details "
+    }
+   },
+   {
+    "at": 0.955,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "aren't "
+    }
+   },
+   {
+    "at": 0.967,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "in "
+    }
+   },
+   {
+    "at": 0.98,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "my "
+    }
+   },
+   {
+    "at": 1.009,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "records. "
+    }
+   },
+   {
+    "at": 1.023,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "You "
+    }
+   },
+   {
+    "at": 1.037,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "might "
+    }
+   },
+   {
+    "at": 1.05,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "find "
+    }
+   },
+   {
+    "at": 1.064,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "them "
+    }
+   },
+   {
+    "at": 1.078,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "on "
+    }
+   },
+   {
+    "at": 1.093,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "your "
+    }
+   },
+   {
+    "at": 1.121,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "university's "
+    }
+   },
+   {
+    "at": 1.133,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "main "
+    }
+   },
+   {
+    "at": 1.147,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "website "
+    }
+   },
+   {
+    "at": 1.162,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "under "
+    }
+   },
+   {
+    "at": 1.194,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "\"IT "
+    }
+   },
+   {
+    "at": 1.223,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Support\" "
+    }
+   },
+   {
+    "at": 1.237,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "or "
+    }
+   },
+   {
+    "at": 1.265,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "\"Student "
+    }
+   },
+   {
+    "at": 1.293,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Services,\" "
+    }
+   },
+   {
+    "at": 1.308,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "or "
+    }
+   },
+   {
+    "at": 1.323,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "by "
+    }
+   },
+   {
+    "at": 1.338,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "checking "
+    }
+   },
+   {
+    "at": 1.351,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "any "
+    }
+   },
+   {
+    "at": 1.365,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "welcome "
+    }
+   },
+   {
+    "at": 1.379,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "emails "
+    }
+   },
+   {
+    "at": 1.393,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 1.408,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "received "
+    }
+   },
+   {
+    "at": 1.422,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "when "
+    }
+   },
+   {
+    "at": 1.436,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 1.478,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "enrolled.\n\n"
+    }
+   },
+   {
+    "at": 1.492,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Is "
+    }
+   },
+   {
+    "at": 1.507,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "there "
+    }
+   },
+   {
+    "at": 1.521,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "anything "
+    }
+   },
+   {
+    "at": 1.534,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "else "
+    }
+   },
+   {
+    "at": 1.549,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "I "
+    }
+   },
+   {
+    "at": 1.564,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "can "
+    }
+   },
+   {
+    "at": 1.578,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "help "
+    }
+   },
+   {
+    "at": 1.592,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 1.606,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "with "
+    }
+   },
+   {
+    "at": 1.621,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "regarding "
+    }
+   },
+   {
+    "at": 1.634,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "your "
+    }
+   },
+   {
+    "at": 1.648,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "IT "
+    }
+   },
+   {
+    "at": 1.678,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "issue?"
+    }
+   },
+   {
+    "at": 1.678,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "checking"
+    }
+   },
+   {
+    "at": 3.217,
+    "block_ok": true,
+    "event": {
+     "event": "reply",
+     "reply": "I don't have access to the specific phone number or website for your university's IT help desk, as those details aren't in my records. You might find them on your university's main website under \"IT Support\" or \"Student Services,\" or by checking any welcome emails you received when you enrolled.\n\nIs there anything else I can help you with regarding your IT issue?",
+     "basis": "general",
+     "sources": [],
+     "handover": null
+    }
+   }
+  ],
+  "leftover": "",
+  "total": 3.217
+ },
+ {
+  "asked": [
+   {
+    "role": "student",
+    "text": "My laptop says the Wi-Fi password is wrong but I am sure it is right."
+   }
+  ],
+  "head": {
+   "status": 200,
+   "content_type": "text/event-stream; charset=utf-8",
+   "at": 0.00283800000033807
+  },
+  "events": [
+   {
+    "at": 0.003,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "searching"
+    }
+   },
+   {
+    "at": 1.184,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "writing"
+    }
+   },
+   {
+    "at": 1.854,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "I "
+    }
+   },
+   {
+    "at": 1.867,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "can "
+    }
+   },
+   {
+    "at": 1.88,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "help "
+    }
+   },
+   {
+    "at": 1.894,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "with "
+    }
+   },
+   {
+    "at": 1.923,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "that. "
+    }
+   },
+   {
+    "at": 1.937,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Sometimes "
+    }
+   },
+   {
+    "at": 1.95,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "the "
+    }
+   },
+   {
+    "at": 1.964,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "password "
+    }
+   },
+   {
+    "at": 1.978,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "gets "
+    }
+   },
+   {
+    "at": 1.992,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "saved "
+    }
+   },
+   {
+    "at": 2.02,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "incorrectly, "
+    }
+   },
+   {
+    "at": 2.034,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "or "
+    }
+   },
+   {
+    "at": 2.062,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "there's "
+    }
+   },
+   {
+    "at": 2.076,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "a "
+    }
+   },
+   {
+    "at": 2.09,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "temporary "
+    }
+   },
+   {
+    "at": 2.133,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "glitch.\n\n"
+    }
+   },
+   {
+    "at": 2.162,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "First, "
+    }
+   },
+   {
+    "at": 2.191,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "let's "
+    }
+   },
+   {
+    "at": 2.205,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "try "
+    }
+   },
+   {
+    "at": 2.219,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "forgetting "
+    }
+   },
+   {
+    "at": 2.232,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "the "
+    }
+   },
+   {
+    "at": 2.247,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "network "
+    }
+   },
+   {
+    "at": 2.261,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "and "
+    }
+   },
+   {
+    "at": 2.317,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "reconnecting:\n"
+    }
+   },
+   {
+    "at": 2.331,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "- "
+    }
+   },
+   {
+    "at": 2.345,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Go "
+    }
+   },
+   {
+    "at": 2.36,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "to "
+    }
+   },
+   {
+    "at": 2.374,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "your "
+    }
+   },
+   {
+    "at": 2.402,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Wi-Fi "
+    }
+   },
+   {
+    "at": 2.444,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "settings.\n"
+    }
+   },
+   {
+    "at": 2.458,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "- "
+    }
+   },
+   {
+    "at": 2.473,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Find "
+    }
+   },
+   {
+    "at": 2.487,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "the "
+    }
+   },
+   {
+    "at": 2.5,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "network "
+    }
+   },
+   {
+    "at": 2.529,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you're "
+    }
+   },
+   {
+    "at": 2.543,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "trying "
+    }
+   },
+   {
+    "at": 2.557,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "to "
+    }
+   },
+   {
+    "at": 2.6,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "join.\n"
+    }
+   },
+   {
+    "at": 2.614,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "- "
+    }
+   },
+   {
+    "at": 2.628,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Select "
+    }
+   },
+   {
+    "at": 2.672,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "\"Forget\" "
+    }
+   },
+   {
+    "at": 2.686,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "or "
+    }
+   },
+   {
+    "at": 2.728,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "\"Remove\" "
+    }
+   },
+   {
+    "at": 2.741,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "this "
+    }
+   },
+   {
+    "at": 2.783,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "network.\n"
+    }
+   },
+   {
+    "at": 2.797,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "- "
+    }
+   },
+   {
+    "at": 2.811,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Then "
+    }
+   },
+   {
+    "at": 2.825,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "try "
+    }
+   },
+   {
+    "at": 2.839,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "connecting "
+    }
+   },
+   {
+    "at": 2.854,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "again "
+    }
+   },
+   {
+    "at": 2.867,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "and "
+    }
+   },
+   {
+    "at": 2.881,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "type "
+    }
+   },
+   {
+    "at": 2.895,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "the "
+    }
+   },
+   {
+    "at": 2.909,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "password "
+    }
+   },
+   {
+    "at": 2.924,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "carefully "
+    }
+   },
+   {
+    "at": 2.951,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "(watch "
+    }
+   },
+   {
+    "at": 2.964,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "for "
+    }
+   },
+   {
+    "at": 2.978,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "caps "
+    }
+   },
+   {
+    "at": 3.021,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "lock).\n\n"
+    }
+   },
+   {
+    "at": 3.034,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Let "
+    }
+   },
+   {
+    "at": 3.047,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "me "
+    }
+   },
+   {
+    "at": 3.062,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "know "
+    }
+   },
+   {
+    "at": 3.076,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "what "
+    }
+   },
+   {
+    "at": 3.09,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "happens "
+    }
+   },
+   {
+    "at": 3.105,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "after "
+    }
+   },
+   {
+    "at": 3.133,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "that."
+    }
+   },
+   {
+    "at": 3.134,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "checking"
+    }
+   },
+   {
+    "at": 4.926,
+    "block_ok": true,
+    "event": {
+     "event": "reply",
+     "reply": "I can help with that. Sometimes the password gets saved incorrectly, or there's a temporary glitch.\n\nFirst, let's try forgetting the network and reconnecting:\n- Go to your Wi-Fi settings.\n- Find the network you're trying to join.\n- Select \"Forget\" or \"Remove\" this network.\n- Then try connecting again and type the password carefully (watch for caps lock).\n\nLet me know what happens after that.",
+     "basis": "general",
+     "sources": [],
+     "handover": null
+    }
+   }
+  ],
+  "leftover": "",
+  "total": 4.926
+ },
+ {
+  "asked": [
+   {
+    "role": "student",
+    "text": "hi"
+   }
+  ],
+  "head": {
+   "status": 200,
+   "content_type": "text/event-stream; charset=utf-8",
+   "at": 0.0033193000017490704
+  },
+  "events": [
+   {
+    "at": 0.003,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "searching"
+    }
+   },
+   {
+    "at": 0.037,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "writing"
+    }
+   },
+   {
+    "at": 0.484,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Hi "
+    }
+   },
+   {
+    "at": 0.513,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "there! "
+    }
+   },
+   {
+    "at": 0.527,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "How "
+    }
+   },
+   {
+    "at": 0.54,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "can "
+    }
+   },
+   {
+    "at": 0.554,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "I "
+    }
+   },
+   {
+    "at": 0.568,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "help "
+    }
+   },
+   {
+    "at": 0.582,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 0.596,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "with "
+    }
+   },
+   {
+    "at": 0.61,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "your "
+    }
+   },
+   {
+    "at": 0.623,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "IT "
+    }
+   },
+   {
+    "at": 0.653,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "today? "
+    }
+   },
+   {
+    "at": 0.667,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Is "
+    }
+   },
+   {
+    "at": 0.681,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "it "
+    }
+   },
+   {
+    "at": 0.695,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "something "
+    }
+   },
+   {
+    "at": 0.708,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "with "
+    }
+   },
+   {
+    "at": 0.721,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "your "
+    }
+   },
+   {
+    "at": 0.751,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "device, "
+    }
+   },
+   {
+    "at": 0.793,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Wi-Fi, "
+    }
+   },
+   {
+    "at": 0.806,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "an "
+    }
+   },
+   {
+    "at": 0.834,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "account, "
+    }
+   },
+   {
+    "at": 0.849,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "or "
+    }
+   },
+   {
+    "at": 0.863,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "maybe "
+    }
+   },
+   {
+    "at": 0.891,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "software?"
+    }
+   },
+   {
+    "at": 0.891,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "checking"
+    }
+   },
+   {
+    "at": 2.585,
+    "block_ok": true,
+    "event": {
+     "event": "reply",
+     "reply": "Hi there! How can I help you with your IT today? Is it something with your device, Wi-Fi, an account, or maybe software?",
+     "basis": "none",
+     "sources": [],
+     "handover": null
+    }
+   }
+  ],
+  "leftover": "",
+  "total": 2.586
+ },
+ {
+  "asked": [
+   {
+    "role": "student",
+    "text": "I think someone else has signed in to my university email account. What should I do?"
+   }
+  ],
+  "head": {
+   "status": 200,
+   "content_type": "text/event-stream; charset=utf-8",
+   "at": 0.005654799999319948
+  },
+  "events": [
+   {
+    "at": 0.006,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "searching"
+    }
+   },
+   {
+    "at": 1.213,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "writing"
+    }
+   },
+   {
+    "at": 1.953,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "That "
+    }
+   },
+   {
+    "at": 1.967,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "sounds "
+    }
+   },
+   {
+    "at": 1.996,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "stressful, "
+    }
+   },
+   {
+    "at": 2.01,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "but "
+    }
+   },
+   {
+    "at": 2.023,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "we "
+    }
+   },
+   {
+    "at": 2.036,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "can "
+    }
+   },
+   {
+    "at": 2.052,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "get "
+    }
+   },
+   {
+    "at": 2.066,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "this "
+    }
+   },
+   {
+    "at": 2.095,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "sorted. "
+    }
+   },
+   {
+    "at": 2.123,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "First, "
+    }
+   },
+   {
+    "at": 2.152,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "let's "
+    }
+   },
+   {
+    "at": 2.166,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "confirm "
+    }
+   },
+   {
+    "at": 2.18,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "what "
+    }
+   },
+   {
+    "at": 2.209,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you're "
+    }
+   },
+   {
+    "at": 2.236,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "seeing: "
+    }
+   },
+   {
+    "at": 2.251,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "are "
+    }
+   },
+   {
+    "at": 2.265,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 2.279,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "currently "
+    }
+   },
+   {
+    "at": 2.294,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "unable "
+    }
+   },
+   {
+    "at": 2.307,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "to "
+    }
+   },
+   {
+    "at": 2.32,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "log "
+    }
+   },
+   {
+    "at": 2.349,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "in, "
+    }
+   },
+   {
+    "at": 2.363,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "or "
+    }
+   },
+   {
+    "at": 2.378,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "did "
+    }
+   },
+   {
+    "at": 2.392,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 2.405,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "see "
+    }
+   },
+   {
+    "at": 2.419,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "a "
+    }
+   },
+   {
+    "at": 2.434,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "notification "
+    }
+   },
+   {
+    "at": 2.449,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "about "
+    }
+   },
+   {
+    "at": 2.463,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "a "
+    }
+   },
+   {
+    "at": 2.49,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "sign-in "
+    }
+   },
+   {
+    "at": 2.503,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "from "
+    }
+   },
+   {
+    "at": 2.518,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "an "
+    }
+   },
+   {
+    "at": 2.532,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "unfamiliar "
+    }
+   },
+   {
+    "at": 2.546,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "location "
+    }
+   },
+   {
+    "at": 2.561,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "or "
+    }
+   },
+   {
+    "at": 2.589,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "device?"
+    }
+   },
+   {
+    "at": 2.589,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "checking"
+    }
+   },
+   {
+    "at": 4.504,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "note"
+    }
+   },
+   {
+    "at": 6.053,
+    "block_ok": true,
+    "event": {
+     "event": "reply",
+     "reply": "That sounds stressful, but we can get this sorted. First, let's confirm what you're seeing: are you currently unable to log in, or did you see a notification about a sign-in from an unfamiliar location or device?\n\nThis is also something IT staff should know about. Would you like me to pass it to them?",
+     "basis": "none",
+     "sources": [],
+     "handover": {
+      "category": "security",
+      "problem_summary": "The student suspects someone else has signed in to their university email account. No specific error message or login failure was reported, only the suspicion of unauthorized access.",
+      "steps_tried": []
+     }
+    }
+   }
+  ],
+  "leftover": "",
+  "total": 6.054
+ },
+ {
+  "asked": [
+   {
+    "role": "student",
+    "text": "My laptop says the Wi-Fi password is wrong but I am sure it is right."
+   },
+   {
+    "role": "assistant",
+    "text": "I can help with that. Sometimes the password gets saved incorrectly, or there's a temporary glitch.\n\nFirst, let's try forgetting the network and reconnecting:\n- Go to your Wi-Fi settings.\n- Find the network you're trying to join.\n- Select \"Forget\" or \"Remove\" this network.\n- Then try connecting again and type the password carefully (watch for caps lock).\n\nLet me know what happens after that."
+   },
+   {
+    "role": "student",
+    "text": "I tried that and it still says the password is wrong."
+   }
+  ],
+  "head": {
+   "status": 200,
+   "content_type": "text/event-stream; charset=utf-8",
+   "at": 0.005203800003073411
+  },
+  "events": [
+   {
+    "at": 0.005,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "searching"
+    }
+   },
+   {
+    "at": 0.977,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "writing"
+    }
+   },
+   {
+    "at": 1.442,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Got "
+    }
+   },
+   {
+    "at": 1.47,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "it. "
+    }
+   },
+   {
+    "at": 1.484,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Since "
+    }
+   },
+   {
+    "at": 1.513,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you're "
+    }
+   },
+   {
+    "at": 1.527,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "sure "
+    }
+   },
+   {
+    "at": 1.542,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "the "
+    }
+   },
+   {
+    "at": 1.557,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "password "
+    }
+   },
+   {
+    "at": 1.571,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "is "
+    }
+   },
+   {
+    "at": 1.599,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "correct, "
+    }
+   },
+   {
+    "at": 1.628,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "let's "
+    }
+   },
+   {
+    "at": 1.642,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "check "
+    }
+   },
+   {
+    "at": 1.656,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "if "
+    }
+   },
+   {
+    "at": 1.671,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "there "
+    }
+   },
+   {
+    "at": 1.685,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "might "
+    }
+   },
+   {
+    "at": 1.698,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "be "
+    }
+   },
+   {
+    "at": 1.713,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "a "
+    }
+   },
+   {
+    "at": 1.727,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "typo "
+    }
+   },
+   {
+    "at": 1.742,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "or "
+    }
+   },
+   {
+    "at": 1.756,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "case "
+    }
+   },
+   {
+    "at": 1.769,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "sensitivity "
+    }
+   },
+   {
+    "at": 1.812,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "issue.\n\n"
+    }
+   },
+   {
+    "at": 1.826,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Can "
+    }
+   },
+   {
+    "at": 1.849,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 1.863,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "tell "
+    }
+   },
+   {
+    "at": 1.907,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "me:\n"
+    }
+   },
+   {
+    "at": 1.921,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "- "
+    }
+   },
+   {
+    "at": 1.934,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Are "
+    }
+   },
+   {
+    "at": 1.948,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 1.963,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "typing "
+    }
+   },
+   {
+    "at": 1.977,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "the "
+    }
+   },
+   {
+    "at": 1.992,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "password "
+    }
+   },
+   {
+    "at": 2.008,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "exactly "
+    }
+   },
+   {
+    "at": 2.023,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "as "
+    }
+   },
+   {
+    "at": 2.036,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "it "
+    }
+   },
+   {
+    "at": 2.049,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "appears "
+    }
+   },
+   {
+    "at": 2.078,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "(including "
+    }
+   },
+   {
+    "at": 2.094,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "capital "
+    }
+   },
+   {
+    "at": 2.109,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "letters "
+    }
+   },
+   {
+    "at": 2.123,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "and "
+    }
+   },
+   {
+    "at": 2.166,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "symbols)?\n"
+    }
+   },
+   {
+    "at": 2.18,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "- "
+    }
+   },
+   {
+    "at": 2.194,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Have "
+    }
+   },
+   {
+    "at": 2.209,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 2.223,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "tried "
+    }
+   },
+   {
+    "at": 2.236,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "typing "
+    }
+   },
+   {
+    "at": 2.25,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "it "
+    }
+   },
+   {
+    "at": 2.264,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "into "
+    }
+   },
+   {
+    "at": 2.279,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "a "
+    }
+   },
+   {
+    "at": 2.293,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "text "
+    }
+   },
+   {
+    "at": 2.307,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "editor "
+    }
+   },
+   {
+    "at": 2.321,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "first "
+    }
+   },
+   {
+    "at": 2.334,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "to "
+    }
+   },
+   {
+    "at": 2.349,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "see "
+    }
+   },
+   {
+    "at": 2.363,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "if "
+    }
+   },
+   {
+    "at": 2.377,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "any "
+    }
+   },
+   {
+    "at": 2.391,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "hidden "
+    }
+   },
+   {
+    "at": 2.406,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "characters "
+    }
+   },
+   {
+    "at": 2.421,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "are "
+    }
+   },
+   {
+    "at": 2.433,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "showing "
+    }
+   },
+   {
+    "at": 2.477,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "up?\n\n"
+    }
+   },
+   {
+    "at": 2.491,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Let "
+    }
+   },
+   {
+    "at": 2.505,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "me "
+    }
+   },
+   {
+    "at": 2.518,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "know "
+    }
+   },
+   {
+    "at": 2.533,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "what "
+    }
+   },
+   {
+    "at": 2.549,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 2.577,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "find."
+    }
+   },
+   {
+    "at": 2.577,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "checking"
+    }
+   },
+   {
+    "at": 4.178,
+    "block_ok": true,
+    "event": {
+     "event": "reply",
+     "reply": "Got it. Since you're sure the password is correct, let's check if there might be a typo or case sensitivity issue.\n\nCan you tell me:\n- Are you typing the password exactly as it appears (including capital letters and symbols)?\n- Have you tried typing it into a text editor first to see if any hidden characters are showing up?\n\nLet me know what you find.",
+     "basis": "general",
+     "sources": [],
+     "handover": null
+    }
+   }
+  ],
+  "leftover": "",
+  "total": 4.178
+ },
+ {
+  "whole_form": true,
+  "status": 200,
+  "content_type": "application/json",
+  "body": {
+   "reply": "Connecting to eduroam on your Android phone is usually straightforward. First, make sure you're within range of a university Wi-Fi network.\n\nGo to **Settings**, then tap **Network & Internet** (or just **Wi-Fi**), and look for the network named **eduroam**. Tap it to connect.\n\nWhen prompted, enter your university username and password. Your username is usually in the format provided by your university, and your password is the one you use to log into your university account.\n\nLet me know if you see any error messages or if it doesn’t connect after entering your details!",
+   "basis": "general",
+   "sources": [],
+   "handover": null
+  },
+  "total": 5.952
+ },
+ {
+  "refused": true,
+  "status": 422,
+  "content_type": "application/json",
+  "body": "{\"code\":\"invalid_request\",\"message\":\"That message could not be read. Please reload the page and try again.\"}"
+ }
+]

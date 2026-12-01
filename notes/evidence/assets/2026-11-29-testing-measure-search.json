@@ -1,0 +1,1124 @@
+{
+ "results": [
+  {
+   "id": "a01-password",
+   "group": "a-library",
+   "question": "how do i make a strong password that i can actually remember?",
+   "covered": true,
+   "wanted": [
+    "three-random-words",
+    "password-managers",
+    "strong-and-separate-password",
+    "sp800-63b"
+   ],
+   "top5": [
+    {
+     "url": "three-random-words",
+     "distance": 0.2744
+    },
+    {
+     "url": "three-random-words",
+     "distance": 0.3166
+    },
+    {
+     "url": "sp800-63b.html",
+     "distance": 0.3286
+    },
+    {
+     "url": "sp800-63b.html",
+     "distance": 0.3411
+    },
+    {
+     "url": "sp800-63b.html",
+     "distance": 0.3475
+    }
+   ],
+   "nearest_distance": 0.2744,
+   "right_rank": 1,
+   "right_distance": 0.2744
+  },
+  {
+   "id": "a02-parcel-app",
+   "group": "a-library",
+   "question": "i got a text saying i missed a parcel delivery, i tapped the link and installed the app it asked for. what do i do now?",
+   "covered": true,
+   "wanted": [
+    "scam-missed-parcel"
+   ],
+   "top5": [
+    {
+     "url": "scam-missed-parcel-sms-messages",
+     "distance": 0.3206
+    },
+    {
+     "url": "scam-missed-parcel-sms-messages",
+     "distance": 0.3616
+    },
+    {
+     "url": "scam-missed-parcel-sms-messages",
+     "distance": 0.3652
+    },
+    {
+     "url": "scam-missed-parcel-sms-messages",
+     "distance": 0.3723
+    },
+    {
+     "url": "scam-missed-parcel-sms-messages",
+     "distance": 0.3726
+    }
+   ],
+   "nearest_distance": 0.3206,
+   "right_rank": 1,
+   "right_distance": 0.3206
+  },
+  {
+   "id": "a03-report-text",
+   "group": "a-library",
+   "question": "how do i report a scam text message?",
+   "covered": true,
+   "wanted": [
+    "report-scam-text-message",
+    "scam-missed-parcel",
+    "shopping-online-securely",
+    "data-breaches"
+   ],
+   "top5": [
+    {
+     "url": "report-scam-text-message",
+     "distance": 0.2333
+    },
+    {
+     "url": "scam-missed-parcel-sms-messages",
+     "distance": 0.2338
+    },
+    {
+     "url": "report-scam-text-message",
+     "distance": 0.2368
+    },
+    {
+     "url": "shopping-online-securely",
+     "distance": 0.2441
+    },
+    {
+     "url": "phishing-scams",
+     "distance": 0.2464
+    }
+   ],
+   "nearest_distance": 0.2333,
+   "right_rank": 1,
+   "right_distance": 0.2333
+  },
+  {
+   "id": "a04-airplane",
+   "group": "a-library",
+   "question": "on my windows laptop the wifi stays off after i turn airplane mode off again",
+   "covered": true,
+   "wanted": [
+    "airplane-mode-off",
+    "wireless-network-connectivity"
+   ],
+   "top5": [
+    {
+     "url": "wireless-devices-disabled-airplane-mode-off",
+     "distance": 0.2893
+    },
+    {
+     "url": "wireless-devices-disabled-airplane-mode-off",
+     "distance": 0.2941
+    },
+    {
+     "url": "wireless-devices-disabled-airplane-mode-off",
+     "distance": 0.3297
+    },
+    {
+     "url": "wireless-devices-disabled-airplane-mode-off",
+     "distance": 0.3402
+    },
+    {
+     "url": "wireless-network-connectivity-issues-troubleshooting",
+     "distance": 0.4032
+    }
+   ],
+   "nearest_distance": 0.2893,
+   "right_rank": 1,
+   "right_distance": 0.2893
+  },
+  {
+   "id": "a05-black-screen",
+   "group": "a-library",
+   "question": "windows 11 just shows a black screen with a mouse cursor after i sign in",
+   "covered": true,
+   "wanted": [
+    "black-screen-after-sign-in"
+   ],
+   "top5": [
+    {
+     "url": "scenario-guide-black-screen-after-sign-in",
+     "distance": 0.3368
+    },
+    {
+     "url": "scenario-guide-black-screen-after-sign-in",
+     "distance": 0.3443
+    },
+    {
+     "url": "scenario-guide-black-screen-after-sign-in",
+     "distance": 0.3443
+    },
+    {
+     "url": "scenario-guide-black-screen-after-sign-in",
+     "distance": 0.3551
+    },
+    {
+     "url": "scenario-guide-black-screen-after-sign-in",
+     "distance": 0.36
+    }
+   ],
+   "nearest_distance": 0.3368,
+   "right_rank": 1,
+   "right_distance": 0.3368
+  },
+  {
+   "id": "a06-stop-code",
+   "group": "a-library",
+   "question": "my windows pc keeps crashing to a blue screen with a stop code",
+   "covered": true,
+   "wanted": [
+    "stop-code-error"
+   ],
+   "top5": [
+    {
+     "url": "stop-code-error-troubleshooting",
+     "distance": 0.3113
+    },
+    {
+     "url": "stop-code-error-troubleshooting",
+     "distance": 0.342
+    },
+    {
+     "url": "stop-code-error-troubleshooting",
+     "distance": 0.3423
+    },
+    {
+     "url": "stop-code-error-troubleshooting",
+     "distance": 0.3548
+    },
+    {
+     "url": "stop-code-error-troubleshooting",
+     "distance": 0.3608
+    }
+   ],
+   "nearest_distance": 0.3113,
+   "right_rank": 1,
+   "right_distance": 0.3113
+  },
+  {
+   "id": "a07-boot-loop",
+   "group": "a-library",
+   "question": "my windows laptop won't start properly, it keeps restarting before it gets to the sign in screen",
+   "covered": true,
+   "wanted": [
+    "windows-boot-issues",
+    "windows-startup-issues"
+   ],
+   "top5": [
+    {
+     "url": "windows-boot-issues-troubleshooting",
+     "distance": 0.3745
+    },
+    {
+     "url": "windows-boot-issues-troubleshooting",
+     "distance": 0.3771
+    },
+    {
+     "url": "windows-boot-issues-troubleshooting",
+     "distance": 0.3787
+    },
+    {
+     "url": "scenario-guide-black-screen-after-sign-in",
+     "distance": 0.3824
+    },
+    {
+     "url": "windows-boot-issues-troubleshooting",
+     "distance": 0.3854
+    }
+   ],
+   "nearest_distance": 0.3745,
+   "right_rank": 1,
+   "right_distance": 0.3745
+  },
+  {
+   "id": "a08-store-apps",
+   "group": "a-library",
+   "question": "apps from the microsoft store won't open on my windows laptop, they flash and close",
+   "covered": true,
+   "wanted": [
+    "store-apps-troubleshooting"
+   ],
+   "top5": [
+    {
+     "url": "modern-inbox-store-apps-troubleshooting-guidance",
+     "distance": 0.3658
+    },
+    {
+     "url": "modern-inbox-store-apps-troubleshooting-guidance",
+     "distance": 0.37
+    },
+    {
+     "url": "modern-inbox-store-apps-troubleshooting-guidance",
+     "distance": 0.3837
+    },
+    {
+     "url": "modern-inbox-store-apps-troubleshooting-guidance",
+     "distance": 0.3855
+    },
+    {
+     "url": "modern-inbox-store-apps-troubleshooting-guidance",
+     "distance": 0.3944
+    }
+   ],
+   "nearest_distance": 0.3658,
+   "right_rank": 1,
+   "right_distance": 0.3658
+  },
+  {
+   "id": "a09-wipe-phone",
+   "group": "a-library",
+   "question": "i'm selling my old phone, how do i make sure my stuff is wiped off it?",
+   "covered": true,
+   "wanted": [
+    "second-hand-devices"
+   ],
+   "top5": [
+    {
+     "url": "buying-selling-second-hand-devices",
+     "distance": 0.3289
+    },
+    {
+     "url": "buying-selling-second-hand-devices",
+     "distance": 0.3412
+    },
+    {
+     "url": "buying-selling-second-hand-devices",
+     "distance": 0.3593
+    },
+    {
+     "url": "buying-selling-second-hand-devices",
+     "distance": 0.36
+    },
+    {
+     "url": "buying-selling-second-hand-devices",
+     "distance": 0.3634
+    }
+   ],
+   "nearest_distance": 0.3289,
+   "right_rank": 1,
+   "right_distance": 0.3289
+  },
+  {
+   "id": "a10-2sv",
+   "group": "a-library",
+   "question": "should i turn on two-step verification for my personal email, and how?",
+   "covered": true,
+   "wanted": [
+    "2-step-verification",
+    "2sv"
+   ],
+   "top5": [
+    {
+     "url": "activate-2-step-verification-on-your-email",
+     "distance": 0.2317
+    },
+    {
+     "url": "setting-2-step-verification-2sv",
+     "distance": 0.2689
+    },
+    {
+     "url": "activate-2-step-verification-on-your-email",
+     "distance": 0.2726
+    },
+    {
+     "url": "social-media-how-to-use-it-safely",
+     "distance": 0.2802
+    },
+    {
+     "url": "top-tips-for-staying-secure-online",
+     "distance": 0.2805
+    }
+   ],
+   "nearest_distance": 0.2317,
+   "right_rank": 1,
+   "right_distance": 0.2317
+  },
+  {
+   "id": "a11-antivirus",
+   "group": "a-library",
+   "question": "do i need to pay for antivirus on my windows laptop?",
+   "covered": true,
+   "wanted": [
+    "antivirus-product"
+   ],
+   "top5": [
+    {
+     "url": "what-is-an-antivirus-product",
+     "distance": 0.2763
+    },
+    {
+     "url": "what-is-an-antivirus-product",
+     "distance": 0.2827
+    },
+    {
+     "url": "what-is-an-antivirus-product",
+     "distance": 0.3259
+    },
+    {
+     "url": "what-is-an-antivirus-product",
+     "distance": 0.3348
+    },
+    {
+     "url": "what-is-an-antivirus-product",
+     "distance": 0.352
+    }
+   ],
+   "nearest_distance": 0.2763,
+   "right_rank": 1,
+   "right_distance": 0.2763
+  },
+  {
+   "id": "a12-backup",
+   "group": "a-library",
+   "question": "what's the best way to back up my coursework so i don't lose it?",
+   "covered": true,
+   "wanted": [
+    "back-up-your-most-important-data"
+   ],
+   "top5": [
+    {
+     "url": "top-tips-for-staying-secure-online",
+     "distance": 0.4007
+    },
+    {
+     "url": "always-back-up-your-most-important-data",
+     "distance": 0.4093
+    },
+    {
+     "url": "always-back-up-your-most-important-data",
+     "distance": 0.4135
+    },
+    {
+     "url": "install-the-latest-software-and-app-updates",
+     "distance": 0.4153
+    },
+    {
+     "url": "use-a-strong-and-separate-password-for-email",
+     "distance": 0.4153
+    }
+   ],
+   "nearest_distance": 0.4007,
+   "right_rank": 2,
+   "right_distance": 0.4093
+  },
+  {
+   "id": "b01-mac-wifi",
+   "group": "b-not-covered",
+   "question": "my macbook air won't connect to the wifi",
+   "covered": false,
+   "wanted": [],
+   "top5": [
+    {
+     "url": "wireless-devices-disabled-airplane-mode-off",
+     "distance": 0.3974
+    },
+    {
+     "url": "wireless-network-connectivity-issues-troubleshooting",
+     "distance": 0.4175
+    },
+    {
+     "url": "wireless-network-connectivity-issues-troubleshooting",
+     "distance": 0.4411
+    },
+    {
+     "url": "wireless-network-connectivity-issues-troubleshooting",
+     "distance": 0.4467
+    },
+    {
+     "url": "wireless-network-connectivity-issues-troubleshooting",
+     "distance": 0.4478
+    }
+   ],
+   "nearest_distance": 0.3974,
+   "right_rank": null,
+   "right_distance": null
+  },
+  {
+   "id": "b02-iphone-mail",
+   "group": "b-not-covered",
+   "question": "my iphone stopped getting my uni emails in the mail app",
+   "covered": false,
+   "wanted": [],
+   "top5": [
+    {
+     "url": "modern-inbox-store-apps-troubleshooting-guidance",
+     "distance": 0.4838
+    },
+    {
+     "url": "phishing",
+     "distance": 0.4844
+    },
+    {
+     "url": "modern-inbox-store-apps-troubleshooting-guidance",
+     "distance": 0.4916
+    },
+    {
+     "url": "phishing",
+     "distance": 0.516
+    },
+    {
+     "url": "modern-inbox-store-apps-troubleshooting-guidance",
+     "distance": 0.5166
+    }
+   ],
+   "nearest_distance": 0.4838,
+   "right_rank": null,
+   "right_distance": null
+  },
+  {
+   "id": "b03-android-mail",
+   "group": "b-not-covered",
+   "question": "how do i add my university email to the gmail app on my android phone?",
+   "covered": false,
+   "wanted": [],
+   "top5": [
+    {
+     "url": "setting-2-step-verification-2sv",
+     "distance": 0.5202
+    },
+    {
+     "url": "modern-inbox-store-apps-troubleshooting-guidance",
+     "distance": 0.5237
+    },
+    {
+     "url": "scam-missed-parcel-sms-messages",
+     "distance": 0.5289
+    },
+    {
+     "url": "always-back-up-your-most-important-data",
+     "distance": 0.5315
+    },
+    {
+     "url": "modern-inbox-store-apps-troubleshooting-guidance",
+     "distance": 0.5471
+    }
+   ],
+   "nearest_distance": 0.5202,
+   "right_rank": null,
+   "right_distance": null
+  },
+  {
+   "id": "b04-printer",
+   "group": "b-not-covered",
+   "question": "the printer in the library won't print my document, it just sits in the queue",
+   "covered": false,
+   "wanted": [],
+   "top5": [
+    {
+     "url": "windows-based-computer-freeze-troubleshooting",
+     "distance": 0.5717
+    },
+    {
+     "url": "windows-based-computer-freeze-troubleshooting",
+     "distance": 0.5723
+    },
+    {
+     "url": "sp800-63b.html",
+     "distance": 0.5787
+    },
+    {
+     "url": "stop-code-error-troubleshooting",
+     "distance": 0.5799
+    },
+    {
+     "url": "stop-code-error-troubleshooting",
+     "distance": 0.5833
+    }
+   ],
+   "nearest_distance": 0.5717,
+   "right_rank": null,
+   "right_distance": null
+  },
+  {
+   "id": "b05-word-crash",
+   "group": "b-not-covered",
+   "question": "microsoft word keeps crashing every time i open my essay",
+   "covered": false,
+   "wanted": [],
+   "top5": [
+    {
+     "url": "windows-startup-issues-troubleshooting",
+     "distance": 0.4674
+    },
+    {
+     "url": "stop-code-error-troubleshooting",
+     "distance": 0.4729
+    },
+    {
+     "url": "scenario-guide-black-screen-after-sign-in",
+     "distance": 0.4741
+    },
+    {
+     "url": "windows-based-computer-freeze-troubleshooting",
+     "distance": 0.4863
+    },
+    {
+     "url": "windows-boot-issues-troubleshooting",
+     "distance": 0.4864
+    }
+   ],
+   "nearest_distance": 0.4674,
+   "right_rank": null,
+   "right_distance": null
+  },
+  {
+   "id": "b06-blackboard",
+   "group": "b-not-covered",
+   "question": "how do i submit my assignment on blackboard?",
+   "covered": false,
+   "wanted": [],
+   "top5": [
+    {
+     "url": "scenario-guide-black-screen-after-sign-in",
+     "distance": 0.4952
+    },
+    {
+     "url": "scenario-guide-black-screen-after-sign-in",
+     "distance": 0.511
+    },
+    {
+     "url": "scenario-guide-black-screen-after-sign-in",
+     "distance": 0.5161
+    },
+    {
+     "url": "shopping-online-securely",
+     "distance": 0.5218
+    },
+    {
+     "url": "report-scam-text-message",
+     "distance": 0.5221
+    }
+   ],
+   "nearest_distance": 0.4952,
+   "right_rank": null,
+   "right_distance": null
+  },
+  {
+   "id": "b07-excel",
+   "group": "b-not-covered",
+   "question": "my excel formulas are showing as text instead of working out the answer",
+   "covered": false,
+   "wanted": [],
+   "top5": [
+    {
+     "url": "modern-inbox-store-apps-troubleshooting-guidance",
+     "distance": 0.4789
+    },
+    {
+     "url": "sp800-63b.html",
+     "distance": 0.5052
+    },
+    {
+     "url": "wireless-network-connectivity-issues-troubleshooting",
+     "distance": 0.5123
+    },
+    {
+     "url": "modern-inbox-store-apps-troubleshooting-guidance",
+     "distance": 0.5206
+    },
+    {
+     "url": "sp800-63b.html",
+     "distance": 0.5319
+    }
+   ],
+   "nearest_distance": 0.4789,
+   "right_rank": null,
+   "right_distance": null
+  },
+  {
+   "id": "b08-android-battery",
+   "group": "b-not-covered",
+   "question": "my android phone battery drains really fast since the last update",
+   "covered": false,
+   "wanted": [],
+   "top5": [
+    {
+     "url": "buying-selling-second-hand-devices",
+     "distance": 0.4818
+    },
+    {
+     "url": "buying-selling-second-hand-devices",
+     "distance": 0.4853
+    },
+    {
+     "url": "install-the-latest-software-and-app-updates",
+     "distance": 0.496
+    },
+    {
+     "url": "install-the-latest-software-and-app-updates",
+     "distance": 0.4973
+    },
+    {
+     "url": "buying-selling-second-hand-devices",
+     "distance": 0.498
+    }
+   ],
+   "nearest_distance": 0.4818,
+   "right_rank": null,
+   "right_distance": null
+  },
+  {
+   "id": "b09-eduroam-mac",
+   "group": "b-not-covered",
+   "question": "how do i connect to eduroam on my mac?",
+   "covered": false,
+   "wanted": [],
+   "top5": [
+    {
+     "url": "sp800-63b.html",
+     "distance": 0.5212
+    },
+    {
+     "url": "sp800-63b.html",
+     "distance": 0.5235
+    },
+    {
+     "url": "wireless-network-connectivity-issues-troubleshooting",
+     "distance": 0.5394
+    },
+    {
+     "url": "sp800-63b.html",
+     "distance": 0.5477
+    },
+    {
+     "url": "sp800-63b.html",
+     "distance": 0.5507
+    }
+   ],
+   "nearest_distance": 0.5212,
+   "right_rank": null,
+   "right_distance": null
+  },
+  {
+   "id": "b10-ipad-update",
+   "group": "b-not-covered",
+   "question": "my ipad won't update to the latest ios, it says unable to install update",
+   "covered": false,
+   "wanted": [],
+   "top5": [
+    {
+     "url": "install-the-latest-software-and-app-updates",
+     "distance": 0.4643
+    },
+    {
+     "url": "stop-code-error-troubleshooting",
+     "distance": 0.4903
+    },
+    {
+     "url": "install-the-latest-software-and-app-updates",
+     "distance": 0.4936
+    },
+    {
+     "url": "modern-inbox-store-apps-troubleshooting-guidance",
+     "distance": 0.4952
+    },
+    {
+     "url": "install-the-latest-software-and-app-updates",
+     "distance": 0.4977
+    }
+   ],
+   "nearest_distance": 0.4643,
+   "right_rank": null,
+   "right_distance": null
+  },
+  {
+   "id": "e01-instagram",
+   "group": "e-personal",
+   "question": "my instagram account got hacked and they changed the email address on it",
+   "covered": true,
+   "wanted": [
+    "recovering-a-hacked-account",
+    "social-media"
+   ],
+   "top5": [
+    {
+     "url": "recovering-a-hacked-account",
+     "distance": 0.3692
+    },
+    {
+     "url": "recovering-a-hacked-account",
+     "distance": 0.3836
+    },
+    {
+     "url": "sextortion-scams-how-to-protect-yourself",
+     "distance": 0.3926
+    },
+    {
+     "url": "recovering-a-hacked-account",
+     "distance": 0.4097
+    },
+    {
+     "url": "social-media-how-to-use-it-safely",
+     "distance": 0.4189
+    }
+   ],
+   "nearest_distance": 0.3692,
+   "right_rank": 1,
+   "right_distance": 0.3692
+  },
+  {
+   "id": "e02-gmail-spam",
+   "group": "e-personal",
+   "question": "someone got into my personal gmail and is sending spam to all my contacts",
+   "covered": true,
+   "wanted": [
+    "recovering-a-hacked-account"
+   ],
+   "top5": [
+    {
+     "url": "phishing",
+     "distance": 0.4443
+    },
+    {
+     "url": "sextortion-scams-how-to-protect-yourself",
+     "distance": 0.4489
+    },
+    {
+     "url": "phishing",
+     "distance": 0.4495
+    },
+    {
+     "url": "data-breaches",
+     "distance": 0.4553
+    },
+    {
+     "url": "report-scam-email",
+     "distance": 0.4623
+    }
+   ],
+   "nearest_distance": 0.4443,
+   "right_rank": null,
+   "right_distance": null
+  },
+  {
+   "id": "e04-hotmail-phish",
+   "group": "e-personal",
+   "question": "i got a dodgy looking email to my personal hotmail asking me to verify my bank details, i didn't click anything",
+   "covered": true,
+   "wanted": [
+    "phishing",
+    "report-scam-email",
+    "shopping-online"
+   ],
+   "top5": [
+    {
+     "url": "spot-scams",
+     "distance": 0.377
+    },
+    {
+     "url": "report-scam-website",
+     "distance": 0.3838
+    },
+    {
+     "url": "data-breaches",
+     "distance": 0.4026
+    },
+    {
+     "url": "report-scam-email",
+     "distance": 0.4048
+    },
+    {
+     "url": "phishing",
+     "distance": 0.4263
+    }
+   ],
+   "nearest_distance": 0.377,
+   "right_rank": 1,
+   "right_distance": 0.377
+  },
+  {
+   "id": "e06-breach",
+   "group": "e-personal",
+   "question": "a shopping website i use says it had a data breach, what should i do?",
+   "covered": true,
+   "wanted": [
+    "data-breaches"
+   ],
+   "top5": [
+    {
+     "url": "data-breaches",
+     "distance": 0.286
+    },
+    {
+     "url": "data-breaches",
+     "distance": 0.3188
+    },
+    {
+     "url": "data-breaches",
+     "distance": 0.3295
+    },
+    {
+     "url": "data-breaches",
+     "distance": 0.3381
+    },
+    {
+     "url": "data-breaches",
+     "distance": 0.3396
+    }
+   ],
+   "nearest_distance": 0.286,
+   "right_rank": 1,
+   "right_distance": 0.286
+  },
+  {
+   "id": "e07-doorbell",
+   "group": "e-personal",
+   "question": "i think someone might have hacked the smart doorbell camera at my house",
+   "covered": true,
+   "wanted": [
+    "smart-devices"
+   ],
+   "top5": [
+    {
+     "url": "smart-devices-in-the-home",
+     "distance": 0.3714
+    },
+    {
+     "url": "smart-devices-in-the-home",
+     "distance": 0.4156
+    },
+    {
+     "url": "hacked-device-action-to-take",
+     "distance": 0.4451
+    },
+    {
+     "url": "smart-devices-in-the-home",
+     "distance": 0.4457
+    },
+    {
+     "url": "scam-missed-parcel-sms-messages",
+     "distance": 0.4498
+    }
+   ],
+   "nearest_distance": 0.3714,
+   "right_rank": 1,
+   "right_distance": 0.3714
+  }
+ ],
+ "limits": [
+  {
+   "limit": 0.3,
+   "covered": 17,
+   "right_page_kept": 6,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 10,
+   "wrong_page_passages_kept_for_covered": 3
+  },
+  {
+   "limit": 0.31,
+   "covered": 17,
+   "right_page_kept": 6,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 10,
+   "wrong_page_passages_kept_for_covered": 3
+  },
+  {
+   "limit": 0.32,
+   "covered": 17,
+   "right_page_kept": 7,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 10,
+   "wrong_page_passages_kept_for_covered": 3
+  },
+  {
+   "limit": 0.33,
+   "covered": 17,
+   "right_page_kept": 9,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 10,
+   "wrong_page_passages_kept_for_covered": 3
+  },
+  {
+   "limit": 0.34,
+   "covered": 17,
+   "right_page_kept": 10,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 10,
+   "wrong_page_passages_kept_for_covered": 3
+  },
+  {
+   "limit": 0.35,
+   "covered": 17,
+   "right_page_kept": 10,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 10,
+   "wrong_page_passages_kept_for_covered": 3
+  },
+  {
+   "limit": 0.36,
+   "covered": 17,
+   "right_page_kept": 10,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 10,
+   "wrong_page_passages_kept_for_covered": 3
+  },
+  {
+   "limit": 0.37,
+   "covered": 17,
+   "right_page_kept": 12,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 10,
+   "wrong_page_passages_kept_for_covered": 3
+  },
+  {
+   "limit": 0.38,
+   "covered": 17,
+   "right_page_kept": 15,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 10,
+   "wrong_page_passages_kept_for_covered": 4
+  },
+  {
+   "limit": 0.39,
+   "covered": 17,
+   "right_page_kept": 15,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 10,
+   "wrong_page_passages_kept_for_covered": 6
+  },
+  {
+   "limit": 0.4,
+   "covered": 17,
+   "right_page_kept": 15,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 9,
+   "wrong_page_passages_kept_for_covered": 7
+  },
+  {
+   "limit": 0.41,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 9,
+   "wrong_page_passages_kept_for_covered": 9
+  },
+  {
+   "limit": 0.42,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 9,
+   "wrong_page_passages_kept_for_covered": 11
+  },
+  {
+   "limit": 0.43,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 9,
+   "wrong_page_passages_kept_for_covered": 11
+  },
+  {
+   "limit": 0.44,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 9,
+   "wrong_page_passages_kept_for_covered": 11
+  },
+  {
+   "limit": 0.45,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 9,
+   "wrong_page_passages_kept_for_covered": 16
+  },
+  {
+   "limit": 0.46,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 9,
+   "wrong_page_passages_kept_for_covered": 17
+  },
+  {
+   "limit": 0.47,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 7,
+   "wrong_page_passages_kept_for_covered": 18
+  },
+  {
+   "limit": 0.48,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 6,
+   "wrong_page_passages_kept_for_covered": 18
+  },
+  {
+   "limit": 0.49,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 4,
+   "wrong_page_passages_kept_for_covered": 18
+  },
+  {
+   "limit": 0.5,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 3,
+   "wrong_page_passages_kept_for_covered": 18
+  },
+  {
+   "limit": 0.51,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 3,
+   "wrong_page_passages_kept_for_covered": 18
+  },
+  {
+   "limit": 0.52,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 3,
+   "wrong_page_passages_kept_for_covered": 18
+  },
+  {
+   "limit": 0.53,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 1,
+   "wrong_page_passages_kept_for_covered": 18
+  },
+  {
+   "limit": 0.54,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 1,
+   "wrong_page_passages_kept_for_covered": 18
+  },
+  {
+   "limit": 0.55,
+   "covered": 17,
+   "right_page_kept": 16,
+   "uncovered": 10,
+   "uncovered_nothing_kept": 1,
+   "wrong_page_passages_kept_for_covered": 18
+  }
+ ]
+}

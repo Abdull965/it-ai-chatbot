@@ -1,0 +1,11 @@
+﻿22:51:20  Watching the chat service. Baseline for 30 s with everything up.
+22:51:20  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready: 3 | Chat /readyz: 200
+22:51:50  POWER CUT: turning storage-1 off without warning. It stays off for 180 s.
+22:51:59  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: no answer | Database copies ready: no answer | Chat /readyz: 200
+22:52:17  Kubernetes: no answer | Proxmox guests: 101 started, 102 started, 103 started | Volumes: no answer | Database copies ready: no answer | Chat /readyz: 200
+22:53:29  Kubernetes: no answer | Proxmox guests: 101 started, 102 started, 103 started | Volumes: no answer | Database copies ready: no answer | Chat /readyz: 000
+22:54:03  Kubernetes: no answer | Proxmox guests: 101 started, 102 started, 103 started | Volumes: no answer | Database copies ready: no answer | Chat /readyz: 200
+22:54:27  Kubernetes: no answer | Proxmox guests: 101 started, 102 started, 103 started | Volumes: no answer | Database copies ready: no answer | Chat /readyz: 000
+22:54:54  REPAIR: switching storage-1 back on. Nothing else is touched for up to 20 minutes.
+22:55:12  Kubernetes: no answer | Proxmox guests: 101 started, 102 started, 103 started | Volumes: no answer | Database copies ready: no answer | Chat /readyz: 000
+23:15:12  DID NOT COME BACK BY ITSELF within 20 minutes of the storage machine returning. Last seen: Kubernetes: no answer | Proxmox guests: 101 started, 102 started, 103 started | Volumes: no answer | Database copies ready: no answer | Chat /readyz: 000

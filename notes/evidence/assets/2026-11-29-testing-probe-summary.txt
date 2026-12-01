@@ -1,0 +1,144 @@
+﻿Probe file: E:\Project\notes\evidence\assets\2026-11-29-tester-probe.csv
+Cut: 10:35:18
+First probe 10:34:32.124, last probe 10:42:16.124
+
+Counts by kind and outcome (all):
+  chat, 200, answered                      90
+  chat, 503, unavailable                   21
+  chat, none, ConnectTimeout               3
+  chat, none, ReadTimeout                  3
+  healthz, 200, ok                         218
+  healthz, none, ConnectTimeout            6
+  healthz, none, ReadTimeout               9
+  readyz, 200, ok                          180
+  readyz, 503, unavailable                 28
+  readyz, none, ConnectTimeout             3
+  readyz, none, ReadTimeout                22
+
+== chat : 117 probes, 90 good, 27 not
+  first failure after cut: sent 10:35:20.137 (2.1 s after cut) 503/unavailable after 10.02 s
+  last failure:            sent 10:37:00.135 (102.1 s after cut) 503/unavailable after 5.04 s, ended 10:37:05.175
+  longest gap between good replies (by completion): 113.0 s, from 10:35:22.439 (sent 10:35:16.129) to 10:37:15.435 (sent 10:37:04.135)
+  last good sent before first failure: 10:35:16.129; first good sent after last failure: 10:37:04.135
+  failures after cut by outcome:
+    503, unavailable               21  (sent 10:35:20 to 10:37:00)
+    none, ConnectTimeout           3  (sent 10:35:24 to 10:36:04)
+    none, ReadTimeout              2  (sent 10:36:00 to 10:36:08)
+  answered but slower than 15 s after cut: 0
+  answered with no sources: 0
+  timeline of non-good probes:
+    sent 10:35:20.137  503 unavailable 10.02 s
+    sent 10:35:24.129  none ConnectTimeout 20.01 s
+    sent 10:35:28.130  none ConnectTimeout 20.01 s
+    sent 10:35:32.129  503 unavailable 10.03 s
+    sent 10:35:36.130  503 unavailable 5.03 s
+    sent 10:35:40.132  503 unavailable 5.03 s
+    sent 10:35:44.134  503 unavailable 5.03 s
+    sent 10:35:48.137  503 unavailable 5.04 s
+    sent 10:35:52.138  503 unavailable 5.03 s
+    sent 10:35:56.128  503 unavailable 5.03 s
+    sent 10:36:00.126  none ReadTimeout 20.01 s
+    sent 10:36:04.146  none ConnectTimeout 20 s
+    sent 10:36:08.133  none ReadTimeout 20.01 s
+    sent 10:36:12.133  503 unavailable 5.03 s
+    sent 10:36:16.135  503 unavailable 5.04 s
+    sent 10:36:20.136  503 unavailable 5.03 s
+    sent 10:36:24.142  503 unavailable 5.03 s
+    sent 10:36:28.130  503 unavailable 5.03 s
+    sent 10:36:32.135  503 unavailable 5.03 s
+    sent 10:36:36.141  503 unavailable 5.03 s
+    sent 10:36:40.133  503 unavailable 5.03 s
+    sent 10:36:44.136  503 unavailable 5.03 s
+    sent 10:36:48.137  503 unavailable 5.03 s
+    sent 10:36:52.139  503 unavailable 5.03 s
+    sent 10:36:56.132  503 unavailable 5.04 s
+    sent 10:37:00.135  503 unavailable 5.04 s
+
+== readyz : 233 probes, 180 good, 53 not
+  first failure after cut: sent 10:35:20.140 (2.1 s after cut) none/ReadTimeout after 5.01 s
+  last failure:            sent 10:37:04.137 (106.1 s after cut) none/ReadTimeout after 5 s, ended 10:37:09.137
+  longest gap between good replies (by completion): 109.3 s, from 10:35:18.156 (sent 10:35:18.136) to 10:37:07.439 (sent 10:37:06.139)
+  last good sent before first failure: 10:35:18.136; first good sent after last failure: 10:37:06.139
+  failures after cut by outcome:
+    none, ReadTimeout              22  (sent 10:35:20 to 10:37:04)
+    none, ConnectTimeout           3  (sent 10:35:26 to 10:35:56)
+    503, unavailable               28  (sent 10:35:34 to 10:37:02)
+  timeline of non-good probes:
+    sent 10:35:20.140  none ReadTimeout 5.01 s
+    sent 10:35:22.141  none ReadTimeout 5.01 s
+    sent 10:35:24.128  none ReadTimeout 5.02 s
+    sent 10:35:26.127  none ConnectTimeout 5.01 s
+    sent 10:35:28.129  none ReadTimeout 5.01 s
+    sent 10:35:30.128  none ReadTimeout 5.01 s
+    sent 10:35:32.127  none ReadTimeout 5.03 s
+    sent 10:35:34.130  503 unavailable 5.01 s
+    sent 10:35:36.132  none ReadTimeout 5.02 s
+    sent 10:35:38.127  none ConnectTimeout 5.01 s
+    sent 10:35:40.129  none ReadTimeout 5.02 s
+    sent 10:35:42.132  503 unavailable 5.01 s
+    sent 10:35:44.136  503 unavailable 5.01 s
+    sent 10:35:46.121  none ReadTimeout 5.01 s
+    sent 10:35:48.136  none ReadTimeout 5.01 s
+    sent 10:35:50.122  none ReadTimeout 5 s
+    sent 10:35:52.141  503 unavailable 5.01 s
+    sent 10:35:54.128  none ReadTimeout 5.02 s
+    sent 10:35:56.130  none ConnectTimeout 5.02 s
+    sent 10:35:58.123  503 unavailable 5.01 s
+    sent 10:36:00.128  503 unavailable 5.01 s
+    sent 10:36:02.144  503 unavailable 5.01 s
+    sent 10:36:04.148  503 unavailable 5.01 s
+    sent 10:36:06.131  none ReadTimeout 5.01 s
+    sent 10:36:08.131  503 unavailable 5.01 s
+    sent 10:36:10.135  503 unavailable 5.01 s
+    sent 10:36:12.135  503 unavailable 5.01 s
+    sent 10:36:14.137  503 unavailable 5.01 s
+    sent 10:36:16.134  503 unavailable 5.01 s
+    sent 10:36:18.132  503 unavailable 5.01 s
+    sent 10:36:20.137  503 unavailable 5.01 s
+    sent 10:36:22.138  none ReadTimeout 5 s
+    sent 10:36:24.139  none ReadTimeout 5 s
+    sent 10:36:26.126  none ReadTimeout 5 s
+    sent 10:36:28.132  none ReadTimeout 5.01 s
+    sent 10:36:30.134  503 unavailable 5.01 s
+    sent 10:36:32.136  503 unavailable 5.01 s
+    sent 10:36:34.132  503 unavailable 5.01 s
+    sent 10:36:36.139  503 unavailable 5.01 s
+    sent 10:36:38.127  none ReadTimeout 5 s
+    sent 10:36:40.131  503 unavailable 5.01 s
+    sent 10:36:42.132  503 unavailable 5.01 s
+    sent 10:36:44.135  503 unavailable 5.01 s
+    sent 10:36:46.134  503 unavailable 5.01 s
+    sent 10:36:48.136  none ReadTimeout 5 s
+    sent 10:36:50.136  none ReadTimeout 5 s
+    sent 10:36:52.141  503 unavailable 5.01 s
+    sent 10:36:54.125  none ReadTimeout 5 s
+    sent 10:36:56.129  503 unavailable 5.01 s
+    sent 10:36:58.129  503 unavailable 5.01 s
+    sent 10:37:00.133  503 unavailable 5.01 s
+    sent 10:37:02.129  503 unavailable 5.01 s
+    sent 10:37:04.137  none ReadTimeout 5 s
+
+== healthz : 233 probes, 218 good, 15 not
+  first failure after cut: sent 10:35:20.138 (2.1 s after cut) none/ReadTimeout after 5.01 s
+  last failure:            sent 10:36:04.145 (46.1 s after cut) none/ReadTimeout after 5.02 s, ended 10:36:09.165
+  longest gap between good replies (by completion): 14.0 s, from 10:35:24.137 (sent 10:35:24.127) to 10:35:38.139 (sent 10:35:38.129)
+  last good sent before first failure: 10:35:18.134; first good sent after last failure: 10:36:06.132
+  failures after cut by outcome:
+    none, ReadTimeout              9  (sent 10:35:20 to 10:36:04)
+    none, ConnectTimeout           6  (sent 10:35:22 to 10:35:44)
+  timeline of non-good probes:
+    sent 10:35:20.138  none ReadTimeout 5.01 s
+    sent 10:35:22.140  none ConnectTimeout 5.01 s
+    sent 10:35:26.126  none ReadTimeout 5.01 s
+    sent 10:35:28.127  none ConnectTimeout 5.01 s
+    sent 10:35:30.130  none ConnectTimeout 5.01 s
+    sent 10:35:32.129  none ConnectTimeout 5.02 s
+    sent 10:35:34.129  none ReadTimeout 5.01 s
+    sent 10:35:36.133  none ConnectTimeout 5.02 s
+    sent 10:35:42.130  none ReadTimeout 5.01 s
+    sent 10:35:44.135  none ConnectTimeout 5.02 s
+    sent 10:35:50.120  none ReadTimeout 5 s
+    sent 10:35:52.140  none ReadTimeout 5.02 s
+    sent 10:35:58.124  none ReadTimeout 5.01 s
+    sent 10:36:02.142  none ReadTimeout 5.01 s
+    sent 10:36:04.145  none ReadTimeout 5.02 s

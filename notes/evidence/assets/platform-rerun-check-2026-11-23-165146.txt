@@ -1,0 +1,21 @@
+﻿
+Check                                        Result Detail                                                                                                                                              
+-----                                        ------ ------                                                                                                                                              
+01-metallb.ps1 runs again without error      FAIL   exit 0 The term 'C:\nonexistent\01-metallb.ps1' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the    
+                                                    spelling of the name, or if a path was included, verify that the path is correct and try again.                                                     
+02-cert-manager.ps1 runs again without error FAIL   exit 0 The term 'C:\nonexistent\02-cert-manager.ps1' is not recognized as the name of a cmdlet, function, script file, or operable program. Check   
+                                                    the spelling of the name, or if a path was included, verify that the path is correct and try again.                                                 
+03-longhorn.ps1 runs again without error     FAIL   exit 0 The term 'C:\nonexistent\03-longhorn.ps1' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the   
+                                                    spelling of the name, or if a path was included, verify that the path is correct and try again.                                                     
+04-monitoring.ps1 runs again without error   FAIL   exit 0 The term 'C:\nonexistent\04-monitoring.ps1' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+                                                    spelling of the name, or if a path was included, verify that the path is correct and try again.                                                     
+No running pod replaced or restarted         PASS   53 pods unchanged                                                                                                                                   
+CaSecret unchanged                           PASS   same                                                                                                                                                
+SiteCert unchanged                           PASS   same                                                                                                                                                
+Password unchanged                           PASS   same                                                                                                                                                
+CaFile unchanged                             PASS   same                                                                                                                                                
+EntryIp unchanged                            PASS   same                                                                                                                                                
+Every claim kept its volume                  PASS   3 claims                                                                                                                                            
+
+
+

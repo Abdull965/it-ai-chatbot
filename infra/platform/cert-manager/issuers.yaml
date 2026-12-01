@@ -1,0 +1,40 @@
+# Our own certificate authority (CA) for the cluster.
+#
+# A public CA will not issue certificates for private names like chat.eam.test, so we run a private one.
+# Anything that trusts the CA's certificate will trust every site certificate it signs.
+# A production deployment at SHU would use the university's CA or a public one instead.
+
+# Step 1: an issuer that signs its own certificates. Used once, to create the CA below.
+apiVersion: cert-manager.io/v1
+kind: ClusterIssuer
+metadata:
+  name: bootstrap
+spec:
+  selfSigned: {}
+---
+# Step 2: the CA itself. Its private key stays inside the cluster, in the secret named below.
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: eam-ca
+  namespace: cert-manager
+spec:
+  isCA: true
+  commonName: EAM Project Private CA
+  secretName: eam-ca
+  duration: 8760h          # one year, longer than the project needs
+  privateKey:
+    algorithm: ECDSA
+    size: 256
+  issuerRef:
+    name: bootstrap
+    kind: ClusterIssuer
+---
+# Step 3: the issuer everything else uses. Sites ask this for a certificate and it signs with the CA.
+apiVersion: cert-manager.io/v1
+kind: ClusterIssuer
+metadata:
+  name: eam-ca
+spec:
+  ca:
+    secretName: eam-ca

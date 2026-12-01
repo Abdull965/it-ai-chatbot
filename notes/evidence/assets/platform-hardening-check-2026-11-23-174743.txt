@@ -1,0 +1,18 @@
+﻿
+Check                                                                    Result Detail                                                                                                  
+-----                                                                    ------ ------                                                                                                  
+traefik runs three ready copies, one per node                            PASS   wanted 3, ready 3, on nodes: k3s-1, k3s-2, k3s-3                                                        
+coredns runs three ready copies, one per node                            PASS   wanted 3, ready 3, on nodes: k3s-1, k3s-2, k3s-3                                                        
+Longhorn is the only default storage class                               PASS   default: longhorn                                                                                       
+No storage class outside Longhorn                                        PASS   classes: longhorn (driver.longhorn.io), longhorn-static (driver.longhorn.io)                            
+k3s reports secrets encryption on 10.50.0.11                             PASS   Encryption Status: Enabled                                                                              
+k3s reports secrets encryption on 10.50.0.12                             PASS   Encryption Status: Enabled                                                                              
+k3s reports secrets encryption on 10.50.0.13                             PASS   Encryption Status: Enabled                                                                              
+New secret stored encrypted on 10.50.0.11                                PASS   secret stored as k8s:enc:aescbc; control config map stored unencrypted, as expected                     
+New secret stored encrypted on 10.50.0.12                                PASS   secret stored as k8s:enc:aescbc; control config map stored unencrypted, as expected                     
+New secret stored encrypted on 10.50.0.13                                PASS   secret stored as k8s:enc:aescbc; control config map stored unencrypted, as expected                     
+Claim without a storage class gets Longhorn, three copies on three nodes PASS   class 'longhorn', copies 3, on: k3s-1, k3s-2, k3s-3, state: healthy                                     
+Plain HTTP to a new site redirects to the same address over HTTPS        PASS   https page: 'tester-hardening-ok'; http status 301, redirect 'https://tester-hardening.eam.test/a/b?c=1'
+
+
+

@@ -1,0 +1,50 @@
+[
+  {
+    "asked": "i got a text saying i missed a parcel with a link in it. is it a scam and what do i do with it?",
+    "seconds": 4.97,
+    "reply": "IT Help Assistant\n\nThat sounds like a common scam. Those \"missed parcel\" texts often try to trick you into downloading malware that can steal your passwords or banking details.\n\nHere’s what you should do right now:\n\nDo not click the link in the message.\nForward the message to 7726. This is a free service provided by phone operators to report spam and scams.\nAfter forwarding it, you can safely delete the message.\n\nWould you like help with anything else related to this?\n\nJudged to be from the help library. The pages are listed below, so you can check.\n\nSummarised by the assistant from\nScam 'missed parcel' SMS messages: advice on avoiding malware\n(opens in a new tab)\n (Contains public sector information licensed under the Open Government Licence v3.0, National Cyber Security Centre, licence terms\n(opens in a new tab)\n)",
+    "label": [
+      "Judged to be from the help library. The pages are listed below, so you can check."
+    ],
+    "cards": 0
+  },
+  {
+    "asked": "thanks. my laptop fan is really loud all the time now, what can i do?",
+    "seconds": 3.92,
+    "reply": "IT Help Assistant\n\nThat's frustrating, especially if it's distracting you from work or study. A loud fan usually means your laptop is working harder than usual to cool down, often because of dust, a blocked vent, or a program running in the background.\n\nTo help narrow it down: What operating system is your laptop using (Windows, macOS, or something else)?",
+    "label": [],
+    "cards": 0
+  },
+  {
+    "picture": "2026-12-01-chat-1-library-answer-then-a-question.png",
+    "shows": "two replies with their labels and a source"
+  },
+  {
+    "asked": "I think I clicked a link in a phishing email and typed my university password",
+    "seconds": 5.47,
+    "reply": "IT Help Assistant\n\nThat's stressful, but we can fix this quickly. First, please change your university password right now from a device you trust (like your phone or another computer).\n\nDo not share your new password with anyone, including me. Once you've changed it, let me know if you were able to log in successfully afterward.\n\nThis is also something IT staff should know about. Would you like me to pass it to them?\n\nJudged to be from the help library. The pages are listed below, so you can check.\n\nSummarised by the assistant from\nSextortion emails: how to protect yourself\n(opens in a new tab)\n (Contains public sector information licensed under the Open Government Licence v3.0, National Cyber Security Centre, licence terms\n(opens in a new tab)\n)\nPass this to IT staff?\n\nWhat IT staff would be told:\n\nThe student suspects they clicked a phishing link and entered their university password, potentially compromising their account.\n\nIT staff reply by email. A phone call cannot be arranged from this chat.\nNo, keep trying\nYes, pass it on",
+    "label": [
+      "Judged to be from the help library. The pages are listed below, so you can check."
+    ],
+    "cards": 1
+  },
+  {
+    "picture": "2026-12-01-chat-2-staff-offer-yes-no.png",
+    "shows": "the Yes / No card under a reply that offers staff"
+  },
+  {
+    "picture": "2026-12-01-chat-3-staff-form.png",
+    "shows": "the form after Yes; nothing sent"
+  },
+  {
+    "picture": "2026-12-01-chat-4-reply-being-written-phone-dark.png",
+    "shows": "words on screen before the reply is finished"
+  },
+  {
+    "picture": "2026-12-01-chat-5-finished-reply-phone-dark.png",
+    "shows": "the same reply finished, with its label"
+  },
+  {
+    "done": true
+  }
+]

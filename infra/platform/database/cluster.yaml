@@ -1,0 +1,82 @@
+# The chatbot's database: PostgreSQL in three copies, one on each node.
+#
+# One copy (the primary) takes all changes; the other two follow it and can be read from.
+# If the primary stops, the operator promotes a follower and repoints the "chatbot-db-rw" address at it,
+# so the chat service reconnects without any setting changing. When only the primary's program stops this
+# takes a few seconds. When its whole node vanishes it takes longer, because the cluster first has to
+# notice the node has gone (about 40 seconds by default).
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  name: chatbot-db
+  namespace: chatbot
+spec:
+  instances: 3
+  # Pinned so a rebuild gives the same PostgreSQL (18.7) and the same pgvector (0.8.7).
+  imageName: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+
+  # Never two copies on one node: losing that node would take out two of three at once.
+  affinity:
+    podAntiAffinityType: required
+    topologyKey: kubernetes.io/hostname
+
+  postgresql:
+    # A change is confirmed only once at least one follower also has it, so a sudden loss of the
+    # primary cannot lose a ticket that the student was already told had been raised.
+    # The price: if BOTH followers are down, changes wait until one returns. The chat service sets a
+    # time limit on its own statements so a student gets a clear message instead of a frozen page.
+    synchronous:
+      method: any
+      number: 1
+    # Refuse any connection that is not encrypted. Without this line an unencrypted login is accepted.
+    pg_hba:
+      - hostnossl all all all reject
+
+  bootstrap:
+    initdb:
+      database: chatbot
+      owner: chatbot
+      # pgvector adds search by meaning. Extensions can only be created by an administrator, so it is
+      # done here, once, rather than by the chat service.
+      postInitApplicationSQL:
+        - CREATE EXTENSION IF NOT EXISTS vector
+
+  # One login per job, each with only the rights that job needs. The database's owner ("chatbot", in the
+  # secret chatbot-db-app) is used only to create tables, load help pages and restore a backup; no running program holds it.
+  # The operator creates these logins and keeps their passwords in step with the secrets named here,
+  # which 06-database.ps1 makes. What each may do to which table is in ..\chat\grants.sql.
+  managed:
+    roles:
+      # connectionLimit: the server takes 100 connections in all. Without a limit, one login could
+      # take every one of them and lock the others out.
+      - name: chat_web          # the public chat service: reads help pages, adds tickets, reads none back
+        ensure: present
+        login: true
+        connectionLimit: 30     # three copies of up to 4 each is 12; an update replaces one copy at a time, so about 16 at most
+        passwordSecret: { name: chatbot-db-chat-web }
+      - name: ticket_staff      # the staff tool and the 90-day clean-up: tickets only
+        ensure: present
+        login: true
+        connectionLimit: 5
+        passwordSecret: { name: chatbot-db-ticket-staff }
+      # Not a member of the built-in pg_read_all_data: that role also reads the server's own tables,
+      # the scrambled passwords of every login among them. Its rights are listed in grants.sql instead.
+      - name: backup_reader     # the nightly dump: may read the chatbot's tables and change nothing
+        ensure: present
+        login: true
+        connectionLimit: 3
+        inRoles: []
+        passwordSecret: { name: chatbot-db-backup-reader }
+
+  # Encrypted on disk, because hand-over tickets can hold a student's conversation and contact address.
+  # Each copy is itself stored three times by Longhorn, so the data exists nine times. That is more than
+  # strictly needed. The usual alternative is one Longhorn copy pinned to the database copy's own node,
+  # which is leaner and faster but means a replaced node's database copy has to be rebuilt by hand.
+  # With volumes this small, simpler recovery was judged worth the extra disk.
+  storage:
+    storageClass: longhorn-encrypted
+    size: 2Gi
+
+  resources:
+    requests: { cpu: 200m, memory: 512Mi }
+    limits:   { memory: 1Gi }

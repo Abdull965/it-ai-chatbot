@@ -1,0 +1,13 @@
+﻿Captured 2026-11-23 16:13 on the Hyper-V host with Get-VM and Get-VMNetworkAdapter.
+
+Name    State ProcessorCount MemoryGB Uptime           Generation
+----    ----- -------------- -------- ------           ----------
+k3s-1 Running              4        8 00:07:59.4160000          2
+k3s-2 Running              4        8 00:05:46.4190000          2
+k3s-3 Running              4        8 00:05:14.2790000          2
+
+VMName SwitchName  IPv4
+------ ----------  ----
+k3s-1  eam-cluster     
+k3s-2  eam-cluster     
+k3s-3  eam-cluster

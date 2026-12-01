@@ -1,0 +1,29 @@
+﻿15:24:57  Watching availability. Baseline for 30 s with everything up.
+15:25:27  POWER CUT: turning Proxmox node pve-2 off without warning. k3s-2 was running on it.
+15:25:31  Proxmox: k3s-2 is started on pve-2
+15:25:31  Kubernetes: k3s-2 is NotReady
+15:25:35  Kubernetes: k3s-2 is Ready
+15:26:44  Kubernetes: k3s-2 is NotReady
+15:28:25  Proxmox: k3s-2 is fence on pve-2
+15:28:36  Proxmox: k3s-2 is starting on pve-1
+15:28:54  Proxmox: k3s-2 is started on pve-1
+15:29:10  Kubernetes: k3s-2 is Ready
+15:29:10  RECOVERED: k3s-2 is running on another node and Ready in Kubernetes, 223 s after the power cut.
+15:29:10  Waiting for storage to return to three healthy copies of every volume.
+15:30:52  Storage is fully healthy.
+15:30:52  REPAIR: switching pve-2 back on.
+15:30:57  Proxmox: k3s-2 is started on pve-1
+15:30:57  Kubernetes: k3s-2 is Ready
+15:31:16  Proxmox: k3s-2 is migrate on pve-1
+15:31:36  Proxmox: k3s-2 is starting on pve-2
+15:31:46  Proxmox: k3s-2 is started on pve-2
+15:31:46  HOME: k3s-2 is back on pve-2 and Ready, 50 s after pve-2 was switched on.
+15:31:46  Storage is fully healthy again. Exercise complete.
+
+Site    Requests Failed LongestOutage               MedianMillis
+----    -------- ------ -------------               ------------
+site         383     22 20 s (15:26:23 to 15:26:43)           24
+grafana      383     13 8 s (15:25:34 to 15:25:42)            24
+
+
+

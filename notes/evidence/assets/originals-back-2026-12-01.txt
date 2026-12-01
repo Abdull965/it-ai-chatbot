@@ -1,0 +1,16 @@
+2026-12-01T00:59:56.4275095+03:00
+start exit 0 after 411s: Cluster is up after 410 s: 3 nodes Ready, 6 volumes in use and healthy, 1 not in use, the chatbot answering.
+db copies 3 at 411s
+TICKETS 258
+DOCS 39
+PASSAGES 859
+TICKETS_MD5 39c4368b9c1a2acf3cd1471ceacd177c
+proxmox\tests\Test-ProxmoxCluster.ps1 exit 0 PASS 24 FAIL 0 proxmox-cluster-check-2026-12-01-010656.txt
+tests\Test-Platform.ps1 exit 0 PASS 6 FAIL 0 platform-check-2026-12-01-010731.txt
+tests\Test-Certificates.ps1 exit 0 PASS 8 FAIL 0 certificates-check-2026-12-01-010731.txt
+tests\Test-Database.ps1 exit 0 PASS 9 FAIL 0 database-check-2026-12-01-010733.txt
+tests\Test-ChatService.ps1 exit 0 PASS 18 FAIL 0 chat-service-check-2026-12-01-010832.txt
+tests\Test-DatabaseLogins.ps1 exit 0 PASS 38 FAIL 0 database-logins-check-2026-12-01-010838.txt
+tests\Test-PlatformHardening.ps1 exit 0 PASS 12 FAIL 0 platform-hardening-check-2026-12-01-010948.txt
+
+[exited with code 0]

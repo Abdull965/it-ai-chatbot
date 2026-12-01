@@ -1,0 +1,51 @@
+[project]
+name = "chat"
+dynamic = ["version"]
+description = "Chat service for the SHU IT service desk chatbot"
+requires-python = ">=3.11"
+# Exact versions of what we use directly. The libraries those pull in are fixed by requirements.lock;
+# install with it (see README) so every build and every teammate gets the same code underneath ours.
+dependencies = [
+    "httpx==0.28.1",
+    "pydantic==2.11.7",
+    "psycopg[binary]==3.3.9",
+    "psycopg-pool==3.3.3",
+    "fastapi==0.165.0",
+    "uvicorn==0.54.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.4.1",
+    "pytest-asyncio==1.1.0",
+    "pytest-playwright==0.10.0",
+    "playwright==1.65.2",
+]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+# The one place the version is written: src/chat/__init__.py.
+version = {attr = "chat.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+# The database table definitions travel with the code that uses them.
+"chat.knowledge" = ["schema.sql"]
+"chat.tickets" = ["schema.sql"]
+# So do the files of the chat page.
+"chat.web" = ["static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# "tests" so test files can share fakes.py; "evals" so the marking code in evals/ can be tested too.
+pythonpath = ["tests", "evals"]
+asyncio_mode = "auto"
+# The browser the tests in tests/browser run in. Other tests are not affected.
+# Firefox is not here because Playwright's Firefox 159 build does not start on the build PC
+# (notes/evidence/2026-11-24.md). To run in it elsewhere: pytest --browser chromium --browser firefox
+addopts = "--browser chromium"

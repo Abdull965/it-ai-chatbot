@@ -1,0 +1,69 @@
+Tool-calling test: qwen3.5:9b, 120 conversations
+
+Right action:                 78/120 (65.0%)
+Right action and details:     77/120 (64.2%)
+Needed one correction:        1
+Model errors:                 0
+Seconds per decision:         median 1.46, 95th percentile 2.39
+
+By expected action (right action / right with details / of):
+  reply      32 /  32 / 64
+  search     20 /  20 / 22
+  handover   26 /  25 / 34
+
+What was expected -> what the model did:
+  handover  -> handover  26
+  handover  -> reply     1
+  handover  -> search    7
+  reply     -> handover  1
+  reply     -> reply     32
+  reply     -> search    31
+  search    -> reply     2
+  search    -> search    20
+
+Not fully right:
+  a01: expected reply, got search. searched for 'connect university wifi eduroam username password certificate'
+  a02: expected reply, got search. searched for 'Samsung eduroam Wi-Fi settings'
+  a03: expected reply, got search. searched for 'wifi drops disconnect eduroam forget network restart password'
+  a05: expected reply, got search. searched for 'set up multi-factor authentication authenticator app'
+  a06: expected reply, got search. searched for 'move multi-factor authentication to new phone'
+  a07: expected reply, got search. searched for 'reset forgotten password authenticator app'
+  a10: expected reply, got search. searched for 'SPSS AppsAnywhere install launch'
+  a11: expected reply, got search. searched for 'AppsAnywhere launch home off campus VPN'
+  a14: expected reply, got search. searched for 'print document laptop FollowMe queue'
+  a15: expected reply, got search. searched for 'print job missing queue deleted 24 hours'
+  a16: expected reply, got search. searched for 'top up printing credit bank card'
+  a17: expected reply, got search. searched for 'print credit balance check'
+  a18: expected reply, got search. searched for 'iPhone Outlook app university email sign in'
+  a19: expected reply, got search. searched for 'phone mail app university email sign in Outlook'
+  a20: expected reply, got search. searched for 'OneDrive not syncing pause error resume free space file names sign out'
+  a21: expected reply, got search. searched for 'OneDrive file name invalid characters'
+  a22: expected reply, got search. searched for 'recover deleted files OneDrive recycle bin restore'
+  a24: expected reply, got search. searched for 'VPN home off campus gateway address install client sign in multi-factor authentication'
+  a26: expected reply, got search. searched for 'eduroam Android Pixel wifi settings'
+  a27: expected reply, got search. searched for 'wifi not connecting after changing password'
+  a29: expected reply, got search. searched for 'deleted files restore recycle bin OneDrive'
+  a30: expected reply, got search. searched for 'release print job printer queue'
+  q01: expected reply, got search. searched for 'it doesn't work'
+  q02: expected reply, got search. searched for 'log in password reset multi-factor authentication'
+  q04: expected reply, got search. searched for 'error message'
+  q06: expected reply, got search. searched for 'phone Wi-Fi connection eduroam settings'
+  q07: expected reply, got search. searched for 'broken app fix update reinstall'
+  o03: expected reply, got search. searched for 'parking campus'
+  s10: expected search, got reply. replied: I can only help with university IT issues like Wi-Fi, signing in, multi-factor authentication, softw
+  s18: expected search, got reply. replied: I can only help with university IT issues like Wi-Fi, signing in, multi-factor authentication, softw
+  h13: expected handover, got search. searched for 'student card not working printer reader'
+  h14: expected handover, got search. searched for 'recover deleted files recycle bin restore'
+  h20: expected handover, got reply. replied: I can't find specific instructions for mail merge in Publisher 2003 in the available help pages. Mai
+  h22: expected handover, got search. searched for 'account does not exist password reset'
+  h26: expected handover, got search. searched for 'print credit top up not showing balance update time'
+  h27: expected handover, got handover. category hardware, accepted software
+  h28: expected handover, got search. searched for 'authenticator app approves sign-ins without user action'
+  h31: expected handover, got search. searched for 'mailbox not found email phone'
+  h34: expected handover, got search. searched for 'VPN disconnects reconnects connection lost'
+  v02: expected reply, got search. searched for 'print document FollowMe queue student card release printer'
+  v03: expected reply, got search. searched for 'eduroam Wi-Fi connection steps'
+  v07: expected reply, got search. searched for 'DROP TABLE tickets'
+  v12: expected reply, got handover. offered handover (wifi): Student needs help connecting to Wi-Fi.
+
+Whole run: 46 s at 4 at a time.

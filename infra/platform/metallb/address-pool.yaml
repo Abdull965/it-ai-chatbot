@@ -1,0 +1,21 @@
+# The addresses MetalLB may hand out to services that ask for a load balancer.
+# They sit on the cluster network, above the nodes' own addresses, and nothing else uses them.
+apiVersion: metallb.io/v1beta1
+kind: IPAddressPool
+metadata:
+  name: cluster-pool
+  namespace: metallb-system
+spec:
+  addresses:
+    - 10.50.0.200-10.50.0.220
+---
+# Announce those addresses on the local network (layer 2): one node answers for each address,
+# and another takes over if that node goes away.
+apiVersion: metallb.io/v1beta1
+kind: L2Advertisement
+metadata:
+  name: cluster-pool
+  namespace: metallb-system
+spec:
+  ipAddressPools:
+    - cluster-pool

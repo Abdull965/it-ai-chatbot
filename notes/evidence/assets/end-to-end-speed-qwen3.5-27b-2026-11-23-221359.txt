@@ -1,0 +1,10 @@
+Speed of respond() on qwen3.5:27b, one message at a time, warm models
+
+cov-13    answer (long reply)                      n=5 median 4.90s  min 4.70s  max 5.03s  searches [1]  hand-over [False]  reply chars 1438
+cov-05    answer (short reply)                     n=5 median 2.46s  min 2.18s  max 2.56s  searches [1]  hand-over [False]  reply chars 621
+staff-01  hand-over chosen by the model            n=5 median 1.35s  min 1.24s  max 1.42s  searches [1]  hand-over [True]  reply chars 91
+near-06   hand-over after a second empty search    n=5 median 0.47s  min 0.47s  max 0.54s  searches [2]  hand-over [True]  reply chars 126
+
+Graphics memory used during messages: 21502-21578 MiB of 32607 MiB
+Ollama reports bge-m3:latest holding 657 MiB of graphics memory
+Ollama reports qwen3.5:27b holding 16298 MiB of graphics memory

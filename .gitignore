@@ -1,0 +1,47 @@
+# Module slides and the brief belong to the university. Keep them local, never publish them.
+Reference/
+
+# Secrets and local settings never go into Git.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kubeconfig*
+*.kubeconfig
+
+# Virtual machine disks and downloaded images are large and rebuildable.
+*.vhdx
+*.vhd
+*.iso
+*.img
+
+# Tool and editor leftovers.
+node_modules/
+__pycache__/
+.venv/
+.pytest_cache/
+test-results/
+playwright-report/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated when the chat service is installed into its virtual environment
+*.egg-info/
+
+# Working notes kept outside notes/.
+.notes
+.notes/
+.scratch/
+scratch/
+SCRATCH.md
+PLAN.md
+PLANNING.md
+TODO.md
+*.scratch.md
+*.plan.md
+
+# Left behind when the chat service is built into a wheel.
+build/
+dist/

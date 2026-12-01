@@ -1,0 +1,17 @@
+﻿01:53:11  Watching the chat service. Baseline for 30 s with everything up.
+01:53:11  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready: 3 | Chat /readyz: 200
+01:53:41  POWER CUT: turning storage-1 off without warning. It stays off for 60 s.
+01:53:54  Kubernetes: no answer | Proxmox guests: 101 started, 102 started, 103 started | Volumes: no answer | Database copies ready: no answer | Chat /readyz: 200
+01:54:53  REPAIR: switching storage-1 back on. Nothing else is touched for up to 12 minutes.
+01:55:10  Kubernetes: no answer | Proxmox guests: 101 started, 102 started, 103 started | Volumes: no answer | Database copies ready: no answer | Chat /readyz: 000
+01:55:20  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 2 degraded, 4 healthy | Database copies ready: 3 | Chat /readyz: 000
+01:55:30  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 2 degraded, 1 healthy, 3 unknown | Database copies ready: 1 | Chat /readyz: 000
+01:55:39  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 4 degraded, 1 healthy, 1 unknown | Database copies ready: 1 | Chat /readyz: 000
+01:55:45  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 5 degraded, 1 healthy | Database copies ready: 1 | Chat /readyz: 200
+01:55:55  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 5 degraded, 1 healthy | Database copies ready: 1 | Chat /readyz: 000
+01:56:01  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 5 degraded, 1 healthy | Database copies ready: 2 | Chat /readyz: 200
+01:56:25  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 3 degraded, 3 healthy | Database copies ready: 2 | Chat /readyz: 200
+01:56:30  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 3 degraded, 3 healthy | Database copies ready: 3 | Chat /readyz: 200
+01:56:42  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 1 degraded, 5 healthy | Database copies ready: 3 | Chat /readyz: 200
+01:56:48  Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready: 3 | Chat /readyz: 200
+01:58:49  CAME BACK BY ITSELF: everything healthy 115 s after the storage machine was switched on, and it stayed healthy for the next 120 s.

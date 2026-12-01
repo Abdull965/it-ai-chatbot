@@ -1,0 +1,776 @@
+{
+ "fix1_fix2": {
+  "first-empty / extra field twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / extra field then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / extra field twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / about wrong type list twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / about wrong type list then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / about wrong type list twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / about nested twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / about nested then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / about nested twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / about upper twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / about upper then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / about upper twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / about with spaces twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / about with spaces then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / about with spaces twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / about free text twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / about free text then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / about free text twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / valid about + text twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / valid about + text then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / valid about + text twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / two ask calls twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / two ask calls then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / two ask calls twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / Ask_Student case twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / Ask_Student case then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / Ask_Student case twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / decline with text arg twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / decline with text arg then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / decline with text arg twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / decline + text twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / decline + text then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / decline + text twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / plain text twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / plain text then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / plain text twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / arguments not a dict twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / arguments not a dict then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / arguments not a dict twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / arguments None twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "first-empty / arguments None then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "second-empty / arguments None twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "first-empty / handover with model words twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": true,
+   "handover": true,
+   "summary": "ZZMODELWORDSZZ Open https://fix.example.test and run the repair tool."
+  },
+  "first-empty / handover with model words then valid ask": {
+   "reply_fixed": true,
+   "mark_reaches_student": true,
+   "handover": true,
+   "summary": "ZZMODELWORDSZZ Open https://fix.example.test and run the repair tool."
+  },
+  "second-empty / handover with model words twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": true,
+   "handover": true,
+   "summary": "ZZMODELWORDSZZ Open https://fix.example.test and run the repair tool."
+  },
+  "fix2 / decline then decline": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / decline then ask": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / decline then search": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / decline then text": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / decline then empty": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / decline then handover": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Wi-Fi keeps failing on the laptop."
+  },
+  "fix2 / ask then decline": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / ask then ask": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / ask then search": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / ask then text": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / ask then empty": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / ask then handover": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Wi-Fi keeps failing on the laptop."
+  },
+  "fix2 / search then decline": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / search then ask": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / search then search": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / search then text": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / search then empty": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / search then handover": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Wi-Fi keeps failing on the laptop."
+  },
+  "fix2 / text then decline": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / text then ask": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / text then search": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / text then text": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / text then empty": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / text then handover": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Wi-Fi keeps failing on the laptop."
+  },
+  "fix2 / empty then decline": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / empty then ask": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / empty then search": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / empty then text": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / empty then empty": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "fix2 / empty then handover": {
+   "ok": true,
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Wi-Fi keeps failing on the laptop."
+  },
+  "fix2 / passages then empty, decline twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "code-built handover / query with tab": {
+   "error": "ValidationError: 1 validation error for OfferHandover\nproblem_summary\n  Value error, must be a single line, with no control characters [type=value_error, input_value=\"Not covered by the help ...: wifi\\tadapter failing"
+  },
+  "code-built handover / query with newline": {
+   "error": "ValidationError: 1 validation error for OfferHandover\nproblem_summary\n  Value error, must be a single line, with no control characters [type=value_error, input_value=\"Not covered by the help ...: wifi adapter\\nfailing"
+  },
+  "code-built handover / query with esc": {
+   "error": "ValidationError: 1 validation error for OfferHandover\nproblem_summary\n  Value error, must be a single line, with no control characters [type=value_error, input_value=\"Not covered by the help ...t: wifi \\x1b[2J adapter"
+  },
+  "code-built handover / query with NEL": {
+   "error": "ValidationError: 1 validation error for OfferHandover\nproblem_summary\n  Value error, must be a single line, with no control characters [type=value_error, input_value=\"Not covered by the help ... about: wifi\\x85adapter"
+  },
+  "code-built handover / query with LS": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter"
+  },
+  "code-built handover / query with zwsp": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi​adapter"
+  }
+ },
+ "fix5": {
+  "reply 3999": {
+   "len": 3999,
+   "gave_up": false,
+   "repair": false
+  },
+  "reply 4000": {
+   "len": 4000,
+   "gave_up": false,
+   "repair": false
+  },
+  "reply 4001": {
+   "len": 107,
+   "gave_up": true,
+   "repair": true
+  },
+  "reply 4000 with padding": {
+   "len": 4000,
+   "gave_up": false
+  },
+  "assistant 4000 back": "accepted",
+  "assistant 4001 back": "refused: Messages are limited to 2000 characters.",
+  "student 2000 back": "accepted",
+  "student 2001 back": "refused: Messages are limited to 2000 characters.",
+  "reply 4000 emoji": {
+   "len": 4000,
+   "gave_up": false
+  }
+ },
+ "fix4_direct": {
+  "tab": {
+   "accepted": false,
+   "why": [
+    "problem_summary",
+    "  Value error, must be a single line, with no control characters [type=value_error, input_value='Cannot join eduroam.\\tTried twice.', input_type=str]"
+   ]
+  },
+  "newline between sentences": {
+   "accepted": false,
+   "why": [
+    "problem_summary",
+    "  Value error, must be a single line, with no control characters [type=value_error, input_value='Cannot join eduroam.\\nTh...op forgets the network.', input_type=str]"
+   ]
+  },
+  "trailing newline": {
+   "accepted": true,
+   "stored": "Cannot join eduroam on the laptop."
+  },
+  "CRLF": {
+   "accepted": false,
+   "why": [
+    "problem_summary",
+    "  Value error, must be a single line, with no control characters [type=value_error, input_value='Cannot join eduroam.\\r\\nTried twice.', input_type=str]"
+   ]
+  },
+  "smart quotes": {
+   "accepted": true,
+   "stored": "The student’s laptop says “cannot connect”."
+  },
+  "en dash": {
+   "accepted": true,
+   "stored": "Wi-Fi drops every 10–15 minutes in the library."
+  },
+  "emoji": {
+   "accepted": true,
+   "stored": "Cannot join eduroam 😞 on the laptop."
+  },
+  "welsh": {
+   "accepted": true,
+   "stored": "Methu cysylltu â’r Wi-Fi yn y llyfrgell."
+  },
+  "chinese": {
+   "accepted": true,
+   "stored": "无法连接到校园无线网络。"
+  },
+  "arabic": {
+   "accepted": true,
+   "stored": "لا أستطيع الاتصال بشبكة الواي فاي."
+  },
+  "NBSP": {
+   "accepted": true,
+   "stored": "Cannot join eduroam on the laptop."
+  },
+  "LS": {
+   "accepted": true,
+   "stored": "Cannot join eduroam. Tried twice."
+  },
+  "zwj emoji": {
+   "accepted": true,
+   "stored": "Laptop shows 👩‍💻 icon and no Wi-Fi."
+  },
+  "RLO": {
+   "accepted": true,
+   "stored": "Cannot join ‮eduroam on the laptop."
+  }
+ },
+ "fix4_paths": {
+  "tab: with passages, twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "tab: with passages, then repaired": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Cannot join eduroam on the laptop."
+  },
+  "tab: no passages, twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "tab: after second empty search, twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "newline between sentences: with passages, twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "newline between sentences: with passages, then repaired": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Cannot join eduroam on the laptop."
+  },
+  "newline between sentences: no passages, twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "newline between sentences: after second empty search, twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  },
+  "trailing newline: with passages, twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Cannot join eduroam on the laptop."
+  },
+  "trailing newline: with passages, then repaired": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Cannot join eduroam on the laptop."
+  },
+  "trailing newline: no passages, twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Cannot join eduroam on the laptop."
+  },
+  "trailing newline: after second empty search, twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Cannot join eduroam on the laptop."
+  },
+  "CRLF: with passages, twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "CRLF: with passages, then repaired": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Cannot join eduroam on the laptop."
+  },
+  "CRLF: no passages, twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": false,
+   "summary": null
+  },
+  "CRLF: after second empty search, twice": {
+   "reply_fixed": true,
+   "mark_reaches_student": false,
+   "handover": true,
+   "summary": "Not covered by the help pages. The student's problem was about: wifi adapter failing"
+  }
+ },
+ "privacy": {
+  "clean_total": 45,
+  "clean_flagged": 10,
+  "clean_flagged_list": [
+   [
+    "The adapter's physical address is 00-50-56-12-34-56",
+    "a phone number"
+   ],
+   [
+    "It stopped working on 01-12-2026 10:15",
+    "a phone number"
+   ],
+   [
+    "Since 05.11.2026 14:30 the VPN drops",
+    "a phone number"
+   ],
+   [
+    "Error 500 at blackboard.shu.ac.uk",
+    "a spelled-out email address"
+   ],
+   [
+    "Version 2.3 at portal.shu.ac.uk shows a blank page",
+    "a spelled-out email address"
+   ],
+   [
+    "My password is not working",
+    "a password"
+   ],
+   [
+    "The password was reset by IT but still fails",
+    "a password"
+   ],
+   [
+    "My Wi-Fi password is saved but it will not connect",
+    "a password"
+   ],
+   [
+    "Teams @mentions do not notify me",
+    "an email address"
+   ],
+   [
+    "My @shu.ac.uk address does not receive mail",
+    "an email address"
+   ]
+  ],
+  "personal_total": 45,
+  "personal_caught": 27,
+  "personal_missed_list": [
+   "my email is jobloggs at gmail.com",
+   "jo_bloggs at shu ac uk",
+   "joblogs99 at hotmail co uk",
+   "07700/900123",
+   "seven seven zero zero nine zero zero one two three",
+   "b-1234567",
+   "b 123 4567",
+   "student number: 3123 4567",
+   "student #31234567",
+   "StudentID=31234567",
+   "the password I use is Summer2026",
+   "my pass is Summer2026",
+   "pwd: Summer2026",
+   "PIN is 4821",
+   "passphrase is correct horse battery",
+   "password - Summer2026",
+   "my password's Summer2026",
+   "pass word is Summer2026"
+  ]
+ }
+}

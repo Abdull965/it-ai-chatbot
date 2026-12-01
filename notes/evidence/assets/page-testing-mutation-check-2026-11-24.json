@@ -1,0 +1,350 @@
+{
+ "hashes_before": {
+  "api.js": "df8b059681af801cd3debc464ba42429ec7673f51be6d0c06f7ef245170ba188",
+  "chat.css": "4e93c0652590b03b58d61fe9366550fe881d73391143287b63db8d4f6ae5a76e",
+  "favicon.svg": "ea52d29b00c9e08e57bd3352fccc92d7c7a136352a7e8bf71353fe74bed50386",
+  "index.html": "3716b833ecf42f3997a21071441259b2ec02d3bea7686d3f10dfebd7781a121a",
+  "main.js": "2da9cc0b2d180660f592d3404481809a6f8981f3e06090fe48c65985a962c51c",
+  "render.js": "2a8b381b3b2e7660be39f43c9816ac10e6208b8212c26b5feb8475d6c74d9621"
+ },
+ "hashes_after": {
+  "api.js": "df8b059681af801cd3debc464ba42429ec7673f51be6d0c06f7ef245170ba188",
+  "chat.css": "4e93c0652590b03b58d61fe9366550fe881d73391143287b63db8d4f6ae5a76e",
+  "favicon.svg": "ea52d29b00c9e08e57bd3352fccc92d7c7a136352a7e8bf71353fe74bed50386",
+  "index.html": "3716b833ecf42f3997a21071441259b2ec02d3bea7686d3f10dfebd7781a121a",
+  "main.js": "2da9cc0b2d180660f592d3404481809a6f8981f3e06090fe48c65985a962c51c",
+  "render.js": "2a8b381b3b2e7660be39f43c9816ac10e6208b8212c26b5feb8475d6c74d9621"
+ },
+ "restored": true,
+ "results": [
+  {
+   "test": "test_chat_page.py::test_the_page_opens_ready_to_type_with_no_complaints_from_the_browser",
+   "file": "main.js",
+   "mutation": "showCount();\n",
+   "caught": true,
+   "summary": "1 failed in 5.68s"
+  },
+  {
+   "test": "test_chat_page.py::test_a_question_gets_an_answer_laid_out_as_steps_with_its_source",
+   "file": "render.js",
+   "mutation": "(removed)",
+   "caught": true,
+   "summary": "1 failed in 0.78s"
+  },
+  {
+   "test": "test_chat_page.py::test_enter_sends_and_shift_enter_starts_a_new_line",
+   "file": "main.js",
+   "mutation": "(removed)",
+   "caught": true,
+   "summary": "1 failed in 5.78s"
+  },
+  {
+   "test": "test_chat_page.py::test_an_empty_message_is_not_sent",
+   "file": "main.js",
+   "mutation": "if (waiting) {",
+   "caught": false,
+   "summary": "1 passed in 0.71s"
+  },
+  {
+   "test": "test_chat_page.py::test_a_follow_up_is_sent_with_the_conversation_so_far",
+   "file": "main.js",
+   "mutation": "conversation = [];",
+   "caught": true,
+   "summary": "1 failed in 0.89s"
+  },
+  {
+   "test": "test_chat_page.py::test_a_hand_over_shows_what_staff_would_be_told_and_is_honest_that_it_is_not_sent",
+   "file": "render.js",
+   "mutation": "  if (false) card.append(notice(\"This pilot",
+   "caught": true,
+   "summary": "1 failed in 5.76s"
+  },
+  {
+   "test": "test_chat_page.py::test_hostile_text_from_the_model_or_a_help_page_is_shown_as_text_and_runs_nothing",
+   "file": "render.js",
+   "mutation": "created.innerHTML = text;",
+   "caught": true,
+   "summary": "1 failed in 5.81s"
+  },
+  {
+   "test": "test_chat_page.py::test_hostile_text_from_the_model_or_a_help_page_is_shown_as_text_and_runs_nothing",
+   "file": "render.js",
+   "mutation": "false",
+   "caught": true,
+   "summary": "1 failed in 5.72s"
+  },
+  {
+   "test": "test_chat_page.py::test_while_an_answer_is_awaited_the_page_says_so_and_cannot_send_twice",
+   "file": "main.js",
+   "mutation": "if (text === \"\") {",
+   "caught": true,
+   "summary": "1 failed in 5.74s"
+  },
+  {
+   "test": "test_chat_page.py::test_when_the_service_cannot_answer_the_message_is_kept_for_another_try",
+   "file": "main.js",
+   "mutation": "(removed)",
+   "caught": true,
+   "summary": "1 failed in 5.80s"
+  },
+  {
+   "test": "test_chat_page.py::test_when_the_service_is_busy_the_student_is_told_so",
+   "file": "api.js",
+   "mutation": "UNEXPECTED",
+   "caught": true,
+   "summary": "1 failed in 5.91s"
+  },
+  {
+   "test": "test_chat_page.py::test_when_the_network_is_gone_the_page_says_so",
+   "file": "api.js",
+   "mutation": "UNEXPECTED",
+   "caught": true,
+   "summary": "1 failed in 5.75s"
+  },
+  {
+   "test": "test_chat_page.py::test_an_answer_that_is_not_from_the_service_is_not_trusted",
+   "file": "api.js",
+   "mutation": "response.json().catch(() => ({ reply: \"x\", sources: [] }))",
+   "caught": true,
+   "summary": "1 failed in 5.68s"
+  },
+  {
+   "test": "test_chat_page.py::test_new_chat_and_reloading_both_forget_everything",
+   "file": "main.js",
+   "mutation": "  log.replaceChildren",
+   "caught": true,
+   "summary": "1 failed in 0.89s"
+  },
+  {
+   "test": "test_chat_page.py::test_the_typing_limit_and_counter_match_the_service",
+   "file": "index.html",
+   "mutation": "maxlength=\"2100\"",
+   "caught": true,
+   "summary": "1 failed in 0.69s"
+  },
+  {
+   "test": "test_chat_page.py::test_a_chat_at_the_length_limit_asks_for_a_new_one_instead_of_sending",
+   "file": "main.js",
+   "mutation": "const MAX_MESSAGES = 22;",
+   "caught": true,
+   "summary": "1 failed in 6.33s"
+  },
+  {
+   "test": "test_chat_page_accessibility.py::test_all_text_is_dark_or_light_enough_to_read",
+   "file": "chat.css",
+   "mutation": "--muted: #9aa2ab;",
+   "caught": true,
+   "summary": "1 failed, 1 passed in 1.05s"
+  },
+  {
+   "test": "test_chat_page_accessibility.py::test_all_text_is_dark_or_light_enough_to_read",
+   "file": "chat.css",
+   "mutation": "--muted: #5a626b;",
+   "caught": true,
+   "summary": "1 failed, 1 passed in 1.16s"
+  },
+  {
+   "test": "test_chat_page_accessibility.py::test_the_dark_scheme_really_is_different",
+   "file": "chat.css",
+   "mutation": "@media (prefers-color-scheme: nothing) {",
+   "caught": true,
+   "summary": "1 failed in 0.67s"
+  },
+  {
+   "test": "test_chat_page_accessibility.py::test_every_control_has_a_name_a_screen_reader_can_say",
+   "file": "index.html",
+   "mutation": "aria-label=\"Chat\"",
+   "caught": true,
+   "summary": "1 failed in 5.70s"
+  },
+  {
+   "test": "test_chat_page_accessibility.py::test_new_messages_are_announced_and_say_who_is_speaking",
+   "file": "index.html",
+   "mutation": "aria-live=\"off\"",
+   "caught": true,
+   "summary": "1 failed in 5.65s"
+  },
+  {
+   "test": "test_chat_page_accessibility.py::test_a_whole_conversation_can_be_had_with_the_keyboard_alone",
+   "file": "index.html",
+   "mutation": "aria-relevant=\"additions\"",
+   "caught": true,
+   "summary": "1 failed in 0.74s"
+  },
+  {
+   "test": "test_chat_page_accessibility.py::test_keyboard_focus_can_be_seen",
+   "file": "chat.css",
+   "mutation": "  outline: none;",
+   "caught": true,
+   "summary": "1 failed in 0.64s"
+  },
+  {
+   "test": "test_chat_page_accessibility.py::test_the_page_fits_a_narrow_screen_without_sideways_scrolling",
+   "file": "chat.css",
+   "mutation": "(removed)",
+   "caught": true,
+   "summary": "2 failed in 0.92s"
+  },
+  {
+   "test": "test_chat_page_accessibility.py::test_the_page_can_be_enlarged_to_double_size",
+   "file": "chat.css",
+   "mutation": "header,\nmain {\n  min-width: 700px;",
+   "caught": true,
+   "summary": "1 failed in 0.82s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_awkward_markdown_is_drawn_as_text_and_lists_without_running_or_loading_anything",
+   "file": "render.js",
+   "mutation": "const BULLETED = /^\\s*[-*\u2022]\\s*(.*)$/;",
+   "caught": true,
+   "summary": "1 failed in 5.83s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_a_reply_that_is_only_a_list_is_one_list",
+   "file": "render.js",
+   "mutation": "      blocks.push",
+   "caught": false,
+   "summary": "1 passed in 0.73s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_long_unbroken_text_long_titles_and_big_numbers_fit_a_narrow_screen",
+   "file": "chat.css",
+   "mutation": "(removed)",
+   "caught": true,
+   "summary": "2 failed in 0.83s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_only_https_sources_become_links",
+   "file": "render.js",
+   "mutation": "!/^https?:/i.test(source.url)",
+   "caught": true,
+   "summary": "2 failed, 4 passed in 11.52s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_a_source_with_no_title_shows_its_address",
+   "file": "render.js",
+   "mutation": "const title = source.title;",
+   "caught": true,
+   "summary": "1 failed in 5.71s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_bad_answers_leave_the_conversation_as_it_was",
+   "file": "main.js",
+   "mutation": "(removed)",
+   "caught": true,
+   "summary": "5 failed in 26.45s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_an_answer_that_never_arrives_is_given_up_with_a_plain_message",
+   "file": "api.js",
+   "mutation": "const GIVE_UP_AFTER_MS = 900_000;",
+   "caught": true,
+   "summary": "1 failed in 5.71s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_offline_is_reported_and_the_message_kept",
+   "file": "api.js",
+   "mutation": "UNEXPECTED",
+   "caught": true,
+   "summary": "1 failed in 5.68s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_double_clicks_and_a_held_enter_send_once",
+   "file": "main.js",
+   "mutation": "if (text === \"\") {",
+   "caught": false,
+   "summary": "1 passed in 1.06s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_text_typed_while_waiting_survives_a_successful_reply",
+   "file": "main.js",
+   "mutation": "  showCount();\n  setWaiting(true);\n  input.disabled = true; setTimeout(() => { i",
+   "caught": false,
+   "summary": "1 passed in 0.84s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_new_chat_cannot_be_pressed_while_a_reply_is_pending",
+   "file": "main.js",
+   "mutation": "function startNewChat() {",
+   "caught": false,
+   "summary": "1 passed in 0.82s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_a_reply_that_arrives_after_a_reload_appears_nowhere",
+   "file": "main.js",
+   "mutation": "let conversation = JSON.parse(sessionStorage.getItem('c') || '[]'); addEventList",
+   "caught": false,
+   "summary": "1 passed in 1.39s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_going_back_to_the_page_does_not_bring_the_chat_back",
+   "file": "main.js",
+   "mutation": "let conversation = JSON.parse(sessionStorage.getItem('c') || '[]'); for (const m",
+   "caught": true,
+   "summary": "1 failed in 5.82s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_pasting_more_than_the_limit_keeps_only_the_limit",
+   "file": "index.html",
+   "mutation": "(removed)",
+   "caught": true,
+   "summary": "1 failed in 0.63s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_enter_that_confirms_an_input_method_composition_does_not_send",
+   "file": "main.js",
+   "mutation": "(removed)",
+   "caught": true,
+   "summary": "1 failed in 6.03s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_the_length_limit_keeps_the_message_and_new_chat_lets_the_student_carry_on",
+   "file": "main.js",
+   "mutation": "  showCount();\n  input.focus();\n}",
+   "caught": true,
+   "summary": "1 failed in 1.44s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_new_messages_and_errors_reach_the_accessibility_tree_inside_the_log",
+   "file": "index.html",
+   "mutation": "aria-label=\"Conversation\"",
+   "caught": true,
+   "summary": "1 failed in 30.77s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_every_focusable_control_shows_a_focus_ring",
+   "file": "chat.css",
+   "mutation": "  outline: 1px dotted var(--accent);",
+   "caught": true,
+   "summary": "1 failed in 0.71s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_error_notices_and_the_focus_ring_are_readable",
+   "file": "chat.css",
+   "mutation": "  --notice: #c9c0a0;",
+   "caught": true,
+   "summary": "1 failed, 1 passed in 0.87s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_controls_are_big_enough_to_tap",
+   "file": "chat.css",
+   "mutation": "  min-height: 1rem;",
+   "caught": true,
+   "summary": "1 failed in 0.74s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_nothing_moves_for_a_student_who_asked_for_reduced_motion",
+   "file": "chat.css",
+   "mutation": "* {\n  box-sizing: border-box;\n}\n.message { animation: f 2s; }\n@keyframes f { fro",
+   "caught": true,
+   "summary": "1 failed in 0.74s"
+  },
+  {
+   "test": "test_chat_page_more.py::test_forced_colours_keep_the_focus_ring",
+   "file": "chat.css",
+   "mutation": "  outline: none; box-shadow: 0 0 0 3px var(--accent);",
+   "caught": true,
+   "summary": "1 failed in 0.64s"
+  }
+ ]
+}

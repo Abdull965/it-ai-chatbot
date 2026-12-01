@@ -1,0 +1,207 @@
+{
+ "scope": "all",
+ "results": [
+  {
+   "fix": "1",
+   "mutation": "text beside ask_student is shown",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_second_pass.py::test_with_nothing_found_no_way_of_calling_a_tool_puts_the_models_words_in_the_reply[valid"
+   ],
+   "summary": [
+    "1 failed, 257 passed, 40 xfailed in 11.83s"
+   ],
+   "seconds": 12.5
+  },
+  {
+   "fix": "3",
+   "mutation": "no look-alike folding (NFKC)",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_second_pass.py::test_personal_details_written_awkwardly_are_caught[jo.bloggs\\uff20shu.ac.uk]"
+   ],
+   "summary": [
+    "1 failed, 335 passed, 40 xfailed in 11.72s"
+   ],
+   "seconds": 12.4
+  },
+  {
+   "fix": "3",
+   "mutation": "username with a space not caught",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_second_pass.py::test_personal_details_written_awkwardly_are_caught[B"
+   ],
+   "summary": [
+    "1 failed, 347 passed, 40 xfailed in 11.79s"
+   ],
+   "seconds": 12.4
+  },
+  {
+   "fix": "3",
+   "mutation": "student id with a dash not caught",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_second_pass.py::test_personal_details_written_awkwardly_are_caught[student"
+   ],
+   "summary": [
+    "1 failed, 352 passed, 40 xfailed in 11.97s"
+   ],
+   "seconds": 12.6
+  },
+  {
+   "fix": "6",
+   "mutation": "too-long message not named",
+   "tests": "python",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "748 passed, 22 skipped, 40 xfailed in 31.20s"
+   ],
+   "seconds": 32.0
+  },
+  {
+   "fix": "6",
+   "mutation": "access log on",
+   "tests": "python",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "748 passed, 22 skipped, 40 xfailed in 31.02s"
+   ],
+   "seconds": 31.8
+  },
+  {
+   "fix": "7",
+   "mutation": "Back keeps the page as it was",
+   "tests": "browser",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "141 passed, 5 xfailed in 46.58s"
+   ],
+   "seconds": 47.7
+  },
+  {
+   "fix": "7",
+   "mutation": "only \\n splits lines",
+   "tests": "browser",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/browser/test_second_pass_page.py::test_each_common_line_ending_splits_a_reply_into_steps[chromium-CRLF]"
+   ],
+   "summary": [
+    "1 failed, 122 passed, 5 xfailed in 47.46s"
+   ],
+   "seconds": 48.5
+  },
+  {
+   "fix": "7",
+   "mutation": "bare 503 shown as unexpected",
+   "tests": "browser",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/browser/test_second_pass_page.py::test_a_503_without_a_message_of_ours_is_shown_as_busy_and_others_as_unexpected[chromium-503--text/plain-The"
+   ],
+   "summary": [
+    "1 failed, 111 passed, 5 xfailed in 46.05s"
+   ],
+   "seconds": 47.1
+  },
+  {
+   "fix": "7",
+   "mutation": "New chat button not held for tickets",
+   "tests": "browser",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/browser/test_second_pass_page.py::test_new_chat_comes_back_after_each_way_a_ticket_can_fail[chromium-503]"
+   ],
+   "summary": [
+    "1 failed, 128 passed, 5 xfailed in 48.86s"
+   ],
+   "seconds": 49.9
+  },
+  {
+   "fix": "7",
+   "mutation": "startNewChat ignores tickets on their way",
+   "tests": "browser",
+   "caught": false,
+   "exit": 0,
+   "first_failure": [],
+   "summary": [
+    "141 passed, 5 xfailed in 46.52s"
+   ],
+   "seconds": 47.6
+  },
+  {
+   "fix": "7",
+   "mutation": "refused address not marked invalid",
+   "tests": "browser",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/browser/test_second_pass_page.py::test_an_address_refused_by_the_service_is_marked_invalid_focused_and_cleared_once_corrected[chromium]"
+   ],
+   "summary": [
+    "1 failed, 139 passed, 5 xfailed in 51.45s"
+   ],
+   "seconds": 52.5
+  },
+  {
+   "fix": "7",
+   "mutation": "pilot notice after the form fields",
+   "tests": "browser",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/browser/test_second_pass_page.py::test_the_pilot_notice_and_what_is_kept_are_read_before_the_address_box[chromium]"
+   ],
+   "summary": [
+    "1 failed, 140 passed, 5 xfailed in 46.59s"
+   ],
+   "seconds": 47.6
+  },
+  {
+   "fix": "8",
+   "mutation": "odd arguments exit 0",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_second_pass.py::test_odd_arguments_print_the_instructions_and_exit_2_without_touching_the_database[[]]"
+   ],
+   "summary": [
+    "1 failed, 467 passed, 40 xfailed in 12.58s"
+   ],
+   "seconds": 13.3
+  },
+  {
+   "fix": "8",
+   "mutation": "open-ticket ceiling ignored",
+   "tests": "python",
+   "caught": true,
+   "exit": 1,
+   "first_failure": [
+    "tests/test_second_pass.py::test_when_the_open_ticket_ceiling_is_reached_the_ticket_is_refused_once_and_said_why"
+   ],
+   "summary": [
+    "1 failed, 444 passed, 40 xfailed in 12.25s"
+   ],
+   "seconds": 13.0
+  }
+ ]
+}

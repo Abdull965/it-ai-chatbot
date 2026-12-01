@@ -1,0 +1,3 @@
+﻿ordinary sentences from the flagged list still flagged now: 0 of 10 []
+of the 18 missed personal details, caught now: 13
+still missed: ['jo_bloggs at shu ac uk', 'joblogs99 at hotmail co uk', 'seven seven zero zero nine zero zero one two three', 'b 123 4567', 'passphrase is correct horse battery']

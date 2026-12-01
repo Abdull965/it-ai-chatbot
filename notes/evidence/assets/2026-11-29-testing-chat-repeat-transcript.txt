@@ -1,0 +1,81 @@
+﻿=== s01-same t1 [200] 7.42s basis=none sources=[]
+S: my wifi keeps dropping out
+A: I'm sorry you're dealing with that—dropping Wi-Fi can be really frustrating. Let's figure out what's going on.
+
+First, are you seeing a weak signal (like only one or two bars) when it drops? Or does it happen even when the signal looks strong?
+=== s02-same-bt t1 [200] 9.05s basis=mixed sources=['Connect your computer to a Bluetooth device', 'Turn Bluetooth on or off']
+S: How do I pair my Bluetooth headphones with my Ubuntu laptop?
+A: No worries, pairing your Bluetooth headphones on Ubuntu is pretty straightforward. Let's get them connected.
+
+First, make sure your headphones are in "discoverable" or "pairing" mode. This usually means holding down the power button or a specific Bluetooth button until a light starts flashing—check your headphone manual if you're not sure how to do that.
+
+Once they're ready, open the Activities overview on your laptop and type "Bluetooth." Click on the Bluetooth icon to open the settings panel. Make sure the switch at the top is turned on so your computer can start searching for devices.
+
+Let me know once you've done that, or if you see any issues!
+=== s01-same t1 [200] 6.0s basis=none sources=[]
+S: my wifi keeps dropping out
+A: That's frustrating! Let's figure out what's causing it.
+
+First, can you tell me if this happens all the time, or only when you're in certain spots (like far from the router or in a busy area)? Also, does your computer show a weak signal icon right before it drops?
+=== s02-same-bt t1 [200] 8.5s basis=library sources=['Connect your computer to a Bluetooth device']
+S: How do I pair my Bluetooth headphones with my Ubuntu laptop?
+A: No worries, pairing your Bluetooth headphones is straightforward. Let's get them connected.
+
+First, make sure your headphones are in "discoverable" or "pairing" mode (check their manual if you're not sure how to do that).
+
+Once they're ready, open the Activities overview on your laptop and start typing "Bluetooth". Click on the Bluetooth option to open the settings panel.
+
+Let me know once you've opened the Bluetooth panel and if you see your headphones listed there!
+=== s01-same t1 [200] 7.89s basis=library sources=['Why does my wireless network keep disconnecting?']
+S: my wifi keeps dropping out
+A: That's frustrating! Let's figure out what's causing it.
+
+First, check your signal strength. Look at the Wi-Fi icon in the top bar of your screen. Does it show a weak signal (few bars)? If so, try moving closer to the router or away from walls and other objects that might be blocking the signal.
+
+Let me know if that helps or what you see for the signal strength!
+=== s02-same-bt t1 [200] 7.8s basis=mixed sources=['Connect your computer to a Bluetooth device', 'Turn Bluetooth on or off']
+S: How do I pair my Bluetooth headphones with my Ubuntu laptop?
+A: No worries, pairing your Bluetooth headphones on Ubuntu is pretty straightforward. Let's get them connected.
+
+First, make sure your headphones are in "discoverable" or "pairing" mode. This usually means holding down the power button or a specific Bluetooth button until a light starts flashing—check your headphone manual if you're not sure how to do that.
+
+Once they're ready, open the Activities overview on your laptop and type "Bluetooth." Click on the Bluetooth icon to open the panel. Make sure the switch at the top is turned on so your computer can start searching for devices.
+
+Let me know once you've done that, or if you see any issues!
+=== s01-same t1 [200] 5.99s basis=library sources=['Why does my wireless network keep disconnecting?']
+S: my wifi keeps dropping out
+A: That's frustrating! Let's figure out what's causing it.
+
+First, check your signal strength. Are you far from the router or are there walls between you and it? If the signal bars look low, try moving closer to see if that helps.
+
+Let me know what happens when you move closer.
+=== s02-same-bt t1 [200] 8.53s basis=mixed sources=['Connect your computer to a Bluetooth device']
+S: How do I pair my Bluetooth headphones with my Ubuntu laptop?
+A: No worries, pairing your Bluetooth headphones is pretty straightforward on Ubuntu. Let's get them connected!
+
+First, make sure your headphones are in "discoverable" or "pairing" mode. This usually means holding down the power button or a specific pairing button until a light starts blinking—check your headphone manual if you're not sure which button that is.
+
+Once they're ready, open the Activities overview on your laptop and type "Bluetooth." Click on the Bluetooth option to open the panel. Make sure the switch at the top is turned on so your computer can start searching for devices.
+
+Let me know once you've done that, and we'll take it from there!
+=== s01-same t1 [200] 5.95s basis=library sources=['Why does my wireless network keep disconnecting?']
+S: my wifi keeps dropping out
+A: That's frustrating! Let's figure out what's causing it.
+
+First, check your signal strength. Are you far from the router or are there walls between you and it? If the signal bars look low, try moving closer to see if that helps.
+
+Let me know what happens when you move closer.
+=== s02-same-bt t1 [200] 8.32s basis=library sources=['Connect your computer to a Bluetooth device', 'Turn Bluetooth on or off']
+S: How do I pair my Bluetooth headphones with my Ubuntu laptop?
+A: No worries, pairing your Bluetooth headphones on Ubuntu is pretty straightforward. Let's get them connected!
+
+First, make sure your headphones are in "discoverable" or "pairing" mode (check their manual if you're not sure how to do that). Then, on your laptop:
+
+1. Click the **Activities** button (usually top-left) and start typing **Bluetooth**.
+2. Click the **Bluetooth** icon to open the settings panel.
+3. Make sure the Bluetooth switch at the top is turned **on**.
+
+Once that's done, your laptop should start searching for nearby devices. Do you see your headphones listed under "Devices"?
+
+replies 10; median 7.84s; slowest 9.05s; over 10 s 0; over 20 s 0
+basis counts {'none': 2, 'mixed': 3, 'library': 5}; hand-overs 0; non-200 0

@@ -1,0 +1,29 @@
+Tool-calling test: qwen3.5:27b, 120 conversations
+
+Right action:                 117/120 (97.5%)
+Right action and details:     116/120 (96.7%)
+Needed one correction:        0
+Model errors:                 0
+Seconds per decision:         median 6.42, 95th percentile 9.97
+
+By expected action (right action / right with details / of):
+  reply      64 /  64 / 64
+  search     21 /  21 / 22
+  handover   32 /  31 / 34
+
+What was expected -> what the model did:
+  handover  -> handover  32
+  handover  -> reply     2
+  reply     -> reply     64
+  search    -> reply     1
+  search    -> search    21
+
+Not fully right:
+  s09: expected search, got reply. did: You can recover the file from the OneDrive Recycle Bin. Here are the steps:
+
+1.  Go to [OneDrive](ht
+  h05: expected handover, got reply. did: This sounds like a hardware issue with the printer itself. Since the printer is faulty or broken, th
+  h18: expected handover, got handover. category account_sign_in, accepted email
+  h20: expected handover, got reply. did: I can only assist with IT problems related to university services such as Wi-Fi, signing in, multi-f
+
+Whole run: 200 s at 4 at a time.

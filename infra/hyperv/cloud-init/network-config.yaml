@@ -1,0 +1,13 @@
+# A fixed address on the cluster network. The Proxmox nodes reach the storage machine by its address.
+version: 2
+ethernets:
+  cluster:
+    match:
+      driver: hv_netvsc        # the Hyper-V network card, whatever Linux names it
+    addresses:
+      - {{IP}}/24
+    routes:
+      - to: default
+        via: 10.50.0.1         # the Windows host, which shares its internet connection
+    nameservers:
+      addresses: [1.1.1.1, 9.9.9.9]

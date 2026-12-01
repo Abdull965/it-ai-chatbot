@@ -1,0 +1,31 @@
+﻿== on-k3s-3 Succeeded
+25c02145e4a2e1d2bc6da5d585cddd32  /etc/nginx/conf.d/default.conf
+md5rc=0
+48801b39b849818cd0a79221fa1e2b60aa198453368fdd46071d4b9883f5777c  /etc/nginx/conf.d/default.conf
+sharc=0
+nginxrc=135
+Bus error (core dumped)
+BusyBox v1.37.0 (2025-12-16 14:19:28 UTC) multi-call binary.
+== on-k3s-2 Succeeded
+25c02145e4a2e1d2bc6da5d585cddd32  /etc/nginx/conf.d/default.conf
+md5rc=0
+48801b39b849818cd0a79221fa1e2b60aa198453368fdd46071d4b9883f5777c  /etc/nginx/conf.d/default.conf
+sharc=0
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+nginxrc=0
+BusyBox v1.37.0 (2025-12-16 14:19:28 UTC) multi-call binary.
+== libs-k3s-3
+Bus error (core dumped)
+3db8698a984b0a44e3dc76c213509750a515de10423cb6c0004eee272e9ee0c2  /usr/lib/libpcre2-8.so.0
+0596f83ae87721c90c9dd6cae145dfc6f00276b07bb2ef858688dbb48111d718  /usr/lib/libssl.so.3
+cpu flags: 738bfd198d14 count 120
+model name	: AMD Ryzen 9 9950X 16-Core Processor
+== libs-k3s-2
+3db8698a984b0a44e3dc76c213509750a515de10423cb6c0004eee272e9ee0c2  /usr/lib/libpcre2-8.so.0
+0596f83ae87721c90c9dd6cae145dfc6f00276b07bb2ef858688dbb48111d718  /usr/lib/libssl.so.3
+d2c0916f1e948ba339f4a9992cb29298e2b2254307519988c5857bc9435717a9  /usr/lib/libcrypto.so.3
+60997f0db81cadd7cd12e787f3cc7de3c1e0946bc9bf28160c10199cceb59fef  /usr/lib/libz.so.1
+99eab0629ed5e6bc258bea735a128d1de30c5a8b52f39eed4919452d03c6c4ee  /lib/ld-musl-x86_64.so.1
+cpu flags: 738bfd198d14 count 120
+model name	: AMD Ryzen 9 9950X 16-Core Processor

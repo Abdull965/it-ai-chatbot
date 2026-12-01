@@ -1,0 +1,4 @@
+﻿.notice shown: 'The IT help assistant is not available at the moment. Please try again in a minute.'
+.
+2 passed in 8.90s
+

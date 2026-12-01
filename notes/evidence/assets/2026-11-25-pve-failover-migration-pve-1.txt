@@ -1,0 +1,13 @@
+﻿2026-11-25T09:46:50+00:00 pve-1 pve-ha-lrm[7954]: starting service vm:103
+2026-11-25T09:46:50+00:00 pve-1 pve-ha-lrm[7955]: start VM 103: UPID:pve-1:00001F13:00027378:6B06AE8A:qmstart:103:root@pam:
+2026-11-25T09:46:50+00:00 pve-1 pve-ha-lrm[7954]: <root@pam> starting task UPID:pve-1:00001F13:00027378:6B06AE8A:qmstart:103:root@pam:
+2026-11-25T09:46:51+00:00 pve-1 pve-ha-lrm[7955]: VM 103 started with PID 8011.
+2026-11-25T09:46:51+00:00 pve-1 pve-ha-lrm[7954]: <root@pam> end task UPID:pve-1:00001F13:00027378:6B06AE8A:qmstart:103:root@pam: OK
+2026-11-25T09:46:51+00:00 pve-1 pve-ha-lrm[7954]: service status vm:103 started
+2026-11-25T09:49:01+00:00 pve-1 pve-ha-lrm[8782]: <root@pam> starting task UPID:pve-1:0000224F:0002A67A:6B06AF0C:qmigrate:103:root@pam:
+2026-11-25T09:49:03+00:00 pve-1 pve-ha-lrm[8783]: migration problems
+2026-11-25T09:49:03+00:00 pve-1 pve-ha-lrm[8782]: <root@pam> end task UPID:pve-1:0000224F:0002A67A:6B06AF0C:qmigrate:103:root@pam: migration problems
+2026-11-25T09:49:03+00:00 pve-1 pve-ha-lrm[8782]: service vm:103 not moved (migration error)
+2026-11-25T09:49:20+00:00 pve-1 pve-ha-lrm[8938]: <root@pam> starting task UPID:pve-1:000022EB:0002ADFC:6B06AF20:qmigrate:103:root@pam:
+2026-11-25T09:49:25+00:00 pve-1 pve-ha-lrm[8938]: Task 'UPID:pve-1:000022EB:0002ADFC:6B06AF20:qmigrate:103:root@pam:' still active, waiting
+2026-11-25T09:49:29+00:00 pve-1 pve-ha-lrm[8938]: <root@pam> end task UPID:pve-1:000022EB:0002ADFC:6B06AF20:qmigrate:103:root@pam: OK

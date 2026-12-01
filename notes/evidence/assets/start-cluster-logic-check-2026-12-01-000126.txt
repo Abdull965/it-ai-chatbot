@@ -1,0 +1,36 @@
+﻿
+Check                                                                           Result Detail                                                                                                           
+-----                                                                           ------ ------                                                                                                           
+The cluster as it is now passes                                                 PASS   error: ; fake time 20 s; lease reads 5; Cluster is up after 20 s: 3 nodes Ready, 7 volumes healthy, the chatbot  
+                                                                                       answering.                                                                                                       
+A node is believed only after two lease renewals (3 different times seen)       PASS   error: ; fake time 20 s; lease reads 5; Cluster is up after 20 s: 3 nodes Ready, 7 volumes healthy, the chatbot  
+                                                                                       answering.                                                                                                       
+Ready but no lease renewed (the old-answer case) fails                          PASS   error: Only 0 of 3 Kubernetes nodes are signing in after 10 minutes, although all are listed as Ready.; fake     
+                                                                                       time 600 s; lease reads 120;                                                                                     
+One node not renewing fails (2 of 3)                                            PASS   error: Only 2 of 3 Kubernetes nodes are signing in after 10 minutes, although all are listed as Ready.; fake     
+                                                                                       time 600 s; lease reads 120;                                                                                     
+A node with no lease at all fails (2 of 3)                                      PASS   error: Only 2 of 3 Kubernetes nodes are signing in after 10 minutes, although all are listed as Ready.; fake     
+                                                                                       time 600 s; lease reads 120;                                                                                     
+A NotReady node fails before the lease wait                                     PASS   error: Only 2 of 3 Kubernetes nodes are Ready after 10 minutes.; fake time 600 s; lease reads 0;                 
+A cordoned but Ready node is accepted                                           FAIL   error: Only 2 of 3 Kubernetes nodes are Ready after 10 minutes.; fake time 600 s; lease reads 0;                 
+Detached volume whose last user failed: not counted (passes)                    PASS   error: ; fake time 20 s; lease reads 5; Cluster is up after 20 s: 3 nodes Ready, 7 volumes healthy, the chatbot  
+                                                                                       answering.                                                                                                       
+Detached volume with two finished users: passes                                 PASS   error: ; fake time 20 s; lease reads 5; Cluster is up after 20 s: 3 nodes Ready, 7 volumes healthy, the chatbot  
+                                                                                       answering.                                                                                                       
+Detached volume that a pod is waiting for: fails after 20 minutes               PASS   error: Storage is not healthy after 20 minutes (1 of 7 volumes).; fake time 1220 s; lease reads 5;               
+Detached volume with one finished and one waiting pod: fails                    PASS   error: Storage is not healthy after 20 minutes (1 of 7 volumes).; fake time 1220 s; lease reads 5;               
+Degraded volume in use: fails                                                   PASS   error: Storage is not healthy after 20 minutes (1 of 7 volumes).; fake time 1220 s; lease reads 5;               
+Detached volume whose pod says Running: fails                                   PASS   error: Storage is not healthy after 20 minutes (1 of 7 volumes).; fake time 1220 s; lease reads 5;               
+Faulted volume (all copies lost) whose user has finished: fails                 PASS   error: Storage is not healthy after 20 minutes (1 of 7 volumes).; fake time 1220 s; lease reads 5;               
+Detached volume with no pod recorded at all: passes (nothing is waiting for it) PASS   error: ; fake time 20 s; lease reads 5; Cluster is up after 20 s: 3 nodes Ready, 7 volumes healthy, the chatbot  
+                                                                                       answering.                                                                                                       
+No answer from storage: fails                                                   PASS   error: Storage is not healthy after 20 minutes (0 of 0 volumes).; fake time 1220 s; lease reads 5;               
+Chatbot installed but not ready: fails after 15 minutes with the code           PASS   error: The nodes and storage are up, but the chatbot does not answer after 15 minutes                            
+                                                                                       (https://chat.eam.test/readyz gave '503').; fake time 920 s; lease reads 5;                                      
+Chatbot installed but unreachable: fails with the code                          PASS   error: The nodes and storage are up, but the chatbot does not answer after 15 minutes                            
+                                                                                       (https://chat.eam.test/readyz gave '000').; fake time 920 s; lease reads 5;                                      
+Chatbot not installed yet: the request is skipped and the script passes         PASS   error: ; fake time 20 s; lease reads 5; Cluster is up after 20 s: 3 nodes Ready, 7 volumes healthy.              
+Every outside command was answered by a fake                                    PASS                                                                                                                    
+
+
+

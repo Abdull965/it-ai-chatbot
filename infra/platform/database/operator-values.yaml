@@ -1,0 +1,31 @@
+# Settings for the database operator (CloudNativePG), the program that promotes another database copy
+# when the main one fails.
+#
+# Two copies, never on the same node. With one copy, a node that took both the operator and the
+# database's main copy with it left two healthy database copies waiting until that node came back:
+# the chatbot answered nothing for 3 min 44 s (notes/evidence/2026-11-25.md, 18:16).
+# Only one copy acts at a time; the other takes over when the first stops renewing its claim
+# (the chart already starts the operator with --leader-elect).
+#
+# This is not instant. Measured on 2026-11-29 after a node's power was cut: the second copy took
+# charge after 28 s, but then waited for Kubernetes to mark the dead node's database copy as not
+# ready, and the new main copy was in place 70 s after the cut. Most of that is Kubernetes noticing
+# the node has gone (a setting for the whole cluster, left at its default), not the operator.
+replicaCount: 2
+
+# An upgrade replaces one copy at a time without starting an extra one first. The default starts
+# the extra one first, and with a node down there is no third node to put it on (see the rule
+# below), so the upgrade, and the build script waiting on it, would hang.
+updateStrategy:
+  type: RollingUpdate
+  rollingUpdate:
+    maxSurge: 0
+    maxUnavailable: 1
+
+affinity:
+  podAntiAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      - topologyKey: kubernetes.io/hostname
+        labelSelector:
+          matchLabels:
+            app.kubernetes.io/name: cloudnative-pg

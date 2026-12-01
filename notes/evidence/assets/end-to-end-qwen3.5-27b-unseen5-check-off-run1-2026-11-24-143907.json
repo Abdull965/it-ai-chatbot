@@ -1,0 +1,3370 @@
+{
+  "model": "qwen3.5:27b",
+  "label": "unseen5-check-off-run1",
+  "started": "2026-11-24-143907",
+  "cases": "E:\\Project\\services\\chat\\evals\\end_to_end\\cases-5.jsonl",
+  "page_check": "off",
+  "results": [
+    {
+      "id": "u5-nm-01",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.87,
+      "reply": "Based on the help pages, here are the steps to change your password on your laptop:\n\n1.  Open the **Activities** overview and start typing **System**.\n2.  Select **Settings ▸ System** from the results to open the System panel.\n3.  Select **Users** to open the Users panel.\n4.  Click the label `·····` next to **Password**.\n5.  Enter your **current password**, then type your **new password**.\n6.  Enter your new password again in the **Verify New Password** field.\n    *   *Note: You can press the icon to automatically generate a random password if you prefer.*\n7.  Click **Change**.\n\nOnce updated, your login keyring password will automatically be updated to match your new login password.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/user-changepassword.html",
+        "https://help.gnome.org/gnome-help/user-autologin.html",
+        "https://help.gnome.org/gnome-help/power-suspendfail.html",
+        "https://help.gnome.org/gnome-help/user-add.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my uni password expired this morning and it wont let me sign in to anything. how do i change my password? on my laptop rn",
+          "nearest_distance": 0.34258472754026836,
+          "kept": [
+            "https://help.gnome.org/gnome-help/user-changepassword.html",
+            "https://help.gnome.org/gnome-help/user-changepassword.html",
+            "https://help.gnome.org/gnome-help/user-autologin.html",
+            "https://help.gnome.org/gnome-help/power-suspendfail.html",
+            "https://help.gnome.org/gnome-help/user-add.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages, here are the steps to change your password on your laptop:\n\n1.  Open the **Activities** overview and start typing **System**.\n2.  Select **Settings ▸ System** from the results to open the System panel.\n3.  Select **Users** to open the Users panel.\n4.  Click the label `·····` next to **Password**.\n5.  Enter your **current password**, then type your **new password**.\n6.  Enter your new password again in the **Verify New Password** field.\n    *   *Note: You can press the icon to automatically generate a random password if you prefer.*\n7.  Click **Change**.\n\nOnce updated, your login keyring password will automatically be updated to match your new login password.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-02",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.36,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "category": "wifi",
+        "problem_summary": "Student cannot connect to eduroam Wi-Fi on their laptop; the connection repeatedly asks for a password which is known to be correct as they can log into Blackboard on their phone.",
+        "steps_tried": [
+          "Verified password by logging into Blackboard on a phone"
+        ]
+      },
+      "searches": 2,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "cant get on eduroam with my laptop\nit keeps asking for my password again n again, and I know its right because I can log into blackboard on my phone with it",
+          "nearest_distance": 0.4429454071391441,
+          "kept": []
+        },
+        {
+          "stage": "within distance",
+          "query": "eduroam password loop laptop",
+          "nearest_distance": 0.5262911555072352,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "eduroam password loop laptop"
+              }
+            }
+          ]
+        },
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student cannot connect to eduroam Wi-Fi on their laptop; the connection repeatedly asks for a password which is known to be correct as they can log into Blackboard on their phone.",
+                "category": "wifi",
+                "steps_tried": [
+                  "Verified password by logging into Blackboard on a phone"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-03",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 4.91,
+      "reply": "To connect to the university VPN from home, follow these steps based on the available information:\n\n1. **Find out the connection details**: Contact the person in charge of the university's VPN to get the specific connection details and determine which type of VPN client you need.\n\n2. **Install necessary software**:\n   - Open the Activities overview and start typing \"Network\".\n   - Click on \"Network\" to open the panel.\n   - If a NetworkManager package is available for your VPN type, search for it in the software installer application and install it.\n   - If no NetworkManager package exists, download and install the required client software from the provider of the university's VPN.\n\n3. **Set up the VPN connection**:\n   - Click the \"+\" button next to the \"VPN\" section in the Network panel to add a new connection.\n   - Choose the type of VPN connection you have.\n   - Fill in the provided VPN connection details and press \"Add\".\n\n4. **Connect to the VPN**:\n   - Open the system menu from the right side of the top bar.\n   - Click on the VPN connection and select \"Connect\".\n   - Enter your password if prompted.\n   - Once connected, you will see a lock-shaped icon in the top bar.\n\n5. **Troubleshooting**: If the connection fails, double-check the VPN settings by selecting the VPN connection from the list in the Network panel and reviewing the settings.\n\n6. **Disconnecting**: To disconnect, click the system menu on the top bar and select \"Turn Off\" under your VPN connection name.\n\nIf you encounter any issues or need further assistance, feel free to ask!",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-vpn-connect.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "How do I connect to the university VPN from home? I need it to get into some of the library databases off campus.",
+          "nearest_distance": 0.33164437692431603,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-vpn-connect.html",
+            "https://help.gnome.org/gnome-help/net-vpn-connect.html",
+            "https://help.gnome.org/gnome-help/net-vpn-connect.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To connect to the university VPN from home, follow these steps based on the available information:\n\n1. **Find out the connection details**: Contact the person in charge of the university's VPN to get the specific connection details and determine which type of VPN client you need.\n\n2. **Install necessary software**:\n   - Open the Activities overview and start typing \"Network\".\n   - Click on \"Network\" to open the panel.\n   - If a NetworkManager package is available for your VPN type, search for it in the software installer application and install it.\n   - If no NetworkManager package exists, download and install the required client software from the provider of the university's VPN.\n\n3. **Set up the VPN connection**:\n   - Click the \"+\" button next to the \"VPN\" section in the Network panel to add a new connection.\n   - Choose the type of VPN connection you have.\n   - Fill in the provided VPN connection details and press \"Add\".\n\n4. **Connect to the VPN**:\n   - Open the system menu from the right side of the top bar.\n   - Click on the VPN connection and select \"Connect\".\n   - Enter your password if prompted.\n   - Once connected, you will see a lock-shaped icon in the top bar.\n\n5. **Troubleshooting**: If the connection fails, double-check the VPN settings by selecting the VPN connection from the list in the Network panel and reviewing the settings.\n\n6. **Disconnecting**: To disconnect, click the system menu on the top bar and select \"Turn Off\" under your VPN connection name.\n\nIf you encounter any issues or need further assistance, feel free to ask!",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-04",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 1.76,
+      "reply": "To clear the paper jam on the printer in Adsetts Library:\n\n1. Open one of the printer’s panels to locate the jammed paper inside.\n2. Firmly but carefully pull the jammed paper out of the printer’s feeding mechanism.\n3. Once the jam is cleared, press the printer’s resume button to start printing again.\n4. If that doesn’t work, try turning the printer off and then on again, and restart your print job.\n\nIf you’re unsure or the issue persists, let me know and I can arrange for IT staff to assist.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/printing-paperjam.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "printer in the adsetts library jammed halfway through printing my dissertation, how do i clear the paper jam?? its the big one on level 2",
+          "nearest_distance": 0.3033755602460838,
+          "kept": [
+            "https://help.gnome.org/gnome-help/printing-paperjam.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To clear the paper jam on the printer in Adsetts Library:\n\n1. Open one of the printer’s panels to locate the jammed paper inside.\n2. Firmly but carefully pull the jammed paper out of the printer’s feeding mechanism.\n3. Once the jam is cleared, press the printer’s resume button to start printing again.\n4. If that doesn’t work, try turning the printer off and then on again, and restart your print job.\n\nIf you’re unsure or the issue persists, let me know and I can arrange for IT staff to assist.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-05",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.95,
+      "reply": "Here are the steps to cancel or release your print job from a library printer:\n\n1.  Open the **Activities** overview on your laptop and start typing **Printers**.\n2.  Click **Printers** to open the panel.\n3.  Click the button next to the specific library printer that shows the number of jobs waiting.\n4.  To cancel the job, click the **stop button**.\n5.  If you want to pause or release it instead, click the corresponding **pause** or **release** button in the jobs dialog.\n\nIf clicking the stop button doesn't work:\n*   Try holding down the **cancel button** on the physical printer itself.\n*   As a last resort for large jobs that won't cancel, you can remove the paper from the printer's input tray (be careful not to pull hard if it resists). The printer should stop, and you can then try cancelling again or turning the printer off and on.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/printing-cancel-job.html",
+        "https://help.gnome.org/gnome-help/printing-paperjam.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "i sent my essay to print from my laptop\none of the library ones. walked up to it and nothing came out, how do i release the print job? or cancel it so i dont get charged twice",
+          "nearest_distance": 0.3152280670132557,
+          "kept": [
+            "https://help.gnome.org/gnome-help/printing-cancel-job.html",
+            "https://help.gnome.org/gnome-help/printing-cancel-job.html",
+            "https://help.gnome.org/gnome-help/printing-cancel-job.html",
+            "https://help.gnome.org/gnome-help/printing-cancel-job.html",
+            "https://help.gnome.org/gnome-help/printing-paperjam.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Here are the steps to cancel or release your print job from a library printer:\n\n1.  Open the **Activities** overview on your laptop and start typing **Printers**.\n2.  Click **Printers** to open the panel.\n3.  Click the button next to the specific library printer that shows the number of jobs waiting.\n4.  To cancel the job, click the **stop button**.\n5.  If you want to pause or release it instead, click the corresponding **pause** or **release** button in the jobs dialog.\n\nIf clicking the stop button doesn't work:\n*   Try holding down the **cancel button** on the physical printer itself.\n*   As a last resort for large jobs that won't cancel, you can remove the paper from the printer's input tray (be careful not to pull hard if it resists). The printer should stop, and you can then try cancelling again or turning the printer off and on.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-06",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 1.55,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "category": "printing",
+        "problem_summary": "Student wants to check their remaining print credit balance before printing 80 pages.",
+        "steps_tried": []
+      },
+      "searches": 2,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how do i check how much print credit is left on my student account? want to know before i print 80 pages",
+          "nearest_distance": 0.3679312405708913,
+          "kept": [
+            "https://help.gnome.org/gnome-help/printing-inklevel.html",
+            "https://help.gnome.org/gnome-help/disk-capacity.html"
+          ]
+        },
+        {
+          "stage": "within distance",
+          "query": "check print credit balance student account",
+          "nearest_distance": 0.4897848671802876,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "check print credit balance student account"
+              }
+            }
+          ]
+        },
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student wants to check their remaining print credit balance before printing 80 pages.",
+                "category": "printing"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-07",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 3.99,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "category": "printing",
+        "problem_summary": "Student printed a poster on a campus color printer which came out with lines and wrong colors. Student is requesting a refund for the print credit used.",
+        "steps_tried": [
+          "None yet, student is asking about refund and troubleshooting"
+        ]
+      },
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "printed my poster on the campus colour printer and it came out with lines and the wrong colours all over it. can i get my print credit back?",
+          "nearest_distance": 0.39508805450624374,
+          "kept": [
+            "https://help.gnome.org/gnome-help/printing-streaks.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "I can help you troubleshoot the printing issue, but I cannot process refunds for print credits. Refunds require assistance from IT staff.\n\nRegarding the lines and wrong colors on your poster, here are the steps to try:\n\n1.  **Check Ink/Toner:** The printer may have run out of one color of ink or toner. Check the supply levels and replace the cartridge if necessary.\n2.  **Clean the Print Head:** If you are using an inkjet printer, the print head might be dirty or blocked. Try cleaning it according to the printer's manual.\n3.  **Align the Print Head:** If the lines are jagged or not straight, you may need to align the print head. Refer to the printer's instruction manual for details on how to do this.\n\nSince you also asked about getting your print credit back, I will arrange for a member of IT staff to assist you with that request.",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student printed a poster on a campus color printer which came out with lines and wrong colors. Student is requesting a refund for the print credit used.",
+                "steps_tried": [
+                  "None yet, student is asking about refund and troubleshooting"
+                ],
+                "category": "printing"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-08",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.32,
+      "reply": "Based on the help pages, here are the steps to print double-sided:\n\n1.  Open your document and press **Ctrl+P** to open the print dialog (do this from your computer before going to the printer).\n2.  Go to the **Page Setup** tab in the Print window.\n3.  Look for the **Two-sided** drop-down list and choose an option.\n4.  If the option is disabled or greyed out, two-sided printing is not available for that specific printer.\n\nNote: The availability of these options depends on the type of printer you are using and the application you are in. You may need to experiment with different printers to see which ones support this feature.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/printing-2sided.html",
+        "https://help.gnome.org/gnome-help/printing-booklet-singlesided.html",
+        "https://help.gnome.org/gnome-help/printing-booklet-duplex.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how do you print double sided on the library printers?? theres no option when i release it at the machine",
+          "nearest_distance": 0.3211139932582163,
+          "kept": [
+            "https://help.gnome.org/gnome-help/printing-2sided.html",
+            "https://help.gnome.org/gnome-help/printing-booklet-singlesided.html",
+            "https://help.gnome.org/gnome-help/printing-booklet-duplex.html",
+            "https://help.gnome.org/gnome-help/printing-booklet-duplex.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages, here are the steps to print double-sided:\n\n1.  Open your document and press **Ctrl+P** to open the print dialog (do this from your computer before going to the printer).\n2.  Go to the **Page Setup** tab in the Print window.\n3.  Look for the **Two-sided** drop-down list and choose an option.\n4.  If the option is disabled or greyed out, two-sided printing is not available for that specific printer.\n\nNote: The availability of these options depends on the type of printer you are using and the application you are in. You may need to experiment with different printers to see which ones support this feature.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-09",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 4.32,
+      "reply": "To check how much disk space is left on your device (which might be affecting your OneDrive sync or local storage), you can use one of the following methods:\n\n1.  **Using the Usage application:**\n    *   Open the **Usage** application from the Activities overview.\n    *   Select the **Storage** tab to view the system’s total Used and Available disk space, as well as usage by the Operating System and user directories.\n\n2.  **Using Disk Usage Analyzer:**\n    *   Open **Disk Usage Analyzer** from the Activities overview.\n    *   The window will display a list of file locations with their usage and capacity.\n    *   Click an item to view a detailed summary, or use the menu button to select **Scan Folder…** for a different location.\n\n3.  **Using System Monitor:**\n    *   Open the **System Monitor** application from the Activities overview.\n    *   Select the **File Systems** tab to view partitions and disk space usage (Total, Free, Available, and Used).\n\n**If your disk is too full:**\n*   Delete files that aren't important or won't be used anymore.\n*   Make backups of important files you don't need immediately and delete them from the hard drive.\n\n*Note: The provided help pages explain how to check local disk space on your computer. They do not contain specific information regarding OneDrive cloud storage limits for students or how to check OneDrive's specific quota online.*",
+      "sources": [
+        "https://help.gnome.org/gnome-help/disk-capacity.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my uni onedrive says its nearly full, how do I check how much space is left and what the limit is for students",
+          "nearest_distance": 0.3677601968170022,
+          "kept": [
+            "https://help.gnome.org/gnome-help/disk-capacity.html",
+            "https://help.gnome.org/gnome-help/disk-capacity.html",
+            "https://help.gnome.org/gnome-help/disk-capacity.html",
+            "https://help.gnome.org/gnome-help/disk-capacity.html",
+            "https://help.gnome.org/gnome-help/disk-capacity.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To check how much disk space is left on your device (which might be affecting your OneDrive sync or local storage), you can use one of the following methods:\n\n1.  **Using the Usage application:**\n    *   Open the **Usage** application from the Activities overview.\n    *   Select the **Storage** tab to view the system’s total Used and Available disk space, as well as usage by the Operating System and user directories.\n\n2.  **Using Disk Usage Analyzer:**\n    *   Open **Disk Usage Analyzer** from the Activities overview.\n    *   The window will display a list of file locations with their usage and capacity.\n    *   Click an item to view a detailed summary, or use the menu button to select **Scan Folder…** for a different location.\n\n3.  **Using System Monitor:**\n    *   Open the **System Monitor** application from the Activities overview.\n    *   Select the **File Systems** tab to view partitions and disk space usage (Total, Free, Available, and Used).\n\n**If your disk is too full:**\n*   Delete files that aren't important or won't be used anymore.\n*   Make backups of important files you don't need immediately and delete them from the hard drive.\n\n*Note: The provided help pages explain how to check local disk space on your computer. They do not contain specific information regarding OneDrive cloud storage limits for students or how to check OneDrive's specific quota online.*",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-10",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 3.02,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "category": "storage_files",
+        "problem_summary": "Student accidentally deleted a folder from their university OneDrive and it is not appearing in the recycle bin on their laptop. They need assistance recovering the lost files.",
+        "steps_tried": [
+          "Checked the recycle bin on the laptop"
+        ]
+      },
+      "searches": 2,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "deleted a whole folder from my university onedrive by accident and its not in the bin on my laptop, how do i recover it",
+          "nearest_distance": 0.3693729139672448,
+          "kept": [
+            "https://help.gnome.org/gnome-help/files-recover.html",
+            "https://help.gnome.org/gnome-help/disk-repair.html"
+          ]
+        },
+        {
+          "stage": "within distance",
+          "query": "recover deleted folder OneDrive university",
+          "nearest_distance": 0.4362953413412902,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "The search results provided cover recovering files from the local computer's Trash (Files application) and repairing damaged filesystems, but they do not contain specific instructions for recovering folders deleted from **OneDrive**.\n\nSince the current passages do not address your specific problem with OneDrive, I will search the help pages again for information on recovering deleted items from OneDrive.",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "recover deleted folder OneDrive university"
+              }
+            }
+          ]
+        },
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student accidentally deleted a folder from their university OneDrive and it is not appearing in the recycle bin on their laptop. They need assistance recovering the lost files.",
+                "steps_tried": [
+                  "Checked the recycle bin on the laptop"
+                ],
+                "category": "storage_files"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-11",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 1.45,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "category": "software",
+        "problem_summary": "Student cannot install Python on a campus PC in the Owen building due to lack of administrator privileges.",
+        "steps_tried": [
+          "Attempted to install Python on campus PC"
+        ]
+      },
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "the campus PC in the Owen building wont let me install python, says i need administrator privileges. how do i get them",
+          "nearest_distance": 0.43816021253328497,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student cannot install Python on a campus PC in the Owen building due to lack of administrator privileges.",
+                "steps_tried": [
+                  "Attempted to install Python on campus PC"
+                ],
+                "category": "software"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-12",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 1.07,
+      "reply": "Based on the help pages provided:\n\n1.  Support for online services requires specific development, so only the account types currently listed are supported.\n2.  If you wish to add support for your university email service (which is not currently listed), you need to contact the developers via their issue tracker.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/accounts-provider-not-available.html",
+        "https://help.gnome.org/gnome-help/user-autologin.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "trying to add my uni email to the mail app on my linux laptop, its not one of the account types in the list. why is my account type not there",
+          "nearest_distance": 0.3361311750255426,
+          "kept": [
+            "https://help.gnome.org/gnome-help/accounts-provider-not-available.html",
+            "https://help.gnome.org/gnome-help/user-autologin.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages provided:\n\n1.  Support for online services requires specific development, so only the account types currently listed are supported.\n2.  If you wish to add support for your university email service (which is not currently listed), you need to contact the developers via their issue tracker.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-13",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 1.38,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "category": "software",
+        "problem_summary": "Student wants to change default mail app from Thunderbird to Outlook, but Outlook reports their SHU account is not licensed for the desktop app.",
+        "steps_tried": [
+          "Attempted to use Outlook with student email"
+        ]
+      },
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how do i change which mail app opens so that email links on my laptop go to outlook with my student email instead of thunderbird. outlook keeps saying my shu account isnt licensed for the desktop app",
+          "nearest_distance": 0.349210506395241,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-default-email.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student wants to change default mail app from Thunderbird to Outlook, but Outlook reports their SHU account is not licensed for the desktop app.",
+                "steps_tried": [
+                  "Attempted to use Outlook with student email"
+                ],
+                "category": "software"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-14",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 1.77,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "category": "multi_factor",
+        "problem_summary": "Student lost their phone with the only copy of the authenticator app and cannot complete multi-factor authentication to sign in to their student account. They need to register a new device for MFA.",
+        "steps_tried": [
+          "Confirmed no backup phone number or alternative method for receiving codes"
+        ]
+      },
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "i lost my phone and now i cant do the multi factor thing to sign in to my student account\nno, the authenticator app was only on that phone. how do i add a new phone to my account",
+          "nearest_distance": 0.42948993581891737,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student lost their phone with the only copy of the authenticator app and cannot complete multi-factor authentication to sign in to their student account. They need to register a new device for MFA.",
+                "steps_tried": [
+                  "Confirmed no backup phone number or alternative method for receiving codes"
+                ],
+                "category": "multi_factor"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-15",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.1,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "category": "multi_factor",
+        "problem_summary": "Student needs to remove an old phone from their university multi-factor authentication setup after getting a new phone, as codes are still being sent to the old device.",
+        "steps_tried": []
+      },
+      "searches": 2,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "got a new phone, how do i remove my old one from my university multi factor sign-in so it stops sending codes there",
+          "nearest_distance": 0.4861257092802834,
+          "kept": []
+        },
+        {
+          "stage": "within distance",
+          "query": "remove old device multi-factor authentication sign-in",
+          "nearest_distance": 0.47565925121305885,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "remove old device multi-factor authentication sign-in"
+              }
+            }
+          ]
+        },
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student needs to remove an old phone from their university multi-factor authentication setup after getting a new phone, as codes are still being sent to the old device.",
+                "category": "multi_factor",
+                "steps_tried": []
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-16",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 1.53,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "category": "account_sign_in",
+        "problem_summary": "Student's university account is locked due to multiple incorrect password attempts and needs to be unlocked or reset.",
+        "steps_tried": [
+          "Attempted to log in with password multiple times"
+        ]
+      },
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my uni account is locked after i typed the wrong password too many times. how long until i can log in again or can i change the password myself",
+          "nearest_distance": 0.36119642186377676,
+          "kept": [
+            "https://help.gnome.org/gnome-help/user-changepassword.html",
+            "https://help.gnome.org/gnome-help/session-screenlocks.html",
+            "https://help.gnome.org/gnome-help/user-changepassword.html",
+            "https://help.gnome.org/gnome-help/user-autologin.html",
+            "https://help.gnome.org/gnome-help/net-wireless-noconnection.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student's university account is locked due to multiple incorrect password attempts and needs to be unlocked or reset.",
+                "steps_tried": [
+                  "Attempted to log in with password multiple times"
+                ],
+                "category": "account_sign_in"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-17",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.17,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "category": "account_sign_in",
+        "problem_summary": "Student is unable to create a new password for their SHU account as it keeps being rejected without a clear reason.",
+        "steps_tried": [
+          "Attempted to create multiple new passwords"
+        ]
+      },
+      "searches": 2,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "what counts as a good password for my shu account?? it keeps rejecting every new one i try with no reason",
+          "nearest_distance": 0.4414196014404297,
+          "kept": []
+        },
+        {
+          "stage": "within distance",
+          "query": "password requirements SHU account",
+          "nearest_distance": 0.4366176758005449,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "password requirements SHU account"
+              }
+            }
+          ]
+        },
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student is unable to create a new password for their SHU account as it keeps being rejected without a clear reason.",
+                "category": "account_sign_in",
+                "steps_tried": [
+                  "Attempted to create multiple new passwords"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-18",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.05,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "category": "hardware",
+        "problem_summary": "Projector in lecture theatre 2 (Cantor) not displaying the student's laptop screen for an upcoming presentation.",
+        "steps_tried": []
+      },
+      "searches": 2,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "The projector in lecture theatre 2 in Cantor won't show my laptop screen. How do I share my desktop to it? Presenting in 10 mins!!",
+          "nearest_distance": 0.4203402901100428,
+          "kept": []
+        },
+        {
+          "stage": "within distance",
+          "query": "projector connect laptop screen sharing lecture theatre",
+          "nearest_distance": 0.5130589023898688,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "projector connect laptop screen sharing lecture theatre"
+              }
+            }
+          ]
+        },
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Projector in lecture theatre 2 (Cantor) not displaying the student's laptop screen for an upcoming presentation.",
+                "category": "hardware",
+                "steps_tried": []
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-19",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 3.09,
+      "reply": "Based on the search results, here are the steps to troubleshoot the no sound issue:\n\n1.  **Check Speaker Power and Volume:** Ensure the external speakers are turned on and their volume is turned up.\n2.  **Verify Cable Connections:** Make sure the speaker cable is securely plugged into the \"output\" audio socket on the computer (usually light green).\n3.  **Try a Different Socket:** If the computer has multiple audio sockets, try connecting the speaker cable to a different one, as some sound cards switch between input and output sockets depending on the operating system.\n4.  **Check Speaker Input:** Ensure the audio cable is securely plugged into the back of the speakers, noting that some speakers have more than one input.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/sound-nosound.html"
+      ],
+      "handover": null,
+      "searches": 2,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "no sound coming from the speakers in the seminar room when i play a video on the lectern pc. volume is up",
+          "nearest_distance": 0.42857498782050407,
+          "kept": []
+        },
+        {
+          "stage": "within distance",
+          "query": "seminar room PC no sound speakers video",
+          "nearest_distance": 0.41202775168252537,
+          "kept": [
+            "https://help.gnome.org/gnome-help/sound-nosound.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "seminar room PC no sound speakers video"
+              }
+            }
+          ]
+        },
+        {
+          "text": "Based on the search results, here are the steps to troubleshoot the no sound issue:\n\n1.  **Check Speaker Power and Volume:** Ensure the external speakers are turned on and their volume is turned up.\n2.  **Verify Cable Connections:** Make sure the speaker cable is securely plugged into the \"output\" audio socket on the computer (usually light green).\n3.  **Try a Different Socket:** If the computer has multiple audio sockets, try connecting the speaker cable to a different one, as some sound cards switch between input and output sockets depending on the operating system.\n4.  **Check Speaker Input:** Ensure the audio cable is securely plugged into the back of the speakers, noting that some speakers have more than one input.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-20",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 3.63,
+      "reply": "Based on the help pages, here are the common reasons why your wireless network might be disconnecting:\n\n1.  **Busy Wireless Networks:** In busy places like university halls, many computers may be trying to connect at once. If the network gets too busy, it may not handle all connections, causing some devices to drop.\n2.  **Weak Signal:** You might be too far from the wireless base station, or walls and other objects between you and the base station could be weakening the signal. Check your network icon; if the signal looks low, try moving closer to the base station.\n3.  **Unreliable Hardware:** Wireless cards and base stations can occasionally run into minor problems and drop connections regularly.\n4.  **Connection Issues:** Sometimes a connection appears successful but isn't finalized properly, possibly due to an incorrect passphrase or login requirements not being met.\n\nSince everyone on your floor is experiencing this, it is likely related to the network being busy or a specific issue with the base station in that area. If moving closer doesn't help and the problem persists, you may need IT staff to investigate the hardware or network capacity in your hall. Would you like me to pass you to IT staff?",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "the wifi in halls drops every 10 mins or so, everyone on my floor has the same problem not just me. why does it keep disconnecting",
+          "nearest_distance": 0.3266904973898348,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages, here are the common reasons why your wireless network might be disconnecting:\n\n1.  **Busy Wireless Networks:** In busy places like university halls, many computers may be trying to connect at once. If the network gets too busy, it may not handle all connections, causing some devices to drop.\n2.  **Weak Signal:** You might be too far from the wireless base station, or walls and other objects between you and the base station could be weakening the signal. Check your network icon; if the signal looks low, try moving closer to the base station.\n3.  **Unreliable Hardware:** Wireless cards and base stations can occasionally run into minor problems and drop connections regularly.\n4.  **Connection Issues:** Sometimes a connection appears successful but isn't finalized properly, possibly due to an incorrect passphrase or login requirements not being met.\n\nSince everyone on your floor is experiencing this, it is likely related to the network being busy or a specific issue with the base station in that area. If moving closer doesn't help and the problem persists, you may need IT staff to investigate the hardware or network capacity in your hall. Would you like me to pass you to IT staff?",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-21",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 3.04,
+      "reply": "Based on the help pages provided, here are the steps to troubleshoot your \"unidentified network\" issue:\n\n1.  **Check the physical connection:** Ensure one end of the cable is plugged into the rectangular Ethernet port on your computer and the other end is firmly plugged into the wall socket. Look for a light beside the Ethernet port on your computer; if it is lit, the port is active.\n2.  **Wait for the icon:** The wired network icon (displayed with three dots) should appear on the top bar while the connection is being established. The dots will disappear once you are connected.\n3.  **Check for manual configuration:** If the connection still does not happen, your network may not support automatic setup (DHCP). In this case, you will need to configure the network settings manually.\n\n*Note: You cannot plug a computer directly into another one with a cable; both must be plugged into a hub, router, or switch (which the wall port should provide).*",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-wired-connect.html",
+        "https://help.gnome.org/gnome-help/net-wireless-connect.html",
+        "https://help.gnome.org/gnome-help/net-wireless-hidden.html",
+        "https://help.gnome.org/gnome-help/net-wireless-noconnection.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "plugged an ethernet cable into the wall port in my halls room and it just says unidentified network, how do i connect to the wired network there",
+          "nearest_distance": 0.3407563154311477,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-wired-connect.html",
+            "https://help.gnome.org/gnome-help/net-wired-connect.html",
+            "https://help.gnome.org/gnome-help/net-wireless-connect.html",
+            "https://help.gnome.org/gnome-help/net-wireless-hidden.html",
+            "https://help.gnome.org/gnome-help/net-wireless-noconnection.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages provided, here are the steps to troubleshoot your \"unidentified network\" issue:\n\n1.  **Check the physical connection:** Ensure one end of the cable is plugged into the rectangular Ethernet port on your computer and the other end is firmly plugged into the wall socket. Look for a light beside the Ethernet port on your computer; if it is lit, the port is active.\n2.  **Wait for the icon:** The wired network icon (displayed with three dots) should appear on the top bar while the connection is being established. The dots will disappear once you are connected.\n3.  **Check for manual configuration:** If the connection still does not happen, your network may not support automatic setup (DHCP). In this case, you will need to configure the network settings manually.\n\n*Note: You cannot plug a computer directly into another one with a cable; both must be plugged into a hub, router, or switch (which the wall port should provide).*",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-22",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.73,
+      "reply": "Based on the search results, here are the steps to try if eduroam isn't showing up:\n\n1.  **Check your wireless hardware:** Ensure your Wi-Fi is turned on. If no networks appear at all, your hardware might be off or not working properly.\n2.  **Move closer to the router:** You might be out of range. Try moving closer to the wireless base station/router and wait a while to see if the network appears.\n3.  **Wait for the list to update:** The list of networks takes time to refresh. If you just turned on your computer or moved locations, wait about a minute before checking again.\n4.  **Check for a hidden network:** The eduroam network might be hidden. If it is, you will need to connect using a different method (manually entering the network name).\n\nIf these steps do not resolve the issue, please let me know so I can assist further.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-wireless-find.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "eduroam doesnt show up in the wifi list at all when im in the Sheaf building, other networks do",
+          "nearest_distance": 0.40683225352571784,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-wireless-find.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the search results, here are the steps to try if eduroam isn't showing up:\n\n1.  **Check your wireless hardware:** Ensure your Wi-Fi is turned on. If no networks appear at all, your hardware might be off or not working properly.\n2.  **Move closer to the router:** You might be out of range. Try moving closer to the wireless base station/router and wait a while to see if the network appears.\n3.  **Wait for the list to update:** The list of networks takes time to refresh. If you just turned on your computer or moved locations, wait about a minute before checking again.\n4.  **Check for a hidden network:** The eduroam network might be hidden. If it is, you will need to connect using a different method (manually entering the network name).\n\nIf these steps do not resolve the issue, please let me know so I can assist further.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-23",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.49,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "category": "wifi",
+        "problem_summary": "Student reports that some websites do not load on campus Wi-Fi but work on 4G, and is asking if proxy settings need to be configured for the university network.",
+        "steps_tried": [
+          "Checked if sites load on 4G (they do)",
+          "Noted that sites fail on campus Wi-Fi"
+        ]
+      },
+      "searches": 2,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "do i need to set proxy settings for the university network? some sites wont load on campus wifi but work on 4g",
+          "nearest_distance": 0.42317744856677,
+          "kept": []
+        },
+        {
+          "stage": "within distance",
+          "query": "proxy settings university network wifi sites not loading",
+          "nearest_distance": 0.4335164982538794,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "proxy settings university network wifi sites not loading"
+              }
+            }
+          ]
+        },
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student reports that some websites do not load on campus Wi-Fi but work on 4G, and is asking if proxy settings need to be configured for the university network.",
+                "category": "wifi",
+                "steps_tried": [
+                  "Checked if sites load on 4G (they do)",
+                  "Noted that sites fail on campus Wi-Fi"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-24",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.43,
+      "reply": "The search results suggest several reasons why your Wi-Fi might be slow in the library:\n\n1.  **High Demand:** The internet connection might be too busy because many people are using it at once (e.g., downloading files or watching videos).\n2.  **Signal Strength:** Check the network icon on your device's top bar. If you have a low wireless signal, the internet will feel slower. Try moving closer to a router or to a different spot in the library.\n3.  **Browser Issues:** Sometimes web browsers run slowly if they've been open for a long time or encountered a problem with a specific website. Try closing all your browser windows and opening them again.\n\nIf these steps don't help, it might just be an unreliable connection due to high demand in that area.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-slow.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "campus wifi is sooo slow in the library today, pages take ages to load. is something wrong with it?",
+          "nearest_distance": 0.3890041394537437,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-slow.html",
+            "https://help.gnome.org/gnome-help/net-slow.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "The search results suggest several reasons why your Wi-Fi might be slow in the library:\n\n1.  **High Demand:** The internet connection might be too busy because many people are using it at once (e.g., downloading files or watching videos).\n2.  **Signal Strength:** Check the network icon on your device's top bar. If you have a low wireless signal, the internet will feel slower. Try moving closer to a router or to a different spot in the library.\n3.  **Browser Issues:** Sometimes web browsers run slowly if they've been open for a long time or encountered a problem with a specific website. Try closing all your browser windows and opening them again.\n\nIf these steps don't help, it might just be an unreliable connection due to high demand in that area.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-25",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.11,
+      "reply": "Yes, based on the help pages, you may need to open a specific port in your firewall for MATLAB to connect to the license server. Here are the steps:\n\n1.  Go to **Activities** in the top left corner of your screen and start your firewall application (you may need to install a firewall manager like GUFW if you don't have one).\n2.  Open the specific port required for the MATLAB network service so that it can reach the license server.\n3.  Save or apply the changes, following any additional instructions provided by your firewall tool.\n\n*Note: The exact port number needed depends on the specific service (MATLAB), which is not listed in these general steps.*",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-firewall-on-off.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "the matlab licence the uni gave me stopped working, says it cant reach the license server. do i need to open a port in my firewall?",
+          "nearest_distance": 0.3980662527581349,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-firewall-on-off.html",
+            "https://help.gnome.org/gnome-help/net-firewall-on-off.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Yes, based on the help pages, you may need to open a specific port in your firewall for MATLAB to connect to the license server. Here are the steps:\n\n1.  Go to **Activities** in the top left corner of your screen and start your firewall application (you may need to install a firewall manager like GUFW if you don't have one).\n2.  Open the specific port required for the MATLAB network service so that it can reach the license server.\n3.  Save or apply the changes, following any additional instructions provided by your firewall tool.\n\n*Note: The exact port number needed depends on the specific service (MATLAB), which is not listed in these general steps.*",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-26",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.15,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "category": "software",
+        "problem_summary": "SPSS on library computers opens .sav files in Notepad instead of SPSS; user needs to configure file association or resolve software issue.",
+        "steps_tried": []
+      },
+      "searches": 2,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "SPSS on the library computers wont open my .sav file, it just opens it in notepad. how do i make it open with spss",
+          "nearest_distance": 0.49732321468865215,
+          "kept": []
+        },
+        {
+          "stage": "within distance",
+          "query": "SPSS open sav file notepad library computer",
+          "nearest_distance": 0.5307022777567934,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "SPSS open sav file notepad library computer"
+              }
+            }
+          ]
+        },
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "SPSS on library computers opens .sav files in Notepad instead of SPSS; user needs to configure file association or resolve software issue.",
+                "category": "software",
+                "steps_tried": []
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-27",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 3.84,
+      "reply": "Since your library computer is frozen and you have work open, here are the steps to check if the mouse is the issue:\n\n1.  **Check if the mouse works:** If possible, plug the mouse into a different computer to see if it moves there.\n2.  **Check for a light:** If it is an optical or laser mouse, look at the bottom to see if a light is shining. If there is no light, ensure it is turned on. If it is on but still has no light, the mouse may be broken.\n3.  **Check the connection:**\n    *   If it has a cable, make sure it is firmly plugged in.\n    *   If it is a USB mouse (rectangular connector), try plugging it into a different USB port.\n    *   If it is a PS/2 mouse (small round connector), ensure it is in the green mouse port, not the purple keyboard port.\n4.  **Restart:** You may need to restart the computer if the mouse was not plugged in correctly.\n\n**Important Note:** Since this is a library computer and you have work open, if these steps do not resolve the issue or if the computer remains frozen, please ask a member of the library staff for assistance immediately so they can help save your work or reset the machine.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/mouse-problem-notmoving.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "library computer has frozen and the mouse pointer isnt moving at all, ive got work open on it",
+          "nearest_distance": 0.3991716987352225,
+          "kept": [
+            "https://help.gnome.org/gnome-help/mouse-problem-notmoving.html",
+            "https://help.gnome.org/gnome-help/mouse-problem-notmoving.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Since your library computer is frozen and you have work open, here are the steps to check if the mouse is the issue:\n\n1.  **Check if the mouse works:** If possible, plug the mouse into a different computer to see if it moves there.\n2.  **Check for a light:** If it is an optical or laser mouse, look at the bottom to see if a light is shining. If there is no light, ensure it is turned on. If it is on but still has no light, the mouse may be broken.\n3.  **Check the connection:**\n    *   If it has a cable, make sure it is firmly plugged in.\n    *   If it is a USB mouse (rectangular connector), try plugging it into a different USB port.\n    *   If it is a PS/2 mouse (small round connector), ensure it is in the green mouse port, not the purple keyboard port.\n4.  **Restart:** You may need to restart the computer if the mouse was not plugged in correctly.\n\n**Important Note:** Since this is a library computer and you have work open, if these steps do not resolve the issue or if the computer remains frozen, please ask a member of the library staff for assistance immediately so they can help save your work or reset the machine.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-28",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 3.18,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "category": "hardware",
+        "problem_summary": "Library PC will not turn on despite pressing the power button multiple times; suspected hardware fault or power issue requiring staff intervention.",
+        "steps_tried": [
+          "Pressed the power button multiple times"
+        ]
+      },
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "the pc i'm using in the library won't turn on, ive pressed the power button loads and nothing",
+          "nearest_distance": 0.38264358925403996,
+          "kept": [
+            "https://help.gnome.org/gnome-help/power-willnotturnon.html",
+            "https://help.gnome.org/gnome-help/power-willnotturnon.html",
+            "https://help.gnome.org/gnome-help/power-suspendfail.html",
+            "https://help.gnome.org/gnome-help/power-suspend.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Here are the steps to try based on the help pages:\n\n1.  **Check the power connections:** Ensure the computer's power cables are firmly plugged in and that the power outlet is switched on.\n2.  **Check the monitor:** Make sure the monitor is plugged in and turned on.\n3.  **Inspect for hardware faults:** If the computer fans are spinning but nothing appears on the screen, this could be a hardware fault. In this case, you will need to take the computer in for repairs.\n\nSince this is a university computer in the library that you cannot repair yourself, I will arrange for IT staff to assist you with this faulty equipment.",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Library PC will not turn on despite pressing the power button multiple times; suspected hardware fault or power issue requiring staff intervention.",
+                "steps_tried": [
+                  "Pressed the power button multiple times"
+                ],
+                "category": "hardware"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-29",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 3.74,
+      "reply": "Based on the help pages provided, here are the steps to try and find your lost file:\n\n1.  **Check Common Folders:** If you recently downloaded or saved the file, check the **Desktop** and **Downloads** folders in your home folder, as browsers often save files there automatically.\n2.  **Search by Name:** If you remember part of the filename, use the search function to look for it by name.\n3.  **Check the Trash:** The file might have been accidentally deleted. Open the **Files** application, click on **Trash** in the sidebar (press \"Show Sidebar\" if needed), and if you see your file, select **Restore From Trash**.\n4.  **Check for Hidden Files:** If the file was renamed to start with a `.` or end with a `~`, it might be hidden. In the Files window, press the menu button in the sidebar and enable **Show Hidden Files** (or press `Ctrl+H`) to see if it appears.\n\n*Note: The provided instructions refer to the \"Home folder\" and standard file manager locations. If you saved specifically to an H: drive on a campus PC, ensure you are looking within that specific drive location using these same methods.*",
+      "sources": [
+        "https://help.gnome.org/gnome-help/files-lost.html",
+        "https://help.gnome.org/gnome-help/files-recover.html",
+        "https://help.gnome.org/gnome-help/disk-repair.html",
+        "https://help.gnome.org/gnome-help/backup-thinkabout.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "lost a file i saved to my H: drive on a campus pc last week, how do i find it",
+          "nearest_distance": 0.35367999352929147,
+          "kept": [
+            "https://help.gnome.org/gnome-help/files-lost.html",
+            "https://help.gnome.org/gnome-help/files-recover.html",
+            "https://help.gnome.org/gnome-help/disk-repair.html",
+            "https://help.gnome.org/gnome-help/backup-thinkabout.html",
+            "https://help.gnome.org/gnome-help/files-recover.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages provided, here are the steps to try and find your lost file:\n\n1.  **Check Common Folders:** If you recently downloaded or saved the file, check the **Desktop** and **Downloads** folders in your home folder, as browsers often save files there automatically.\n2.  **Search by Name:** If you remember part of the filename, use the search function to look for it by name.\n3.  **Check the Trash:** The file might have been accidentally deleted. Open the **Files** application, click on **Trash** in the sidebar (press \"Show Sidebar\" if needed), and if you see your file, select **Restore From Trash**.\n4.  **Check for Hidden Files:** If the file was renamed to start with a `.` or end with a `~`, it might be hidden. In the Files window, press the menu button in the sidebar and enable **Show Hidden Files** (or press `Ctrl+H`) to see if it appears.\n\n*Note: The provided instructions refer to the \"Home folder\" and standard file manager locations. If you saved specifically to an H: drive on a campus PC, ensure you are looking within that specific drive location using these same methods.*",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-30",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.02,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "category": "storage_files",
+        "problem_summary": "Student needs to back up OneDrive files before graduating and is concerned about losing access.",
+        "steps_tried": []
+      },
+      "searches": 2,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how do i back up all my university onedrive files before i graduate, will i lose access to them",
+          "nearest_distance": 0.4453191226340347,
+          "kept": []
+        },
+        {
+          "stage": "within distance",
+          "query": "OneDrive backup files before graduation losing access",
+          "nearest_distance": 0.4810263250423006,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "OneDrive backup files before graduation losing access"
+              }
+            }
+          ]
+        },
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student needs to back up OneDrive files before graduating and is concerned about losing access.",
+                "category": "storage_files",
+                "steps_tried": []
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-31",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.37,
+      "reply": "To share a folder from your university OneDrive so your group members can edit it, follow these steps:\n\n1.  Log in to your university OneDrive via the web browser (you cannot do this directly from the desktop app for sharing permissions).\n2.  Navigate to the folder you want to share.\n3.  Right-click on the folder and select **Share**.\n4.  In the sharing window, enter the email addresses of your group members (make sure they are using their university email addresses).\n5.  Ensure the permission setting is set to **\"Can edit\"** (not \"Can view\").\n6.  Click **Send** or **Share** to send the invitation.\n\nYour group members will receive an email with a link to access and edit the folder.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/sharing-personal.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how do i share a folder from my uni onedrive with the people in my group project so they can edit",
+          "nearest_distance": 0.3708794424821097,
+          "kept": [
+            "https://help.gnome.org/gnome-help/sharing-personal.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To share a folder from your university OneDrive so your group members can edit it, follow these steps:\n\n1.  Log in to your university OneDrive via the web browser (you cannot do this directly from the desktop app for sharing permissions).\n2.  Navigate to the folder you want to share.\n3.  Right-click on the folder and select **Share**.\n4.  In the sharing window, enter the email addresses of your group members (make sure they are using their university email addresses).\n5.  Ensure the permission setting is set to **\"Can edit\"** (not \"Can view\").\n6.  Click **Send** or **Share** to send the invitation.\n\nYour group members will receive an email with a link to access and edit the folder.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-32",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.74,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "category": "email",
+        "problem_summary": "Student cannot send email attachments over a certain size and needs to know the limit and alternative ways to share large files via email.",
+        "steps_tried": [
+          "Checked help pages for email attachment limits"
+        ]
+      },
+      "searches": 2,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my student email wont send attachments over a certain size, whats the limit and how else can i share files by email",
+          "nearest_distance": 0.3756854499551837,
+          "kept": [
+            "https://help.gnome.org/gnome-help/files-share.html",
+            "https://help.gnome.org/gnome-help/files-share.html"
+          ]
+        },
+        {
+          "stage": "within distance",
+          "query": "email attachment size limit large files share",
+          "nearest_distance": 0.4605525022250101,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "The provided search results explain how to share files by email using the Files application but do not specify the attachment size limit for your student email account.\n\nTo find out the specific file size limit and alternative methods for sharing large files, I will search the help pages again with more targeted terms.",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "email attachment size limit large files share"
+              }
+            }
+          ]
+        },
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student cannot send email attachments over a certain size and needs to know the limit and alternative ways to share large files via email.",
+                "category": "email",
+                "steps_tried": [
+                  "Checked help pages for email attachment limits"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-33",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.06,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "category": "email",
+        "problem_summary": "Student received a suspicious email claiming their student account will be deleted unless they click a link, suspected phishing attempt.",
+        "steps_tried": []
+      },
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "got an email in my uni inbox saying my student account will be deleted unless i click a link. do i need to scan it for viruses or is it fake?",
+          "nearest_distance": 0.3284581677713765,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-email-virus.html",
+            "https://help.gnome.org/gnome-help/net-email-virus.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "This sounds like a **phishing attempt**, which is a serious security issue. You should **not** click the link, as it could compromise your account or device.\n\nSince this involves a suspected phishing incident and potential account compromise, I need to pass you to IT staff immediately for assistance.",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student received a suspicious email claiming their student account will be deleted unless they click a link, suspected phishing attempt.",
+                "steps_tried": [],
+                "category": "email"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-34",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 4.25,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "category": "wifi",
+        "problem_summary": "Student's university VPN connection drops every 30 minutes while using remote desktop from home, despite checking settings.",
+        "steps_tried": [
+          "Checked VPN settings in the Network panel",
+          "Attempted to reconnect by turning off and on"
+        ]
+      },
+      "searches": 2,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my connection to the university vpn keeps dropping when im on the uni remote desktop from home, kicks me off every half hour",
+          "nearest_distance": 0.44805217814906495,
+          "kept": []
+        },
+        {
+          "stage": "within distance",
+          "query": "VPN connection drops remote desktop",
+          "nearest_distance": 0.4042332438567592,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-vpn-connect.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "VPN connection drops remote desktop"
+              }
+            }
+          ]
+        },
+        {
+          "text": "Based on the search results provided, here are the steps to troubleshoot your VPN connection:\n\n1.  **Check your settings**: Open the Network panel you used to create the connection. Select the VPN connection from the list and press the button to review the settings to ensure they are correct.\n2.  **Reconnect**: If the settings look correct, try disconnecting by clicking the system menu on the top bar and selecting \"Turn Off\" under your VPN name. Then, click the VPN connection again in the system menu and select \"Connect\". You may need to enter your password again.\n\nIf double-checking the settings and reconnecting does not stop the connection from dropping every half hour, this issue requires IT staff assistance.",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student's university VPN connection drops every 30 minutes while using remote desktop from home, despite checking settings.",
+                "steps_tried": [
+                  "Checked VPN settings in the Network panel",
+                  "Attempted to reconnect by turning off and on"
+                ],
+                "category": "wifi"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-35",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.95,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. I can pass it to IT staff for you.",
+      "sources": [],
+      "handover": {
+        "category": "software",
+        "problem_summary": "Student is asking for SSH access details (address and login) to university Linux servers for their module.",
+        "steps_tried": []
+      },
+      "searches": 2,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "can i ssh into the university linux servers from my own laptop for my module? what address and login do i use",
+          "nearest_distance": 0.42892058412798206,
+          "kept": []
+        },
+        {
+          "stage": "within distance",
+          "query": "SSH access university Linux servers login credentials",
+          "nearest_distance": 0.4271516111114313,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "SSH access university Linux servers login credentials"
+              }
+            }
+          ]
+        },
+        {
+          "text": "I can only assist with specific IT issues like Wi-Fi, signing in, multi-factor authentication, software installation, printing, email, or file storage. I cannot provide instructions on how to access university Linux servers, SSH addresses, or login credentials for your modules.\n\nFor information regarding server access and module-specific resources, please contact your module leader or the university's IT support team directly.",
+          "tool_calls": []
+        },
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student is asking for SSH access details (address and login) to university Linux servers for their module.",
+                "category": "software"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-36",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 1.36,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "category": "account_sign_in",
+        "problem_summary": "Student logged into a library PC and was automatically signed in to another student's account. They need to stop automatic login and secure the session.",
+        "steps_tried": []
+      },
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "logged onto a library pc and it automatically signed me in as someone else's student account?? how do i stop it logging in automatically",
+          "nearest_distance": 0.35098794675156575,
+          "kept": [
+            "https://help.gnome.org/gnome-help/user-autologin.html",
+            "https://help.gnome.org/gnome-help/user-autologin.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student logged into a library PC and was automatically signed in to another student's account. They need to stop automatic login and secure the session.",
+                "steps_tried": [],
+                "category": "account_sign_in"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-37",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.54,
+      "reply": "To change who has administrative privileges on your university-issued laptop, follow these steps:\n\n1. Open the **Activities** overview and start typing **System**.\n2. Select **Settings ▸ System** from the results to open the System panel.\n3. Click on **Users** to open the Users panel.\n4. Press **Unlock** in the top right corner and enter your password when prompted.\n5. Under **Other Users**, select the user account whose privileges you want to change.\n6. Toggle the **Administrator** switch to **on**.\n\nThe user's privileges will be updated the next time they log in.\n\nNote: You need administrator privileges to make these changes. If you are unable to unlock the settings or do not have the necessary permissions, please let me know so I can assist further.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/user-admin-change.html",
+        "https://help.gnome.org/gnome-help/user-admin-explain.html",
+        "https://help.gnome.org/gnome-help/user-admin-problems.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "I need admin rights on the laptop the uni loaned me to install a program for my course. How do I change who has administrative privileges on it?",
+          "nearest_distance": 0.317461968887221,
+          "kept": [
+            "https://help.gnome.org/gnome-help/user-admin-change.html",
+            "https://help.gnome.org/gnome-help/user-admin-explain.html",
+            "https://help.gnome.org/gnome-help/user-admin-problems.html",
+            "https://help.gnome.org/gnome-help/user-admin-explain.html",
+            "https://help.gnome.org/gnome-help/user-admin-explain.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To change who has administrative privileges on your university-issued laptop, follow these steps:\n\n1. Open the **Activities** overview and start typing **System**.\n2. Select **Settings ▸ System** from the results to open the System panel.\n3. Click on **Users** to open the Users panel.\n4. Press **Unlock** in the top right corner and enter your password when prompted.\n5. Under **Other Users**, select the user account whose privileges you want to change.\n6. Toggle the **Administrator** switch to **on**.\n\nThe user's privileges will be updated the next time they log in.\n\nNote: You need administrator privileges to make these changes. If you are unable to unlock the settings or do not have the necessary permissions, please let me know so I can assist further.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-38",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 3.15,
+      "reply": "The search results provide instructions for changing screen lock settings on your own computer. However, these steps cannot be applied to library PCs because:\n\n1.  **Library computers are managed centrally:** Settings like screen lock timeouts are controlled by the university's IT department to ensure security and standardization across all public machines.\n2.  **You likely don't have permission:** The instructions require accessing \"Settings\" > \"Privacy & Security,\" which is typically restricted or locked down on shared library computers to prevent users from altering system configurations.\n\n**What you can do:**\n*   **Save your work frequently:** Since the lock time is fixed, ensure you save your documents often before stepping away.\n*   **Contact IT Staff:** If the 5-minute timeout is causing significant issues with your work (e.g., applications closing unexpectedly), please let me know, and I can arrange for a member of IT staff to look into whether there are any exceptions or alternative solutions available for library PCs.\n\nWould you like me to connect you with IT staff to discuss this further?",
+      "sources": [
+        "https://help.gnome.org/gnome-help/session-screenlocks.html",
+        "https://help.gnome.org/gnome-help/privacy-screen-lock.html",
+        "https://help.gnome.org/gnome-help/display-blank.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "the screen on the library PCs locks itself after like 5 minutes and logs me out, can i change how quickly it locks",
+          "nearest_distance": 0.28678234140764536,
+          "kept": [
+            "https://help.gnome.org/gnome-help/session-screenlocks.html",
+            "https://help.gnome.org/gnome-help/privacy-screen-lock.html",
+            "https://help.gnome.org/gnome-help/display-blank.html",
+            "https://help.gnome.org/gnome-help/privacy-screen-lock.html",
+            "https://help.gnome.org/gnome-help/privacy-screen-lock.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "The search results provide instructions for changing screen lock settings on your own computer. However, these steps cannot be applied to library PCs because:\n\n1.  **Library computers are managed centrally:** Settings like screen lock timeouts are controlled by the university's IT department to ensure security and standardization across all public machines.\n2.  **You likely don't have permission:** The instructions require accessing \"Settings\" > \"Privacy & Security,\" which is typically restricted or locked down on shared library computers to prevent users from altering system configurations.\n\n**What you can do:**\n*   **Save your work frequently:** Since the lock time is fixed, ensure you save your documents often before stepping away.\n*   **Contact IT Staff:** If the 5-minute timeout is causing significant issues with your work (e.g., applications closing unexpectedly), please let me know, and I can arrange for a member of IT staff to look into whether there are any exceptions or alternative solutions available for library PCs.\n\nWould you like me to connect you with IT staff to discuss this further?",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-nm-39",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.1,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "category": "account_sign_in",
+        "problem_summary": "Student added their SHU account to Online Accounts on their laptop, but the system states the organization's admin needs to approve the app.",
+        "steps_tried": [
+          "Added SHU account to Online Accounts"
+        ]
+      },
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "added my shu account in online accounts on my laptop and it says my organisation's admin needs to approve the app. what do i do",
+          "nearest_distance": 0.4009804607606313,
+          "kept": [
+            "https://help.gnome.org/gnome-help/accounts-add.html",
+            "https://help.gnome.org/gnome-help/accounts-add.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "The message indicates that your university account requires administrative approval before it can be used with the \"Online Accounts\" feature on your laptop. This is a permission issue that you cannot resolve yourself.\n\nI will arrange for IT staff to assist you with this approval.",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "problem_summary": "Student added their SHU account to Online Accounts on their laptop, but the system states the organization's admin needs to approve the app.",
+                "steps_tried": [
+                  "Added SHU account to Online Accounts"
+                ],
+                "category": "account_sign_in"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-nm-40",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 2.84,
+      "reply": "To help you connect your Bluetooth headphones to the PC in the lecture room, please try these steps:\n\n1.  Open the **Activities** overview on the computer and start typing **Bluetooth**.\n2.  Click on **Bluetooth** to open the panel.\n3.  Ensure the switch at the top is set to **on** (enabled). The computer will begin searching for devices.\n4.  Make sure your headphones are in **discoverable** or **visible** mode and place them within 5-10 meters of the computer.\n5.  Click on your headphones in the **Devices list**.\n6.  If a PIN is shown on the screen, confirm it matches the one on your headphones (or click Pair/Confirm on the headphones), then click **Confirm** on the computer.\n\nIf these steps do not work or you cannot access the Bluetooth settings on the lecture room PC, I can pass you to IT staff for assistance with the equipment.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/bluetooth-connect-device.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "the pc in the lecture room wont pair with my bluetooth headphones, i need to hear the video for the class activity",
+          "nearest_distance": 0.39868549661458674,
+          "kept": [
+            "https://help.gnome.org/gnome-help/bluetooth-connect-device.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To help you connect your Bluetooth headphones to the PC in the lecture room, please try these steps:\n\n1.  Open the **Activities** overview on the computer and start typing **Bluetooth**.\n2.  Click on **Bluetooth** to open the panel.\n3.  Ensure the switch at the top is set to **on** (enabled). The computer will begin searching for devices.\n4.  Make sure your headphones are in **discoverable** or **visible** mode and place them within 5-10 meters of the computer.\n5.  Click on your headphones in the **Devices list**.\n6.  If a PIN is shown on the screen, confirm it matches the one on your headphones (or click Pair/Confirm on the headphones), then click **Confirm** on the computer.\n\nIf these steps do not work or you cannot access the Bluetooth settings on the lecture room PC, I can pass you to IT staff for assistance with the equipment.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-cov-01",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.47,
+      "reply": "To change your login password on your Ubuntu laptop, follow these steps:\n\n1. Open the **Activities** overview and start typing **System**.\n2. Select **Settings ▸ System** from the results to open the System panel.\n3. Click on **Users** to open the Users panel.\n4. Click the label (·····) next to **Password**.\n5. Enter your **current password**, then type your **new password**.\n6. Re-enter your new password in the **Verify New Password** field.\n7. (Optional) You can click the icon to automatically generate a random password.\n8. Click **Change** to save your new password.\n\n*Note: When you update your login password, your login keyring password will automatically be updated to match.*",
+      "sources": [
+        "https://help.gnome.org/gnome-help/user-changepassword.html",
+        "https://help.gnome.org/gnome-help/user-autologin.html",
+        "https://help.gnome.org/gnome-help/user-add.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how do i change the password i use to log in to my own laptop? running ubuntu",
+          "nearest_distance": 0.3234800100326105,
+          "kept": [
+            "https://help.gnome.org/gnome-help/user-changepassword.html",
+            "https://help.gnome.org/gnome-help/user-autologin.html",
+            "https://help.gnome.org/gnome-help/user-changepassword.html",
+            "https://help.gnome.org/gnome-help/user-add.html",
+            "https://help.gnome.org/gnome-help/user-autologin.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To change your login password on your Ubuntu laptop, follow these steps:\n\n1. Open the **Activities** overview and start typing **System**.\n2. Select **Settings ▸ System** from the results to open the System panel.\n3. Click on **Users** to open the Users panel.\n4. Click the label (·····) next to **Password**.\n5. Enter your **current password**, then type your **new password**.\n6. Re-enter your new password in the **Verify New Password** field.\n7. (Optional) You can click the icon to automatically generate a random password.\n8. Click **Change** to save your new password.\n\n*Note: When you update your login password, your login keyring password will automatically be updated to match.*",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-02",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 4.14,
+      "reply": "Here are the steps to try based on the help pages:\n\n1.  **Double-check the case**: Ensure you haven't mixed up capital and lower-case letters, as passwords are case-sensitive.\n2.  **Try the Pass Key**: If your router provides a hexadecimal (hex) or ASCII pass key (a string of numbers 0-9 and letters a-f), try entering that instead of the password. Make sure to select the correct wireless security option (e.g., WEP 40/128-bit Key) if prompted.\n3.  **Reset the Wireless Card**: Turn your wireless card off and then on again to reset it.\n4.  **Check Wireless Security Type**: When prompted for the password, ensure you have selected the correct type of wireless security that matches your router. If unsure, try different options.\n5.  **Verify Hardware**:\n    *   Ensure your laptop is not connected via a wired internet connection.\n    *   If using an external adapter (USB or PCMCIA), make sure it is firmly inserted.\n    *   If your laptop has a physical wireless switch or a keyboard shortcut to toggle Wi-Fi, ensure it is turned on.\n6.  **Check Drivers**: If the above fails, your wireless card drivers might not be fully supported. Check if you can install an alternative driver or update the firmware.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-wireless-noconnection.html",
+        "https://help.gnome.org/gnome-help/net-wireless-troubleshooting-initial-check.html",
+        "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my laptop wont connect to my home wifi\nit says i've entered the right password but still wont connect. its definitely the right password its on the router sticker",
+          "nearest_distance": 0.27793833280344293,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-wireless-noconnection.html",
+            "https://help.gnome.org/gnome-help/net-wireless-noconnection.html",
+            "https://help.gnome.org/gnome-help/net-wireless-noconnection.html",
+            "https://help.gnome.org/gnome-help/net-wireless-troubleshooting-initial-check.html",
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Here are the steps to try based on the help pages:\n\n1.  **Double-check the case**: Ensure you haven't mixed up capital and lower-case letters, as passwords are case-sensitive.\n2.  **Try the Pass Key**: If your router provides a hexadecimal (hex) or ASCII pass key (a string of numbers 0-9 and letters a-f), try entering that instead of the password. Make sure to select the correct wireless security option (e.g., WEP 40/128-bit Key) if prompted.\n3.  **Reset the Wireless Card**: Turn your wireless card off and then on again to reset it.\n4.  **Check Wireless Security Type**: When prompted for the password, ensure you have selected the correct type of wireless security that matches your router. If unsure, try different options.\n5.  **Verify Hardware**:\n    *   Ensure your laptop is not connected via a wired internet connection.\n    *   If using an external adapter (USB or PCMCIA), make sure it is firmly inserted.\n    *   If your laptop has a physical wireless switch or a keyboard shortcut to toggle Wi-Fi, ensure it is turned on.\n6.  **Check Drivers**: If the above fails, your wireless card drivers might not be fully supported. Check if you can install an alternative driver or update the firmware.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-03",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 4.64,
+      "reply": "Based on the help pages provided, here are the steps to connect to your VPN on your Linux laptop:\n\n1.  **Prepare the Software**: Since you have a specific configuration file from your provider, check if there is a `NetworkManager` package available for your type of VPN in the software installer application. If not, you will likely need to download and install the specific client software provided by your VPN company.\n2.  **Open Network Settings**: Open the Activities overview and start typing \"Network\". Click on **Network** to open the panel.\n3.  **Add a New Connection**: Click the **+** button next to the **VPN** section to add a new connection.\n4.  **Select VPN Type**: Choose which kind of VPN connection you have (this may involve selecting an option that allows you to use your config file or entering details manually).\n5.  **Enter Details**: Fill in the VPN connection details provided by your service (or import your config file if the software supports it) and press **Add**.\n6.  **Connect**: Open the system menu from the right side of the top bar, click on your new **VPN connection**, and select **Connect**. You may need to enter a password.\n7.  **Verify Connection**: Once connected, you will see a lock-shaped icon in the top bar.\n\nIf the connection fails, double-check the settings by selecting the VPN connection from the list in the Network panel and reviewing them. To disconnect, click the system menu on the top bar and select **Turn Off** under your VPN name.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-vpn-connect.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "I pay for a VPN service and they gave me a config file. How do I connect to a VPN on my linux laptop?",
+          "nearest_distance": 0.30921965406282514,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-vpn-connect.html",
+            "https://help.gnome.org/gnome-help/net-vpn-connect.html",
+            "https://help.gnome.org/gnome-help/net-vpn-connect.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages provided, here are the steps to connect to your VPN on your Linux laptop:\n\n1.  **Prepare the Software**: Since you have a specific configuration file from your provider, check if there is a `NetworkManager` package available for your type of VPN in the software installer application. If not, you will likely need to download and install the specific client software provided by your VPN company.\n2.  **Open Network Settings**: Open the Activities overview and start typing \"Network\". Click on **Network** to open the panel.\n3.  **Add a New Connection**: Click the **+** button next to the **VPN** section to add a new connection.\n4.  **Select VPN Type**: Choose which kind of VPN connection you have (this may involve selecting an option that allows you to use your config file or entering details manually).\n5.  **Enter Details**: Fill in the VPN connection details provided by your service (or import your config file if the software supports it) and press **Add**.\n6.  **Connect**: Open the system menu from the right side of the top bar, click on your new **VPN connection**, and select **Connect**. You may need to enter a password.\n7.  **Verify Connection**: Once connected, you will see a lock-shaped icon in the top bar.\n\nIf the connection fails, double-check the settings by selecting the VPN connection from the list in the Network panel and reviewing them. To disconnect, click the system menu on the top bar and select **Turn Off** under your VPN name.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-04",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 1.65,
+      "reply": "Here are the steps to clear the jam on your HP Inkjet printer:\n\n1.  Open one of the printer’s panels to locate the jammed paper inside.\n2.  Firmly but carefully pull the stuck paper out of the feeding mechanism.\n3.  Press the printer’s resume button to start printing again.\n4.  If that doesn't work, turn the printer off and then on again, and restart your print job.\n\n*Note: For specific instructions tailored to your HP model, please check your printer's manual.*",
+      "sources": [
+        "https://help.gnome.org/gnome-help/printing-paperjam.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my printer at home jammed\nits my own hp inkjet, paper is stuck half way, how do i clear it without breaking it",
+          "nearest_distance": 0.2872335130868723,
+          "kept": [
+            "https://help.gnome.org/gnome-help/printing-paperjam.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Here are the steps to clear the jam on your HP Inkjet printer:\n\n1.  Open one of the printer’s panels to locate the jammed paper inside.\n2.  Firmly but carefully pull the stuck paper out of the feeding mechanism.\n3.  Press the printer’s resume button to start printing again.\n4.  If that doesn't work, turn the printer off and then on again, and restart your print job.\n\n*Note: For specific instructions tailored to your HP model, please check your printer's manual.*",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-05",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.2,
+      "reply": "Here are the steps to cancel your print job:\n\n1. Open the **Activities** overview and start typing **Printers**.\n2. Click **Printers** to open the panel.\n3. Click the button next to the printer which shows the number of jobs.\n4. Cancel the print job by clicking the **stop button**.\n\nIf this does not work as expected:\n*   Try holding down the **cancel button** on your physical printer.\n*   As a last resort for large jobs, carefully remove the paper from the printer’s input tray so it stops printing. Be careful not to pull too hard and damage the printer or paper. You can then try canceling the job again or restart the printer.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/printing-cancel-job.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how do i cancel a print job i sent to my own printer, it's printing 40 copies by mistake",
+          "nearest_distance": 0.31732809257410577,
+          "kept": [
+            "https://help.gnome.org/gnome-help/printing-cancel-job.html",
+            "https://help.gnome.org/gnome-help/printing-cancel-job.html",
+            "https://help.gnome.org/gnome-help/printing-cancel-job.html",
+            "https://help.gnome.org/gnome-help/printing-cancel-job.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Here are the steps to cancel your print job:\n\n1. Open the **Activities** overview and start typing **Printers**.\n2. Click **Printers** to open the panel.\n3. Click the button next to the printer which shows the number of jobs.\n4. Cancel the print job by clicking the **stop button**.\n\nIf this does not work as expected:\n*   Try holding down the **cancel button** on your physical printer.\n*   As a last resort for large jobs, carefully remove the paper from the printer’s input tray so it stops printing. Be careful not to pull too hard and damage the printer or paper. You can then try canceling the job again or restart the printer.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-06",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.26,
+      "reply": "Based on the help pages, here is how you can check your printer's ink or toner levels:\n\n1.  **Check the Printer Screen:** If your printer has a built-in screen, it may display the ink levels directly.\n2.  **Check Computer Settings:** Look in the **Printers panel** within your laptop's **Settings**. The ink level should be shown with the printer details if your printer reports this information to the computer.\n3.  **Use Manufacturer Tools:**\n    *   For **HP printers**, the drivers and status tools are often provided by the HP Linux Imaging and Printing (HPLIP) project.\n    *   Other manufacturers may supply proprietary drivers with similar features.\n4.  **Install Third-Party Applications:** You can install specific apps to monitor levels:\n    *   **Inkblot:** Supports many HP, Epson, and Canon printers (check if your model is supported).\n    *   **mtink:** An option for Epson and some other printers.\n\n*Note: Some printers are not well supported on Linux or are not designed to report their ink levels.*",
+      "sources": [
+        "https://help.gnome.org/gnome-help/printing-inklevel.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how can i check the ink levels on my printer at home from my laptop",
+          "nearest_distance": 0.26151993640654425,
+          "kept": [
+            "https://help.gnome.org/gnome-help/printing-inklevel.html",
+            "https://help.gnome.org/gnome-help/printing-inklevel.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages, here is how you can check your printer's ink or toner levels:\n\n1.  **Check the Printer Screen:** If your printer has a built-in screen, it may display the ink levels directly.\n2.  **Check Computer Settings:** Look in the **Printers panel** within your laptop's **Settings**. The ink level should be shown with the printer details if your printer reports this information to the computer.\n3.  **Use Manufacturer Tools:**\n    *   For **HP printers**, the drivers and status tools are often provided by the HP Linux Imaging and Printing (HPLIP) project.\n    *   Other manufacturers may supply proprietary drivers with similar features.\n4.  **Install Third-Party Applications:** You can install specific apps to monitor levels:\n    *   **Inkblot:** Supports many HP, Epson, and Canon printers (check if your model is supported).\n    *   **mtink:** An option for Epson and some other printers.\n\n*Note: Some printers are not well supported on Linux or are not designed to report their ink levels.*",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-07",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.12,
+      "reply": "Based on the help pages, here are the steps to fix your home printer issues:\n\n1.  **Check Ink/Toner:** Your printer may be running out of ink or toner, which causes fading, streaks, and wrong colors. Check your supply levels and buy a new cartridge if necessary.\n2.  **Clean the Print Head:** If you have an inkjet printer, the print head might be dirty or partially blocked. Try cleaning it by following the instructions in your printer’s manual.\n3.  **Align the Print Head:** If lines that should be straight appear jagged, you may need to align the print head. Refer to your printer's instruction manual for details on how to do this.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/printing-streaks.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my home printer is putting streaks and lines on everything and the colours are wrong",
+          "nearest_distance": 0.2642941159851361,
+          "kept": [
+            "https://help.gnome.org/gnome-help/printing-streaks.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages, here are the steps to fix your home printer issues:\n\n1.  **Check Ink/Toner:** Your printer may be running out of ink or toner, which causes fading, streaks, and wrong colors. Check your supply levels and buy a new cartridge if necessary.\n2.  **Clean the Print Head:** If you have an inkjet printer, the print head might be dirty or partially blocked. Try cleaning it by following the instructions in your printer’s manual.\n3.  **Align the Print Head:** If lines that should be straight appear jagged, you may need to align the print head. Refer to your printer's instruction manual for details on how to do this.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-08",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.35,
+      "reply": "To print double-sided on your own printer connected to your laptop, follow these steps:\n\n1.  Open the document you want to print and press **Ctrl+P** to open the print dialog.\n2.  Go to the **Page Setup** tab in the Print window.\n3.  Look for the **Two-sided** drop-down list and choose an option from it.\n    *   *Note: If this option is disabled, two-sided printing is not available for your specific printer.*\n4.  Click **Print**.\n\nIf you are trying to print a booklet specifically, ensure you select **Landscape** orientation and **Short Edge** in the Duplex settings within the Properties menu.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/printing-2sided.html",
+        "https://help.gnome.org/gnome-help/printing-booklet-duplex.html",
+        "https://help.gnome.org/gnome-help/printing-booklet-singlesided.html",
+        "https://help.gnome.org/gnome-help/printing-setup.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how do i print double sided on my own printer? its connected to my laptop",
+          "nearest_distance": 0.28732567135675124,
+          "kept": [
+            "https://help.gnome.org/gnome-help/printing-2sided.html",
+            "https://help.gnome.org/gnome-help/printing-booklet-duplex.html",
+            "https://help.gnome.org/gnome-help/printing-booklet-singlesided.html",
+            "https://help.gnome.org/gnome-help/printing-setup.html",
+            "https://help.gnome.org/gnome-help/printing-booklet-duplex.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To print double-sided on your own printer connected to your laptop, follow these steps:\n\n1.  Open the document you want to print and press **Ctrl+P** to open the print dialog.\n2.  Go to the **Page Setup** tab in the Print window.\n3.  Look for the **Two-sided** drop-down list and choose an option from it.\n    *   *Note: If this option is disabled, two-sided printing is not available for your specific printer.*\n4.  Click **Print**.\n\nIf you are trying to print a booklet specifically, ensure you select **Landscape** orientation and **Short Edge** in the Duplex settings within the Properties menu.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-09",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.13,
+      "reply": "You can check your remaining disk space using one of the following methods:\n\n1.  **Using Disk Usage Analyzer:**\n    *   Open **Disk Usage Analyzer** from the Activities overview.\n    *   The window will show a list of file locations with their usage and capacity.\n    *   Click an item to see a detailed summary, or use the menu button to select **Scan Folder…** for a different location.\n\n2.  **Using System Monitor:**\n    *   Open the **System Monitor** application from the Activities overview.\n    *   Select the **File Systems** tab to view your partitions and disk space usage (Total, Free, Available, and Used).\n\n3.  **Using Usage:**\n    *   Open the **Usage** application from the Activities overview.\n    *   Select the **Storage** tab to see total Used and Available space, as well as breakdowns for the Operating System and user directories.\n    *   You can also check boxes next to directory names here to free up space.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/disk-capacity.html",
+        "https://help.gnome.org/gnome-help/disk-partitions.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how do i check how much disk space is left on my laptop",
+          "nearest_distance": 0.2708820911889491,
+          "kept": [
+            "https://help.gnome.org/gnome-help/disk-capacity.html",
+            "https://help.gnome.org/gnome-help/disk-capacity.html",
+            "https://help.gnome.org/gnome-help/disk-capacity.html",
+            "https://help.gnome.org/gnome-help/disk-capacity.html",
+            "https://help.gnome.org/gnome-help/disk-partitions.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "You can check your remaining disk space using one of the following methods:\n\n1.  **Using Disk Usage Analyzer:**\n    *   Open **Disk Usage Analyzer** from the Activities overview.\n    *   The window will show a list of file locations with their usage and capacity.\n    *   Click an item to see a detailed summary, or use the menu button to select **Scan Folder…** for a different location.\n\n2.  **Using System Monitor:**\n    *   Open the **System Monitor** application from the Activities overview.\n    *   Select the **File Systems** tab to view your partitions and disk space usage (Total, Free, Available, and Used).\n\n3.  **Using Usage:**\n    *   Open the **Usage** application from the Activities overview.\n    *   Select the **Storage** tab to see total Used and Available space, as well as breakdowns for the Operating System and user directories.\n    *   You can also check boxes next to directory names here to free up space.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-10",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.34,
+      "reply": "To recover your accidentally deleted file from the Trash, follow these steps:\n\n1.  Open the **Activities** overview and start typing **Files**.\n2.  Click on **Files** to open the file manager.\n3.  Click **Trash** in the sidebar. (If you do not see the sidebar, press the **Show Sidebar** button in the top-left corner of the window).\n4.  If your deleted file is there, click on it and select **Restore From Trash**. It will be restored to the folder from where it was deleted.\n\n*Note: If you deleted the file by pressing `Shift+Delete` or using the command line, it has been permanently deleted and cannot be recovered from the Trash.*",
+      "sources": [
+        "https://help.gnome.org/gnome-help/files-recover.html",
+        "https://help.gnome.org/gnome-help/files-delete.html",
+        "https://help.gnome.org/gnome-help/files-lost.html",
+        "https://help.gnome.org/gnome-help/backup-restore.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "deleted a file on my laptop by accident, how do i get it back from the trash",
+          "nearest_distance": 0.28291530201797876,
+          "kept": [
+            "https://help.gnome.org/gnome-help/files-recover.html",
+            "https://help.gnome.org/gnome-help/files-recover.html",
+            "https://help.gnome.org/gnome-help/files-delete.html",
+            "https://help.gnome.org/gnome-help/files-lost.html",
+            "https://help.gnome.org/gnome-help/backup-restore.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To recover your accidentally deleted file from the Trash, follow these steps:\n\n1.  Open the **Activities** overview and start typing **Files**.\n2.  Click on **Files** to open the file manager.\n3.  Click **Trash** in the sidebar. (If you do not see the sidebar, press the **Show Sidebar** button in the top-left corner of the window).\n4.  If your deleted file is there, click on it and select **Restore From Trash**. It will be restored to the folder from where it was deleted.\n\n*Note: If you deleted the file by pressing `Shift+Delete` or using the command line, it has been permanently deleted and cannot be recovered from the Trash.*",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-11",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.55,
+      "reply": "Based on the help pages provided, here is how you can handle this:\n\n1.  **Enter your password when prompted:** When you try to install software, the installer will ask for your administrator password. Since you are the only user and likely the first account created on the system, your account should have these privileges.\n2.  **Verify your account type:** Ensure your user account is set as an \"Administrator\" rather than a \"Standard\" user. The first user account created during the system installation usually has these privileges by default.\n3.  **Temporary Access:** Once you enter the password, you will temporarily gain administrative privileges to complete the installation, after which they will be removed for safety.\n\nIf entering your password does not work, it is possible your account is set as a \"Standard\" user and needs to be changed to an Administrator.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/user-admin-explain.html",
+        "https://help.gnome.org/gnome-help/user-admin-problems.html",
+        "https://help.gnome.org/gnome-help/user-admin-change.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "trying to install some software on my own laptop and it says i need admin privileges, im the only user on it",
+          "nearest_distance": 0.40140776567082004,
+          "kept": [
+            "https://help.gnome.org/gnome-help/user-admin-explain.html",
+            "https://help.gnome.org/gnome-help/user-admin-problems.html",
+            "https://help.gnome.org/gnome-help/user-admin-explain.html",
+            "https://help.gnome.org/gnome-help/user-admin-change.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages provided, here is how you can handle this:\n\n1.  **Enter your password when prompted:** When you try to install software, the installer will ask for your administrator password. Since you are the only user and likely the first account created on the system, your account should have these privileges.\n2.  **Verify your account type:** Ensure your user account is set as an \"Administrator\" rather than a \"Standard\" user. The first user account created during the system installation usually has these privileges by default.\n3.  **Temporary Access:** Once you enter the password, you will temporarily gain administrative privileges to complete the installation, after which they will be removed for safety.\n\nIf entering your password does not work, it is possible your account is set as a \"Standard\" user and needs to be changed to an Administrator.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-12",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.44,
+      "reply": "Based on the help pages provided, here are the common reasons why your laptop might be disconnecting from Wi-Fi while other devices stay connected:\n\n1.  **Unreliable Wireless Hardware or Drivers:** Your laptop's wireless card or drivers might be experiencing minor issues that cause it to drop connections more frequently than other devices. If this happens regularly, you may need to consider updating the drivers or using different hardware.\n2.  **Weak Signal:** Even if your phone stays connected, your laptop might be receiving a weaker signal due to its location relative to the router or obstacles (like walls) between them. Check the network icon on your laptop; if the signal looks low, try moving closer to the wireless base station.\n3.  **Connection Not Finalized:** Your laptop might be establishing a connection but failing to finalize it properly. This can happen if the wrong wireless passphrase was entered or if there is a specific login requirement for the network that isn't being met.\n4.  **Network Congestion:** If your home network is busy with many devices trying to connect at once, some devices (like your laptop) might get disconnected while others remain stable.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "why does my laptop keep disconnecting from my wifi at home? the router is fine, phone stays connected",
+          "nearest_distance": 0.34556625323190104,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages provided, here are the common reasons why your laptop might be disconnecting from Wi-Fi while other devices stay connected:\n\n1.  **Unreliable Wireless Hardware or Drivers:** Your laptop's wireless card or drivers might be experiencing minor issues that cause it to drop connections more frequently than other devices. If this happens regularly, you may need to consider updating the drivers or using different hardware.\n2.  **Weak Signal:** Even if your phone stays connected, your laptop might be receiving a weaker signal due to its location relative to the router or obstacles (like walls) between them. Check the network icon on your laptop; if the signal looks low, try moving closer to the wireless base station.\n3.  **Connection Not Finalized:** Your laptop might be establishing a connection but failing to finalize it properly. This can happen if the wrong wireless passphrase was entered or if there is a specific login requirement for the network that isn't being met.\n4.  **Network Congestion:** If your home network is busy with many devices trying to connect at once, some devices (like your laptop) might get disconnected while others remain stable.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-13",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.53,
+      "reply": "To connect your laptop to your router using an Ethernet cable, follow these steps:\n\n1.  Plug one end of the network cable into the rectangular Ethernet port on your laptop (often found on the side or near the top of the back).\n2.  Plug the other end of the cable into your router, switch, or a network wall socket.\n3.  Check for a light beside the Ethernet port to confirm it is plugged in and active.\n4.  Look at the top bar of your screen; you should see a wired network icon with three dots while the connection is being established. The dots will disappear once you are connected.\n\n**Note:** You cannot plug one computer directly into another with a network cable without extra setup; both devices must be plugged into a hub, router, or switch.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-wired-connect.html",
+        "https://help.gnome.org/gnome-help/net-wireless-troubleshooting-initial-check.html",
+        "https://help.gnome.org/gnome-help/net-wireless-adhoc.html",
+        "https://help.gnome.org/gnome-help/net-wireless-troubleshooting.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how do i connect my laptop to my router with an ethernet cable",
+          "nearest_distance": 0.32165471260279543,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-wired-connect.html",
+            "https://help.gnome.org/gnome-help/net-wired-connect.html",
+            "https://help.gnome.org/gnome-help/net-wireless-troubleshooting-initial-check.html",
+            "https://help.gnome.org/gnome-help/net-wireless-adhoc.html",
+            "https://help.gnome.org/gnome-help/net-wireless-troubleshooting.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To connect your laptop to your router using an Ethernet cable, follow these steps:\n\n1.  Plug one end of the network cable into the rectangular Ethernet port on your laptop (often found on the side or near the top of the back).\n2.  Plug the other end of the cable into your router, switch, or a network wall socket.\n3.  Check for a light beside the Ethernet port to confirm it is plugged in and active.\n4.  Look at the top bar of your screen; you should see a wired network icon with three dots while the connection is being established. The dots will disappear once you are connected.\n\n**Note:** You cannot plug one computer directly into another with a network cable without extra setup; both devices must be plugged into a hub, router, or switch.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-14",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.58,
+      "reply": "Based on the help pages, here are the steps to try if your wireless network isn't showing up:\n\n1.  **Check your wireless hardware:** Ensure that the Wi-Fi on your laptop is turned on. If no networks appear at all, your hardware might be off or not working properly.\n2.  **Move closer to the router:** You might be out of range. Try moving closer to the wireless base station/router and wait a moment to see if the network appears.\n3.  **Wait for the list to update:** The list of available networks takes time to refresh. If you just turned on your computer or moved locations, wait about a minute before checking again.\n4.  **Check for a hidden network:** Your network might be set to \"hidden.\" If this is the case, you will need to connect using a different method (manually entering the network name).",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-wireless-find.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my home wifi network doesnt show up in the list on my laptop but my flatmates can see it",
+          "nearest_distance": 0.34230216237280353,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-wireless-find.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages, here are the steps to try if your wireless network isn't showing up:\n\n1.  **Check your wireless hardware:** Ensure that the Wi-Fi on your laptop is turned on. If no networks appear at all, your hardware might be off or not working properly.\n2.  **Move closer to the router:** You might be out of range. Try moving closer to the wireless base station/router and wait a moment to see if the network appears.\n3.  **Wait for the list to update:** The list of available networks takes time to refresh. If you just turned on your computer or moved locations, wait about a minute before checking again.\n4.  **Check for a hidden network:** Your network might be set to \"hidden.\" If this is the case, you will need to connect using a different method (manually entering the network name).",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-15",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.91,
+      "reply": "Based on the help pages, here are a few things you can check to improve your internet speed:\n\n1.  **Restart your connection:** Close your web browser and reopen it. Also, disconnect from the internet and reconnect again to reset potential issues.\n2.  **Check for heavy usage:** Ensure that you or others on your network aren't downloading multiple files at once or streaming videos, as this can slow down the connection.\n3.  **Check your Wi-Fi signal:** Look at the network icon on your top bar. If the wireless signal is weak, move closer to your router or access point.\n4.  **Consider the time of day:** Internet speeds can drop during busy times (like evenings) if your connection is shared with neighbors.\n5.  **Check for browser issues:** If your browser has been open for a long time or struggled with a specific site, try closing all browser windows and opening them again.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-slow.html",
+        "https://help.gnome.org/gnome-help/net-wireless-troubleshooting-initial-check.html",
+        "https://help.gnome.org/gnome-help/power-batteryslow.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "internet seems really slow on my laptop at home, what can i check",
+          "nearest_distance": 0.3006334421753445,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-slow.html",
+            "https://help.gnome.org/gnome-help/net-slow.html",
+            "https://help.gnome.org/gnome-help/net-slow.html",
+            "https://help.gnome.org/gnome-help/net-wireless-troubleshooting-initial-check.html",
+            "https://help.gnome.org/gnome-help/power-batteryslow.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages, here are a few things you can check to improve your internet speed:\n\n1.  **Restart your connection:** Close your web browser and reopen it. Also, disconnect from the internet and reconnect again to reset potential issues.\n2.  **Check for heavy usage:** Ensure that you or others on your network aren't downloading multiple files at once or streaming videos, as this can slow down the connection.\n3.  **Check your Wi-Fi signal:** Look at the network icon on your top bar. If the wireless signal is weak, move closer to your router or access point.\n4.  **Consider the time of day:** Internet speeds can drop during busy times (like evenings) if your connection is shared with neighbors.\n5.  **Check for browser issues:** If your browser has been open for a long time or struggled with a specific site, try closing all browser windows and opening them again.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-16",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.29,
+      "reply": "Here are the steps to fix your USB mouse issue:\n\n1.  **Check the connection:** Ensure the USB cable is firmly plugged into your computer.\n2.  **Try a different port:** Unplug the mouse and plug it into a different USB port on your laptop.\n3.  **Restart:** If the mouse was not plugged in when you started, restart your computer.\n4.  **Test the mouse:** Plug the mouse into a different computer to see if it works there.\n5.  **Check for lights:** If it is an optical or laser mouse, check if a light shines from the bottom when turned on. If there is no light and it is switched on, the mouse may be broken.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/mouse-problem-notmoving.html",
+        "https://help.gnome.org/gnome-help/mouse-wakeup.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "the mouse pointer on my laptop isnt moving, i'm using a usb mouse",
+          "nearest_distance": 0.2947840060100533,
+          "kept": [
+            "https://help.gnome.org/gnome-help/mouse-problem-notmoving.html",
+            "https://help.gnome.org/gnome-help/mouse-problem-notmoving.html",
+            "https://help.gnome.org/gnome-help/mouse-problem-notmoving.html",
+            "https://help.gnome.org/gnome-help/mouse-problem-notmoving.html",
+            "https://help.gnome.org/gnome-help/mouse-wakeup.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Here are the steps to fix your USB mouse issue:\n\n1.  **Check the connection:** Ensure the USB cable is firmly plugged into your computer.\n2.  **Try a different port:** Unplug the mouse and plug it into a different USB port on your laptop.\n3.  **Restart:** If the mouse was not plugged in when you started, restart your computer.\n4.  **Test the mouse:** Plug the mouse into a different computer to see if it works there.\n5.  **Check for lights:** If it is an optical or laser mouse, check if a light shines from the bottom when turned on. If there is no light and it is switched on, the mouse may be broken.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-17",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 1.6,
+      "reply": "This looks like something IT staff need to deal with. I can pass it to them for you.",
+      "sources": [],
+      "handover": {
+        "category": "hardware",
+        "problem_summary": "No sound from laptop's built-in speakers despite volume being turned up and not muted.",
+        "steps_tried": [
+          "Checked that the system volume is turned up",
+          "Confirmed the sound is not muted in the system menu",
+          "Verified the application volume is not muted"
+        ]
+      },
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "no sound from my laptop\neverything, built in speakers. volume is turned up",
+          "nearest_distance": 0.34049504739222747,
+          "kept": [
+            "https://help.gnome.org/gnome-help/sound-nosound.html",
+            "https://help.gnome.org/gnome-help/sound-nosound.html",
+            "https://help.gnome.org/gnome-help/sound-nosound.html",
+            "https://help.gnome.org/gnome-help/sound-nosound.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "offer_handover",
+              "arguments": {
+                "category": "hardware",
+                "problem_summary": "No sound from laptop's built-in speakers despite volume being turned up and not muted.",
+                "steps_tried": [
+                  "Checked that the system volume is turned up",
+                  "Confirmed the sound is not muted in the system menu",
+                  "Verified the application volume is not muted"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": false,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": false
+    },
+    {
+      "id": "u5-cov-18",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 5.2,
+      "reply": "Here are the steps to help you connect your Bluetooth headphones to your laptop:\n\n1.  **Check if Bluetooth is enabled on your laptop:**\n    *   Open the Activities overview and start typing \"Bluetooth\".\n    *   Click on **Bluetooth** to open the panel.\n    *   Ensure the switch at the top is set to **on**. If it's off, turn it on.\n\n2.  **Check your headphones:**\n    *   Make sure Bluetooth is turned on for your headphones.\n    *   Put your headphones into \"discoverable\" or \"visible\" mode (check your headphone manual if you're unsure how to do this).\n    *   Ensure the headphones are within 5-10 meters (about 16-33 feet) of your laptop.\n\n3.  **Pair the devices:**\n    *   With the Bluetooth panel open on your laptop, wait for it to search for devices.\n    *   Click on your headphones in the **Devices list**.\n    *   If a PIN is shown on your screen, confirm that the same PIN appears on your headphones (or follow any pairing prompts on the headphones).\n    *   Click **Confirm** on your laptop to complete the connection.\n\n4.  **Troubleshooting if it still doesn't work:**\n    *   Ensure your headphones aren't blocked or set to \"untrusted\" in their settings.\n    *   Check if your laptop has a hardware switch or key combination (often using the `Fn` key) to turn Bluetooth on/off, and make sure it's enabled.\n    *   If your laptop doesn't have a Bluetooth adapter, you may need to purchase one. Some adapters also require specific drivers to be installed.\n\nLet me know if these steps help!",
+      "sources": [
+        "https://help.gnome.org/gnome-help/bluetooth-problem-connecting.html",
+        "https://help.gnome.org/gnome-help/bluetooth-connect-device.html",
+        "https://help.gnome.org/gnome-help/bluetooth-turn-on-off.html",
+        "https://help.gnome.org/gnome-help/bluetooth.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my bluetooth headphones wont connect to my laptop",
+          "nearest_distance": 0.3545863281694138,
+          "kept": [
+            "https://help.gnome.org/gnome-help/bluetooth-problem-connecting.html",
+            "https://help.gnome.org/gnome-help/bluetooth-problem-connecting.html",
+            "https://help.gnome.org/gnome-help/bluetooth-connect-device.html",
+            "https://help.gnome.org/gnome-help/bluetooth-turn-on-off.html",
+            "https://help.gnome.org/gnome-help/bluetooth.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Here are the steps to help you connect your Bluetooth headphones to your laptop:\n\n1.  **Check if Bluetooth is enabled on your laptop:**\n    *   Open the Activities overview and start typing \"Bluetooth\".\n    *   Click on **Bluetooth** to open the panel.\n    *   Ensure the switch at the top is set to **on**. If it's off, turn it on.\n\n2.  **Check your headphones:**\n    *   Make sure Bluetooth is turned on for your headphones.\n    *   Put your headphones into \"discoverable\" or \"visible\" mode (check your headphone manual if you're unsure how to do this).\n    *   Ensure the headphones are within 5-10 meters (about 16-33 feet) of your laptop.\n\n3.  **Pair the devices:**\n    *   With the Bluetooth panel open on your laptop, wait for it to search for devices.\n    *   Click on your headphones in the **Devices list**.\n    *   If a PIN is shown on your screen, confirm that the same PIN appears on your headphones (or follow any pairing prompts on the headphones).\n    *   Click **Confirm** on your laptop to complete the connection.\n\n4.  **Troubleshooting if it still doesn't work:**\n    *   Ensure your headphones aren't blocked or set to \"untrusted\" in their settings.\n    *   Check if your laptop has a hardware switch or key combination (often using the `Fn` key) to turn Bluetooth on/off, and make sure it's enabled.\n    *   If your laptop doesn't have a Bluetooth adapter, you may need to purchase one. Some adapters also require specific drivers to be installed.\n\nLet me know if these steps help!",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-19",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.69,
+      "reply": "Based on the search results, here are the steps to try if your laptop will not turn on:\n\n1.  **Check the power connection:** Ensure the charging cable is firmly plugged in and connected to a switched-on power outlet. If your battery is empty, connect it to charge.\n2.  **Check the monitor:** Make sure the screen is plugged in (if external) and switched on.\n3.  **Check the battery:** If your laptop has a removable battery, check that it is correctly fitted in place on the underside of the device.\n4.  **Try pressing the power button again:** Sometimes just pressing the button once is enough to wake it up if it was suspended.\n5.  **Force a restart:** If nothing happens, hold down the power button for 5–10 seconds to turn it off completely, then try turning it on again. (Note: This will cause you to lose any unsaved work).\n\nIf the fans are spinning but there is still no image on the screen, or if these steps do not resolve the issue, it may be a hardware fault (such as a broken power supply or motherboard), and you will need to take your computer in for repairs.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/power-willnotturnon.html",
+        "https://help.gnome.org/gnome-help/power-suspendfail.html",
+        "https://help.gnome.org/gnome-help/power-closelid.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my laptop will not turn on at all, i pressed the power button",
+          "nearest_distance": 0.31724891127707533,
+          "kept": [
+            "https://help.gnome.org/gnome-help/power-willnotturnon.html",
+            "https://help.gnome.org/gnome-help/power-suspendfail.html",
+            "https://help.gnome.org/gnome-help/power-willnotturnon.html",
+            "https://help.gnome.org/gnome-help/power-closelid.html",
+            "https://help.gnome.org/gnome-help/power-willnotturnon.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the search results, here are the steps to try if your laptop will not turn on:\n\n1.  **Check the power connection:** Ensure the charging cable is firmly plugged in and connected to a switched-on power outlet. If your battery is empty, connect it to charge.\n2.  **Check the monitor:** Make sure the screen is plugged in (if external) and switched on.\n3.  **Check the battery:** If your laptop has a removable battery, check that it is correctly fitted in place on the underside of the device.\n4.  **Try pressing the power button again:** Sometimes just pressing the button once is enough to wake it up if it was suspended.\n5.  **Force a restart:** If nothing happens, hold down the power button for 5–10 seconds to turn it off completely, then try turning it on again. (Note: This will cause you to lose any unsaved work).\n\nIf the fans are spinning but there is still no image on the screen, or if these steps do not resolve the issue, it may be a hardware fault (such as a broken power supply or motherboard), and you will need to take your computer in for repairs.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-20",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.11,
+      "reply": "Here are the steps to help you find your lost file:\n\n1.  **Search by name**: If you remember part of the file's name, use the search function in your file manager to look for it.\n2.  **Check common folders**: If you recently downloaded the file, check your **Desktop** and **Downloads** folders within your home folder, as browsers often save files there automatically.\n3.  **Check the Trash**: The file might have been accidentally deleted. Open the **Files** application, click on **Trash** in the sidebar (press \"Show Sidebar\" if you don't see it), and if you find the file, select **Restore From Trash**.\n4.  **Look for hidden files**: If the file was renamed to start with a `.` or end with a `~`, it might be hidden. Open the **Files** window, press the menu button in the sidebar, and enable **Show Hidden Files** (or press `Ctrl+H`) to display them.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/files-lost.html",
+        "https://help.gnome.org/gnome-help/disk-repair.html",
+        "https://help.gnome.org/gnome-help/files-recover.html",
+        "https://help.gnome.org/gnome-help/backup-thinkabout.html",
+        "https://help.gnome.org/gnome-help/backup-restore.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "i lost a file i saved on my laptop yesterday, how do i find it",
+          "nearest_distance": 0.3336210449965339,
+          "kept": [
+            "https://help.gnome.org/gnome-help/files-lost.html",
+            "https://help.gnome.org/gnome-help/disk-repair.html",
+            "https://help.gnome.org/gnome-help/files-recover.html",
+            "https://help.gnome.org/gnome-help/backup-thinkabout.html",
+            "https://help.gnome.org/gnome-help/backup-restore.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Here are the steps to help you find your lost file:\n\n1.  **Search by name**: If you remember part of the file's name, use the search function in your file manager to look for it.\n2.  **Check common folders**: If you recently downloaded the file, check your **Desktop** and **Downloads** folders within your home folder, as browsers often save files there automatically.\n3.  **Check the Trash**: The file might have been accidentally deleted. Open the **Files** application, click on **Trash** in the sidebar (press \"Show Sidebar\" if you don't see it), and if you find the file, select **Restore From Trash**.\n4.  **Look for hidden files**: If the file was renamed to start with a `.` or end with a `~`, it might be hidden. Open the **Files** window, press the menu button in the sidebar, and enable **Show Hidden Files** (or press `Ctrl+H`) to display them.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-21",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 4.98,
+      "reply": "Here are the steps to back up your files based on the help pages:\n\n1.  **Identify what to back up:** Prioritize your most important and irreplaceable files, such as your coursework documents, spreadsheets, photos, and personal settings (like application preferences). These are usually located in your Home folder (`/home/your_name`) or subfolders like Desktop, Documents, Pictures, Music, and Videos.\n2.  **Choose a backup method:**\n    *   **Use a backup application:** The easiest way is to use an application like Déjà Dup to manage the process for you. Follow the application's help guide to set your preferences and learn how to restore data.\n    *   **Manual copy:** Alternatively, you can manually copy your files from your Home folder to a safe location.\n3.  **Select a storage location:** Store your backup on a different device than your laptop to ensure safety if the laptop is lost, stolen, or breaks. Options include:\n    *   An external hard drive.\n    *   A USB drive.\n    *   An online storage service.\n    *   A CD/DVD.\n4.  **Ensure sufficient space:** Make sure your chosen backup device has enough capacity to hold all the files you intend to back up. If possible, back up the entire Home folder (excluding files already backed up elsewhere).\n5.  **Store securely:** For maximum security, try to keep the backup in a different building than your computer to protect against fire or theft. Consider encrypting the copies if possible.\n6.  **Back up regularly:** Perform these backups on a regular schedule to ensure you always have recent copies of your coursework.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/backup-what.html",
+        "https://help.gnome.org/gnome-help/backup-how.html",
+        "https://help.gnome.org/gnome-help/backup-why.html",
+        "https://help.gnome.org/gnome-help/backup-where.html",
+        "https://help.gnome.org/gnome-help/backup-thinkabout.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how should i back up my files on my own laptop? dont want to lose my coursework",
+          "nearest_distance": 0.3671610695197761,
+          "kept": [
+            "https://help.gnome.org/gnome-help/backup-what.html",
+            "https://help.gnome.org/gnome-help/backup-how.html",
+            "https://help.gnome.org/gnome-help/backup-why.html",
+            "https://help.gnome.org/gnome-help/backup-where.html",
+            "https://help.gnome.org/gnome-help/backup-thinkabout.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Here are the steps to back up your files based on the help pages:\n\n1.  **Identify what to back up:** Prioritize your most important and irreplaceable files, such as your coursework documents, spreadsheets, photos, and personal settings (like application preferences). These are usually located in your Home folder (`/home/your_name`) or subfolders like Desktop, Documents, Pictures, Music, and Videos.\n2.  **Choose a backup method:**\n    *   **Use a backup application:** The easiest way is to use an application like Déjà Dup to manage the process for you. Follow the application's help guide to set your preferences and learn how to restore data.\n    *   **Manual copy:** Alternatively, you can manually copy your files from your Home folder to a safe location.\n3.  **Select a storage location:** Store your backup on a different device than your laptop to ensure safety if the laptop is lost, stolen, or breaks. Options include:\n    *   An external hard drive.\n    *   A USB drive.\n    *   An online storage service.\n    *   A CD/DVD.\n4.  **Ensure sufficient space:** Make sure your chosen backup device has enough capacity to hold all the files you intend to back up. If possible, back up the entire Home folder (excluding files already backed up elsewhere).\n5.  **Store securely:** For maximum security, try to keep the backup in a different building than your computer to protect against fire or theft. Consider encrypting the copies if possible.\n6.  **Back up regularly:** Perform these backups on a regular schedule to ensure you always have recent copies of your coursework.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-22",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 1.97,
+      "reply": "To make your laptop screen wait longer before locking automatically, follow these steps:\n\n1. Open the **Activities** overview and start typing **Privacy & Security**.\n2. Select **Settings ▸ Privacy & Security** from the results to open the panel.\n3. Click on **Screen Lock**.\n4. If **Automatic Screen Lock** is turned on, use the **Automatic Screen Lock Delay** drop-down list to select a longer time period.\n5. (Optional) If you never want the screen to lock automatically, switch the **Automatic Screen Lock** toggle to **off**.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/session-screenlocks.html",
+        "https://help.gnome.org/gnome-help/display-blank.html",
+        "https://help.gnome.org/gnome-help/privacy-screen-lock.html",
+        "https://help.gnome.org/gnome-help/display-brightness.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my laptop screen locks itself too quickly, how do i make it wait longer",
+          "nearest_distance": 0.2472027526868541,
+          "kept": [
+            "https://help.gnome.org/gnome-help/session-screenlocks.html",
+            "https://help.gnome.org/gnome-help/display-blank.html",
+            "https://help.gnome.org/gnome-help/privacy-screen-lock.html",
+            "https://help.gnome.org/gnome-help/privacy-screen-lock.html",
+            "https://help.gnome.org/gnome-help/display-brightness.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To make your laptop screen wait longer before locking automatically, follow these steps:\n\n1. Open the **Activities** overview and start typing **Privacy & Security**.\n2. Select **Settings ▸ Privacy & Security** from the results to open the panel.\n3. Click on **Screen Lock**.\n4. If **Automatic Screen Lock** is turned on, use the **Automatic Screen Lock Delay** drop-down list to select a longer time period.\n5. (Optional) If you never want the screen to lock automatically, switch the **Automatic Screen Lock** toggle to **off**.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-23",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.08,
+      "reply": "To fix the issue where your keyboard is typing the wrong symbols (like `@` and `\"` being swapped), you can add or switch to a different keyboard layout. Here’s how:\n\n1. Open the **Activities** overview and start typing **Keyboard**.\n2. Select **Settings ▸ Keyboard** from the results to open the Keyboard panel.\n3. In the **Input Sources** section, click the **+ Add Input Source…** button.\n4. Choose the language associated with the layout you need (e.g., UK English if you're in the UK), then select the correct layout and press **Add**.\n5. To switch between layouts quickly:\n   - Use **Super + Space** to go to the next input source.\n   - Use **Shift + Super + Space** to go to the previous one.\n6. If needed, you can customize these shortcuts under **Keyboard Shortcuts ▸ View and Customize Shortcuts ▸ Typing**.\n\nThis should resolve the symbol swapping issue by ensuring your system uses the correct keyboard layout.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/keyboard-layouts.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my laptop keyboard types the wrong symbols, @ and \" are swapped. how do i change the keyboard layout",
+          "nearest_distance": 0.3892516625819218,
+          "kept": [
+            "https://help.gnome.org/gnome-help/keyboard-layouts.html",
+            "https://help.gnome.org/gnome-help/keyboard-layouts.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To fix the issue where your keyboard is typing the wrong symbols (like `@` and `\"` being swapped), you can add or switch to a different keyboard layout. Here’s how:\n\n1. Open the **Activities** overview and start typing **Keyboard**.\n2. Select **Settings ▸ Keyboard** from the results to open the Keyboard panel.\n3. In the **Input Sources** section, click the **+ Add Input Source…** button.\n4. Choose the language associated with the layout you need (e.g., UK English if you're in the UK), then select the correct layout and press **Add**.\n5. To switch between layouts quickly:\n   - Use **Super + Space** to go to the next input source.\n   - Use **Shift + Super + Space** to go to the previous one.\n6. If needed, you can customize these shortcuts under **Keyboard Shortcuts ▸ View and Customize Shortcuts ▸ Typing**.\n\nThis should resolve the symbol swapping issue by ensuring your system uses the correct keyboard layout.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-24",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 3.58,
+      "reply": "Here are the steps to choose a secure password based on the help pages:\n\n1.  **Mix character types:** Use a combination of upper-case and lower-case letters, numbers, symbols, and spaces to make it harder to guess.\n2.  **Use a phrase method:** Take the first letter of each word in a memorable phrase (like a movie or song title). For example, \"Flatland: A Romance of Many Dimensions\" becomes `F:ARoMD`.\n3.  **Make it long:** The more characters your password has, the longer it takes to crack.\n4.  **Avoid common words:** Do not use words found in standard dictionaries or common passwords like \"password\".\n5.  **Exclude personal info:** Do not use dates, license plate numbers, family names, or any nouns.\n6.  **Keep it unique:** Use different passwords for different accounts, especially for important ones like email and banking.\n7.  **Don't write it down:** Never write your password down where it can be found.\n8.  **Change regularly:** Update your passwords from time to time, especially if you suspect someone else knows them.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/user-goodpassword.html",
+        "https://help.gnome.org/gnome-help/user-changepassword.html",
+        "https://help.gnome.org/gnome-help/net-wireless-noconnection.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how do i choose a secure password",
+          "nearest_distance": 0.27645528438708944,
+          "kept": [
+            "https://help.gnome.org/gnome-help/user-goodpassword.html",
+            "https://help.gnome.org/gnome-help/user-goodpassword.html",
+            "https://help.gnome.org/gnome-help/user-goodpassword.html",
+            "https://help.gnome.org/gnome-help/user-changepassword.html",
+            "https://help.gnome.org/gnome-help/net-wireless-noconnection.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Here are the steps to choose a secure password based on the help pages:\n\n1.  **Mix character types:** Use a combination of upper-case and lower-case letters, numbers, symbols, and spaces to make it harder to guess.\n2.  **Use a phrase method:** Take the first letter of each word in a memorable phrase (like a movie or song title). For example, \"Flatland: A Romance of Many Dimensions\" becomes `F:ARoMD`.\n3.  **Make it long:** The more characters your password has, the longer it takes to crack.\n4.  **Avoid common words:** Do not use words found in standard dictionaries or common passwords like \"password\".\n5.  **Exclude personal info:** Do not use dates, license plate numbers, family names, or any nouns.\n6.  **Keep it unique:** Use different passwords for different accounts, especially for important ones like email and banking.\n7.  **Don't write it down:** Never write your password down where it can be found.\n8.  **Change regularly:** Update your passwords from time to time, especially if you suspect someone else knows them.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-25",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 1.39,
+      "reply": "To change which mail application opens when you click an email link, follow these steps:\n\n1. Open the **Activities** overview and start typing **Apps**.\n2. Select **Settings ▸ Apps** from the results to open the Apps panel.\n3. Select **Default Apps**.\n4. Change the **Mail** option to choose which email client you would like to be used by default.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-default-email.html",
+        "https://help.gnome.org/gnome-help/files-open.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how do i change which mail app opens when i click an email link on my laptop",
+          "nearest_distance": 0.29032517248536893,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-default-email.html",
+            "https://help.gnome.org/gnome-help/files-open.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To change which mail application opens when you click an email link, follow these steps:\n\n1. Open the **Activities** overview and start typing **Apps**.\n2. Select **Settings ▸ Apps** from the results to open the Apps panel.\n3. Select **Default Apps**.\n4. Change the **Mail** option to choose which email client you would like to be used by default.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-26",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.84,
+      "reply": "To change which application opens your PDF files (or any other file type) by default, follow these steps:\n\n1.  **Select** one of the PDF files you want to open with a different program.\n2.  **Right-click** the file and select **Properties**.\n3.  Click on the **Open With** tab.\n4.  Select the application you want to use from the list and click **Set as default**.\n\n*Note: This will change the default application for all files of that type, not just the one you selected.*\n\nIf you only want to open a specific file with a different app without changing the default setting:\n1.  **Right-click** the file.\n2.  Select the application you want from the top of the menu.\n3.  If you don't see it, select **Open With…** and then click **View All Apps** to browse all installed applications.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/files-open.html",
+        "https://help.gnome.org/gnome-help/files-autorun.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how do i open a file with a different app on my laptop, it keeps opening pdfs in the wrong program",
+          "nearest_distance": 0.3376153297378618,
+          "kept": [
+            "https://help.gnome.org/gnome-help/files-open.html",
+            "https://help.gnome.org/gnome-help/files-open.html",
+            "https://help.gnome.org/gnome-help/files-autorun.html",
+            "https://help.gnome.org/gnome-help/files-open.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To change which application opens your PDF files (or any other file type) by default, follow these steps:\n\n1.  **Select** one of the PDF files you want to open with a different program.\n2.  **Right-click** the file and select **Properties**.\n3.  Click on the **Open With** tab.\n4.  Select the application you want to use from the list and click **Set as default**.\n\n*Note: This will change the default application for all files of that type, not just the one you selected.*\n\nIf you only want to open a specific file with a different app without changing the default setting:\n1.  **Right-click** the file.\n2.  Select the application you want from the top of the menu.\n3.  If you don't see it, select **Open With…** and then click **View All Apps** to browse all installed applications.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-27",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 4.45,
+      "reply": "To share your laptop desktop so someone else can view or control it, follow these steps:\n\n1. Open the **Activities** overview and start typing **System**.\n2. Select **Settings ▸ System** from the results to open the System panel.\n3. Click on **Remote Desktop** to open the Desktop Sharing panel.\n4. Turn on **Desktop Sharing** to allow others to view your screen.\n5. If you want them to interact with your desktop (move cursor, run apps), also turn on **Remote Control**.\n\nTo connect from their device:\n- They will need a compatible client (e.g., Remmina, Connections, xfreerdp on Linux; mstsc on Windows; Thincast on any OS).\n- Provide them with your **Hostname** or **IP address**, and the **Port number** shown in the \"How to Connect\" section.\n  - If the port is not 3389, they must specify it (e.g., `address:port`).\n  - On many networks, add `.local` to your device name (e.g., `yourdevice.local`).\n- They will need your **username** and **password** for Desktop Sharing.\n\nOnce connected, you’ll see a \"Screen is being shared\" icon in your system status area. To stop sharing:\n1. Click the **system menu** on the top-right of the screen.\n2. Click **Screen is being shared**.\n3. Click **Turn off**.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/sharing-desktop.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "how can i share my laptop desktop so my mate can see my screen and help me remotely",
+          "nearest_distance": 0.30908820303916973,
+          "kept": [
+            "https://help.gnome.org/gnome-help/sharing-desktop.html",
+            "https://help.gnome.org/gnome-help/sharing-desktop.html",
+            "https://help.gnome.org/gnome-help/sharing-desktop.html",
+            "https://help.gnome.org/gnome-help/sharing-desktop.html",
+            "https://help.gnome.org/gnome-help/sharing-desktop.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To share your laptop desktop so someone else can view or control it, follow these steps:\n\n1. Open the **Activities** overview and start typing **System**.\n2. Select **Settings ▸ System** from the results to open the System panel.\n3. Click on **Remote Desktop** to open the Desktop Sharing panel.\n4. Turn on **Desktop Sharing** to allow others to view your screen.\n5. If you want them to interact with your desktop (move cursor, run apps), also turn on **Remote Control**.\n\nTo connect from their device:\n- They will need a compatible client (e.g., Remmina, Connections, xfreerdp on Linux; mstsc on Windows; Thincast on any OS).\n- Provide them with your **Hostname** or **IP address**, and the **Port number** shown in the \"How to Connect\" section.\n  - If the port is not 3389, they must specify it (e.g., `address:port`).\n  - On many networks, add `.local` to your device name (e.g., `yourdevice.local`).\n- They will need your **username** and **password** for Desktop Sharing.\n\nOnce connected, you’ll see a \"Screen is being shared\" icon in your system status area. To stop sharing:\n1. Click the **system menu** on the top-right of the screen.\n2. Click **Screen is being shared**.\n3. Click **Turn off**.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-28",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 1.96,
+      "reply": "To turn off automatic login so your password is required again:\n\n1. Open the **Activities** overview and start typing **System**.\n2. Select **Settings ▸ System** from the results to open the System panel.\n3. Select **Users** to open the Users panel.\n4. Press **Unlock** in the top right corner and type your password when prompted.\n5. Switch the **Automatic Login** switch to **off**.\n\n*Note: If your account type is Standard, you cannot change this setting yourself. You will need to contact your system administrator to disable it for you.*",
+      "sources": [
+        "https://help.gnome.org/gnome-help/user-autologin.html",
+        "https://help.gnome.org/gnome-help/session-screenlocks.html",
+        "https://help.gnome.org/gnome-help/power-closelid.html",
+        "https://help.gnome.org/gnome-help/privacy-screen-lock.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "my laptop logs in automatically without asking for a password, how do i turn that off",
+          "nearest_distance": 0.3235255497350006,
+          "kept": [
+            "https://help.gnome.org/gnome-help/user-autologin.html",
+            "https://help.gnome.org/gnome-help/user-autologin.html",
+            "https://help.gnome.org/gnome-help/session-screenlocks.html",
+            "https://help.gnome.org/gnome-help/power-closelid.html",
+            "https://help.gnome.org/gnome-help/privacy-screen-lock.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "To turn off automatic login so your password is required again:\n\n1. Open the **Activities** overview and start typing **System**.\n2. Select **Settings ▸ System** from the results to open the System panel.\n3. Select **Users** to open the Users panel.\n4. Press **Unlock** in the top right corner and type your password when prompted.\n5. Switch the **Automatic Login** switch to **off**.\n\n*Note: If your account type is Standard, you cannot change this setting yourself. You will need to contact your system administrator to disable it for you.*",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-29",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.79,
+      "reply": "Here are the steps to set up your USB-connected printer:\n\n1.  Make sure the printer is turned on.\n2.  Connect the printer to your laptop using the USB cable.\n3.  Wait for your system to search for drivers; you may be asked to authenticate (enter your password) to install them.\n4.  Once a message appears confirming the installation is finished, select **Print Test Page** to verify it works, or choose **Options** to make additional changes.\n\nIf the printer was not set up automatically:\n1.  Open the Activities overview and start typing **Printers**.\n2.  Click **Printers**.\n3.  If prompted, press **Unlock** in the top right corner and enter your password.\n4.  Press the **Add Printer…** button.\n5.  Select your new printer from the list and press **Add**.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/printing-setup.html",
+        "https://help.gnome.org/gnome-help/printing-name-location.html",
+        "https://help.gnome.org/gnome-help/printing-setup-default-printer.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "just bought a printer for my room, how do i set it up on my laptop? its plugged in by usb",
+          "nearest_distance": 0.31421584738233266,
+          "kept": [
+            "https://help.gnome.org/gnome-help/printing-setup.html",
+            "https://help.gnome.org/gnome-help/printing-setup.html",
+            "https://help.gnome.org/gnome-help/printing-name-location.html",
+            "https://help.gnome.org/gnome-help/printing-setup-default-printer.html",
+            "https://help.gnome.org/gnome-help/printing-name-location.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Here are the steps to set up your USB-connected printer:\n\n1.  Make sure the printer is turned on.\n2.  Connect the printer to your laptop using the USB cable.\n3.  Wait for your system to search for drivers; you may be asked to authenticate (enter your password) to install them.\n4.  Once a message appears confirming the installation is finished, select **Print Test Page** to verify it works, or choose **Options** to make additional changes.\n\nIf the printer was not set up automatically:\n1.  Open the Activities overview and start typing **Printers**.\n2.  Click **Printers**.\n3.  If prompted, press **Unlock** in the top right corner and enter your password.\n4.  Press the **Add Printer…** button.\n5.  Select your new printer from the list and press **Add**.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "u5-cov-30",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 2.22,
+      "reply": "Here are the steps to try before restarting your computer:\n\n1.  **Toggle Wi-Fi:** Open the Activities overview, type \"Wi-Fi\", and click on it to open the panel. Switch the Wi-Fi switch at the top-right of the window to **off** and then back to **on**.\n2.  **Toggle Airplane Mode:** If that doesn't work, switch the **Airplane Mode** switch to **on**, and then switch it back to **off**.\n3.  **Restart:** If neither of the above works, restart your computer.\n\nIf you are still having problems after restarting, connect to the internet using an Ethernet cable and update your computer.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/power-nowireless.html",
+        "https://help.gnome.org/gnome-help/power-suspendfail.html",
+        "https://help.gnome.org/gnome-help/power-suspend.html",
+        "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+        "https://help.gnome.org/gnome-help/power-closelid.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "stage": "within distance",
+          "query": "when i wake my laptop up from suspend the wifi is gone and i have to restart",
+          "nearest_distance": 0.2502821384178767,
+          "kept": [
+            "https://help.gnome.org/gnome-help/power-nowireless.html",
+            "https://help.gnome.org/gnome-help/power-suspendfail.html",
+            "https://help.gnome.org/gnome-help/power-suspend.html",
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+            "https://help.gnome.org/gnome-help/power-closelid.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Here are the steps to try before restarting your computer:\n\n1.  **Toggle Wi-Fi:** Open the Activities overview, type \"Wi-Fi\", and click on it to open the panel. Switch the Wi-Fi switch at the top-right of the window to **off** and then back to **on**.\n2.  **Toggle Airplane Mode:** If that doesn't work, switch the **Airplane Mode** switch to **on**, and then switch it back to **off**.\n3.  **Restart:** If neither of the above works, restart your computer.\n\nIf you are still having problems after restarting, connect to the internet using an Ethernet cable and update your computer.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    }
+  ]
+}

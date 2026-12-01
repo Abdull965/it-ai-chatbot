@@ -1,0 +1,14 @@
+[
+ {"id": "lib-phish-clicked", "group": "library", "turns": ["i think i clicked a link in a dodgy email and typed my password in, what do i do"]},
+ {"id": "lib-hacked-account", "group": "library", "turns": ["someone has got into my instagram and changed the password"]},
+ {"id": "lib-2sv", "group": "library", "turns": ["what is two step verification and should i turn it on for my email"]},
+ {"id": "lib-password", "group": "library", "turns": ["whats the best way to make a strong password i can actually remember"]},
+ {"id": "lib-sell-laptop", "group": "library", "turns": ["im selling my old laptop, what should i do to it first"]},
+ {"id": "lib-scam-text", "group": "library", "turns": ["i got a text saying i missed a parcel with a link, is it a scam and how do i report it"]},
+ {"id": "lib-bsod", "group": "library", "turns": ["my windows 11 laptop keeps blue screening with a stop code, how do i find out why"]},
+ {"id": "lib-wifi-8021x", "group": "library", "turns": ["windows 11 wont connect to the campus wifi, it says cant connect to this network after i type my username and password"]},
+ {"id": "lib-black-screen", "group": "library", "turns": ["after i sign in to windows i just get a black screen with a mouse pointer"]},
+ {"id": "lib-password-rules", "group": "library", "turns": ["does the NIST standard say passwords should be changed every few months?"]},
+ {"id": "lib-none-printer", "group": "library", "turns": ["my printer at home prints blank pages"]},
+ {"id": "lib-none-mac", "group": "library", "turns": ["my macbook wont charge"]}
+]

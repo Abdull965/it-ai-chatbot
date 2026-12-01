@@ -1,0 +1,5 @@
+# MetalLB can announce addresses in two ways: on the local network (layer 2), or to routers using BGP.
+# We only use layer 2. The BGP side brings a routing daemon that listens on every node's network for
+# nothing, so it is switched off: less running, and less exposed.
+frrk8s:
+  enabled: false

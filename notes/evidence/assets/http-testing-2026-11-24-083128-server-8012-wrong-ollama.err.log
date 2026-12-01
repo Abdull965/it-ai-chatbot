@@ -1,0 +1,6 @@
+INFO:     Started server process [500]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8012 (Press CTRL+C to quit)
+2026-11-24 08:31:41,841 ERROR chat.web EmbeddingUnavailable on /api/chat: The embedding model did not answer: All connection attempts failed
+2026-11-24 08:31:43,895 ERROR chat.web EmbeddingUnavailable on /api/chat: The embedding model did not answer: All connection attempts failed

@@ -1,0 +1,31 @@
+﻿{
+ "two turns": {
+  "first": 200,
+  "first_reply_chars": 543,
+  "second": 200,
+  "second_seconds": 2.4,
+  "second_sources": 2
+ },
+ "earlier reply of 2030 chars": 200,
+ "student message of 2030 chars": {
+  "code": "invalid_request",
+  "message": "Messages are limited to 2000 characters."
+ },
+ "escaped JSON, 19 full messages": {
+  "bytes": 228688,
+  "status": 200
+ },
+ "wrong method": {
+  "status": 405,
+  "allow": "POST",
+  "cache": "no-store"
+ },
+ "unknown address": {
+  "status": 404,
+  "body": {
+   "code": "not_found",
+   "message": "There is nothing at this address."
+  }
+ },
+ "trailing slash": 404
+}

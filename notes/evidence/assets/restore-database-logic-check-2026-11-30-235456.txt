@@ -1,0 +1,36 @@
+﻿
+Check                                                                                    Result Detail                                                                                                  
+-----                                                                                    ------ ------                                                                                                  
+A database with tables is refused before anything is created                             PASS   error: The chatbot database already has 3 tables. A restore is only for an empty database; nothing was  
+                                                                                                changed.; applied 0                                                                                     
+The real bucket (backups of two volumes) is refused, nothing created                     PASS   applied 0; The bucket holds database backups from 2 clusters, and the newest is not always the right    
+                                                                                                one (a new cluster's own dumps are empty until it has been restored). Nothing was changed. Choose one   
+                                                                                                and run again with -BackupUrl '<address>'. The newest from each:                                        
+The refusal lists the newest backup of each volume, and only those                       PASS   listed: backup=backup-7c2f6ec377cc4b9e, backup=backup-f00c578a502d419d                                  
+An empty bucket is refused after waiting, nothing created                                PASS   asked 60 times; error: No complete backup of the database dump was found in the bucket after ten        
+                                                                                                minutes. Has 08-backup.ps1 been run on this cluster?                                                    
+Backups of one volume: the newest is loaded                                              PASS   storage class fromBackup: s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-7c2f6ec377cc4b9e&volume=pvc-f
+                                                                                                045bb03-ecfa-4626-8ef9-218664723f01; error:                                                             
+The storage class keeps the encryption settings and gets its own name                    PASS   checked in what was applied                                                                             
+The job and its volume are removed afterwards                                            PASS   delete job restore-database -n chatbot --ignore-not-found --wait=true; delete pvc restored-dump -n      
+                                                                                                chatbot --ignore-not-found --wait=true; delete storageclass restore-database-235452 --ignore-not-found  
+An unfinished backup and another claim's backup are passed over, whatever the list order PASS   storage class fromBackup: s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-7c2f6ec377cc4b9e&volume=pvc-f
+                                                                                                045bb03-ecfa-4626-8ef9-218664723f01; error:                                                             
+-BackupUrl is used as given and the bucket is not searched                               PASS   fromBackup s3://chosen?backup=backup-chosen; error:                                                     
+-BackupUrl does not skip the empty-database check                                        PASS   error: The chatbot database already has 3 tables. A restore is only for an empty database; nothing was  
+                                                                                                changed.                                                                                                
+-Expect: matching figures pass, numbers and strings alike                                PASS   error: ; Matches what was expected: DOCUMENTS, TICKETS, TICKETS_MD5.                                    
+-Expect: a different figure fails and names it                                           PASS   error: The database was loaded, but not with what was expected: TICKETS is 257, expected 258.           
+-Expect: a figure the job does not print fails                                           PASS   error: The database was loaded, but not with what was expected: VECTOR is , expected 0.8.1.             
+-Expect: a checksum in capitals is accepted (hex, so same value)                         PASS   error:                                                                                                  
+A loaded backup with no help pages fails, even without -Expect                           PASS   error: The backup held an empty database, and it has been loaded: the tables now exist with nothing in  
+                                                                                                them. To load another backup, delete and recreate the database (kubectl delete cluster chatbot-db -n    
+                                                                                                chatbot, then 06-database.ps1) and run this again with -BackupUrl.                                      
+A failed job fails the script and shows the job's output                                 PASS   error: The restore did not finish (job state: 'Failed'). The load is all or nothing, so the database is 
+                                                                                                still empty; the lines above say why.                                                                   
+A job marked Complete without RESTORE_DONE still fails                                   PASS   error: The restore did not finish (job state: 'Complete'). The load is all or nothing, so the database  
+                                                                                                is still empty; the lines above say why.                                                                
+Every kubectl call was answered by the fake (none reached a cluster)                     PASS   no unanswered calls                                                                                     
+
+
+

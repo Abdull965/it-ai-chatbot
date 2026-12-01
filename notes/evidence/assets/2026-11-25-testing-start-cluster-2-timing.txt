@@ -1,0 +1,1 @@
+﻿Start-Cluster (2nd) exit=0 start=12:57:28 end=12:58:05 seconds=37.5; first VM start 12:56:36 -> 90 s

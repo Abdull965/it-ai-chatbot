@@ -1,0 +1,27 @@
+﻿
+Check                                                                                 Result Detail                                                                                                     
+-----                                                                                 ------ ------                                                                                                     
+App login works from another namespace via chatbot-db-rw, certificate verified        PASS   sslmode=verify-full, user: chatbot                                                                         
+Application connection is encrypted                                                   PASS   true TLSv1.3                                                                                               
+Unencrypted login is refused                                                          FAIL   accepted, ssl = false                                                                                      
+Wrong password is refused                                                             PASS   psql: error: connection to server at "chatbot-db-rw.chatbot.svc" (10.43.94.210), port 5432 failed: FATAL:  
+                                                                                             password authentication failed for user "chatbot"                                                          
+Database port closed to an unrelated namespace                                        FAIL   port reachable from tester-dbclient: True; network policies in chatbot: 0                                  
+App account can create a table with a vector column and write to it                   PASS   1                                                                                                          
+Vector of the wrong size is rejected                                                  PASS   ERROR:  expected 3 dimensions, not 2                                                                       
+App account holds no administrator flags                                              PASS   super,createrole,createdb,replication,bypassrls = false,false,false,false,false                            
+App account cannot create roles, change settings, read server files or add extensions PASS   all four refused                                                                                           
+hnsw index builds on 3000 vectors of 1024 dimensions                                  PASS   rows: 3000; build 1.0 s including about 0.5 s of kubectl overhead                                          
+Nearest-neighbour query uses the hnsw index                                           PASS   execution time 1.56 ms                                                                                     
+Index answers match an exact search (at least 8 of the top 10 at ef_search 400)       PASS   shared with exact top 10: 7 at ef_search 40, 10 at ef_search 400                                           
+Client writes resume within 60 s of losing the primary                                PASS   34 writes, 2 failed, writes interrupted for 5.1 s; primary chatbot-db-1 -> chatbot-db-2; first error:      
+                                                                                             psql: error: connection to server at "chatbot-db-rw.chatbot.svc" (10.43.94.210), port 5432 failed: FATAL:  
+                                                                                             the database                                                                                               
+No acknowledged write lost in the takeover                                            PASS   32 acknowledged, 32 stored, 0 acknowledged but missing                                                     
+Back to three healthy copies after the takeover                                       PASS   Cluster in healthy state                                                                                   
+A write succeeds while one follower is gone                                           FAIL   followers attached at the time: 2; write took 0.11 s including kubectl                                     
+Back to three healthy copies after losing a follower                                  PASS   deleted ["chatbot-db-1","chatbot-db-2","chatbot-db-3"]                                                     
+Re-running 06-database.ps1 changes nothing (generation, pods, primary)                PASS   unchanged                                                                                                  
+
+
+

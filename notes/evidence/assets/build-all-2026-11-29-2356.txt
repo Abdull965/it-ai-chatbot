@@ -1,0 +1,75 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261129235633
+Username: DESKTOP-K92PP5L\User
+RunAs User: DESKTOP-K92PP5L\User
+Configuration Name: 
+Machine: DESKTOP-K92PP5L (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command $__script = $env:SHELL_LAUNCHER_SCRIPT; $env:SHELL_LAUNCHER_SCRIPT = $null; Invoke-Expression -Command $__script
+Process ID: 31988
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+########## Database (PostgreSQL x3)
+
+
+
+
+
+
+
+
+
+
+
+########## Off-site backup
+
+
+
+
+
+
+
+########## Database loaded from the backup
+Looking in the bucket for backups of the database dump ...
+Newest backup: backup-7c2f6ec377cc4b9e, snapshot taken 2026-11-29T19:49:18Z, 104857600 bytes.
+Restoring from s3://eam-backup-7k3q9x@eu-north-1/?backup=backup-7c2f6ec377cc4b9e&volume=pvc-f045bb03-ecfa-4626-8ef9-218664723f01
+TAKEN_AT 2026-11-29T19:48:59Z
+DUMP_BYTES 4593072
+DOCUMENTS 39
+PASSAGES 859
+TICKETS 257
+DOCUMENTS_MD5 6f25b7c1ff6c14884ff9ba121647c51a
+PASSAGES_MD5 a1dbcb42229bfb33ebed4e68cb4beefb
+TICKETS_MD5 3cd5a10f4518739e946fff921c0e6107
+RESTORE_DONE
+Matches what was expected: DOCUMENTS, DOCUMENTS_MD5, PASSAGES, PASSAGES_MD5, TICKETS, TICKETS_MD5.
+The database was loaded from the off-site backup. Next: 07-chat-service.ps1, which gives each login its rights again.
+
+########## Chat service (x3)
+Image for this version of the service: localhost/eam/chat:65a64209797c
+Building on storage-1 ...
+
+
+
+PS>TerminatingError(): "Building the image failed (exit code 1)."
+
+PS>TerminatingError(): "Building the image failed (exit code 1)."
+>> TerminatingError(): "Building the image failed (exit code 1)."
+
+Step                            Seconds
+----                            -------
+Database (PostgreSQL x3)              5
+Off-site backup                       6
+Database loaded from the backup      98
+**********************
+Windows PowerShell transcript end
+End time: 20261129235827
+**********************

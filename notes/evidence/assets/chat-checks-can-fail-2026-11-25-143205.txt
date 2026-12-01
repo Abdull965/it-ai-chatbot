@@ -1,0 +1,12 @@
+﻿
+Check                                                                Result Detail                                                                             
+-----                                                                ------ ------                                                                             
+Network check reports FAIL when nothing blocks the service           PASS   probe said: OPEN                                                                   
+Network check reports PASS once the live rules are copied in         PASS   probe said: BLOCKED                                                                
+A pod in another namespace cannot connect to a live chat copy        PASS   probe said: BLOCKED                                                                
+Non-root check reports FAIL for a container running as root          PASS   user id 0                                                                          
+Internet check reports FAIL when nothing blocks outgoing connections PASS   connection attempt exit code 0 (0 means it connected, so the real check would FAIL)
+Rate-limit check reports FAIL when there is no limit                 PASS   100 requests, 20 at a time: 0 refused, 100 served, other:                          
+
+
+

@@ -1,0 +1,53 @@
+[
+  {
+    "step": "ask: my laptop won't connect to the wifi",
+    "seconds": 7.6,
+    "reply": "IT Help Assistant\n\nNo worries, let's get your Wi-Fi working again.\n\nFirst, did this happen right after you woke your computer up from sleep or hibernation?",
+    "basis_line": [],
+    "cards": 0
+  },
+  {
+    "step": "ask: It's Windows 11. It says no internet, secured.",
+    "seconds": 9.08,
+    "reply": "IT Help Assistant\n\nGot it. Since it says \"Secured\" but \"No Internet,\" your laptop is connected to the Wi-Fi network but can't reach the web. This often happens after waking from sleep or if the connection got stuck.\n\nLet's try resetting the Wi-Fi adapter first:\n\nClick the Wi-Fi icon in the taskbar (bottom right).\nTurn Airplane mode ON, wait 5 seconds, then turn it OFF.\n\nDid that fix it, or does it still say \"No Internet\"?\n\nPartly from the help library, partly from general IT knowledge that was not checked against it.\n\nWhere this came from\nI have no wireless network when I wake up my computer\n(opens in a new tab)\n (CC BY-SA 3.0, GNOME Documentation Project, https://creativecommons.org/licenses/by-sa/3.0/)",
+    "basis_line": [
+      "Partly from the help library, partly from general IT knowledge that was not checked against it."
+    ],
+    "cards": 0
+  },
+  {
+    "step": "ask: I've already restarted the laptop and the router.",
+    "seconds": 9.08,
+    "reply": "IT Help Assistant\n\nThanks for trying those steps. Since restarting didn't work, let's check if your computer is actually getting an IP address from the network.\n\nPlease open Command Prompt (search for \"cmd\" in the Start menu) and type this command:\n\nipconfig /all\n\nLook for the section under Wireless LAN adapter Wi-Fi. Can you tell me what it says next to IPv4 Address? (It should look like 192.168.x.x or 10.x.x.x). If it starts with 169.254, that's a clue too.\n\nFrom general IT knowledge, not checked against the help library. Treat it as a suggestion.",
+    "basis_line": [
+      "From general IT knowledge, not checked against the help library. Treat it as a suggestion."
+    ],
+    "cards": 0
+  },
+  {
+    "step": "ask staff (1)",
+    "reply": "IT Help Assistant\n\nUnderstood. Since you've already tried restarting both your laptop and the router without success, I can arrange for an IT staff member to take a closer look at your connection.\n\nWould you like me to pass this issue on to a member of IT staff?\n\nPass this to IT staff?\n\nWhat IT staff would be told:\n\nThe student's Windows 11 laptop connects to the Wi-Fi network but shows \"No Internet, Secured\" and cannot access the web.\n\nAlready tried:\n\nRestarted the laptop\nRestarted the router\nNo, keep trying\nYes, pass it on",
+    "card": "Pass this to IT staff?\n\nWhat IT staff would be told:\n\nThe student's Windows 11 laptop connects to the Wi-Fi network but shows \"No Internet, Secured\" and cannot access the web.\n\nAlready tried:\n\nRestarted the laptop\nRestarted the router\nNo, keep trying\nYes, pass it on"
+  },
+  {
+    "step": "no, keep trying",
+    "card_after": "Pass this to IT staff?\n\nWhat IT staff would be told:\n\nThe student's Windows 11 laptop connects to the Wi-Fi network but shows \"No Internet, Secured\" and cannot access the web.\n\nAlready tried:\n\nRestarted the laptop\nRestarted the router\n\nNot passed to IT staff. Carry on with your question below."
+  },
+  {
+    "step": "ask: OK, what else can I try?",
+    "seconds": 7.01,
+    "reply": "IT Help Assistant\n\nNo problem, let's try one more thing before we escalate this. Since you have an IP address (or even if you don't), sometimes the network profile gets stuck.\n\nLet's forget the Wi-Fi network and reconnect:\n\nGo to Settings > Network & internet > Wi-Fi.\nClick on Manage known networks.\nFind your university Wi-Fi name in the list, click it, and select Forget.\nNow, try connecting to that same Wi-Fi network again as if it were new (you'll need to enter the password).\n\nDid that get you online?\n\nFrom general IT knowledge, not checked against the help library. Treat it as a suggestion.",
+    "basis_line": [
+      "From general IT knowledge, not checked against the help library. Treat it as a suggestion."
+    ],
+    "cards": 1
+  },
+  {
+    "step": "yes, pass it on",
+    "card": "Pass this to IT staff?\n\nWhat IT staff would be told:\n\nThe student's Windows 11 laptop connects to the university Wi-Fi but shows \"No Internet, Secured\" and cannot access the web.\n\nAlready tried:\n\nRestarted the laptop\nRestarted the router\n\nThis is a pilot: requests sent here are not yet read by the university's IT Help Desk.\n\nEmail address for IT staff to reply to\n\nKept with this request and deleted when the request is closed.\n\nInclude this conversation, so I do not have to explain again\n\nIf ticked, the conversation is stored with the request and deleted when the request is closed.\n\nCancel\nSend to IT staff"
+  },
+  {
+    "step": "done",
+    "ok": true
+  }
+]

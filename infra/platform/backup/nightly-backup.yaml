@@ -1,0 +1,22 @@
+# Every night Longhorn uploads the volumes in the "offsite" group to the backup store outside the PC,
+# and keeps the last seven backups. Only changed blocks are sent after the first.
+#
+# Seven backups, not seven nights: a run of tests\Test-BackupRestore.ps1 makes a real backup through
+# this same job, and it counts. Seven test runs in a day would push out every nightly backup.
+#
+# A volume joins the group by a label on its claim (see database-dump.yaml). Today that is one volume:
+# the database dump. Everything else in the cluster is rebuilt by the build scripts, so it is not sent.
+# That only holds while the scripts themselves, and the storage key, exist somewhere other than the PC.
+apiVersion: longhorn.io/v1beta2
+kind: RecurringJob
+metadata:
+  name: offsite-nightly
+  namespace: longhorn-system
+spec:
+  task: backup
+  # UTC. The dump is written at 03:30 UK time, which is 03:30 UTC in winter and 02:30 UTC in summer,
+  # so this is always at least an hour after it.
+  cron: "30 4 * * *"
+  retain: 7
+  concurrency: 1
+  groups: [offsite]

@@ -1,0 +1,119 @@
+# A nightly copy of the chatbot's database, written to a small encrypted volume of its own.
+#
+# The database already exists three times in the cluster, but all three are on one PC and all three
+# faithfully repeat a mistake (a deleted table is deleted three times). This is a separate copy from a
+# point in time, and Longhorn then sends the volume it sits on to storage outside the PC
+# (nightly-backup.yaml). The dump itself is complete and portable: once the file is in hand, loading it
+# needs only PostgreSQL. Getting the file out of the bucket needs Longhorn and the storage key.
+#
+# The volume is encrypted with the same key as the database's own volumes, and Longhorn uploads it still
+# encrypted, so the cloud provider holds data it cannot read. The price: without that key
+# (~\.eam\longhorn-crypto-key on the build PC) the off-site copy is useless. Keep a copy of the key
+# somewhere other than the PC.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: database-dump
+  namespace: chatbot
+  labels:
+    # Longhorn's nightly job backs up every volume whose claim carries this label.
+    recurring-job-group.longhorn.io/offsite: enabled
+    recurring-job.longhorn.io/source: enabled
+spec:
+  accessModes: [ReadWriteOnce]
+  storageClassName: longhorn-encrypted
+  resources:
+    requests:
+      storage: 1Gi
+---
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: database-dump
+  namespace: chatbot
+spec:
+  # 03:30, after the 03:15 job that deletes tickets over 90 days old, so a dump never carries a ticket
+  # that had just been due for deletion. Longhorn uploads the volume at 04:30 UTC.
+  # Deleted tickets still live on in the seven backups kept, so for up to a week longer (noted in D-027).
+  schedule: "30 3 * * *"
+  timeZone: Europe/London
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 1
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      backoffLimit: 2
+      template:
+        metadata:
+          labels:
+            app: database-dump
+            chatbot/db-access: "true"
+        spec:
+          restartPolicy: Never
+          automountServiceAccountToken: false
+          enableServiceLinks: false
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 26               # the "postgres" user in the database image
+            runAsGroup: 26
+            fsGroup: 26
+            seccompProfile: { type: RuntimeDefault }
+          containers:
+            - name: dump
+              # The database's own image, already on every node, so pg_dump matches the server exactly.
+              image: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+              imagePullPolicy: IfNotPresent
+              command: ["/bin/sh", "-ec"]
+              args:
+                - |
+                  # A pod that started a second ago is not yet in the cluster's network rules, and its
+                  # first connection is refused (seen 2026-11-29; the same family as fault 5 in the
+                  # troubleshooting log). So wait until the database answers, for up to a minute.
+                  tries=0
+                  until pg_isready --quiet --timeout=5; do
+                    tries=$((tries + 1))
+                    [ "$tries" -lt 12 ] || { echo "The database did not accept a connection within a minute."; exit 1; }
+                    sleep 5
+                  done
+                  # Written under a temporary name and renamed only when complete, so a dump that
+                  # failed half way can never replace a good one.
+                  # --no-privileges: the dump carries the data and tables, not who may do what. A dump
+                  # that named our logins would refuse to load into any database that lacks them,
+                  # which is exactly where a restore happens. Rights are given again by grants.sql.
+                  pg_dump --format=custom --no-owner --no-privileges --file=/dump/chatbot.dump.partial
+                  pg_restore --list /dump/chatbot.dump.partial > /dev/null
+                  mv /dump/chatbot.dump.partial /dump/chatbot.dump
+                  date -u +%Y-%m-%dT%H:%M:%SZ > /dump/taken-at.txt
+                  echo "Dump complete: $(stat -c %s /dump/chatbot.dump) bytes at $(cat /dump/taken-at.txt)"
+              env:
+                # Read from a follower, so the dump never slows the copy that students' requests use.
+                # The login can read every table and change none.
+                - { name: PGHOST, value: chatbot-db-ro.chatbot }
+                - { name: PGDATABASE, value: chatbot }
+                - name: PGUSER
+                  valueFrom:
+                    secretKeyRef: { name: chatbot-db-backup-reader, key: username }
+                - name: PGPASSWORD
+                  valueFrom:
+                    secretKeyRef: { name: chatbot-db-backup-reader, key: password }
+                - { name: PGSSLMODE, value: verify-full }
+                - { name: PGSSLROOTCERT, value: /etc/chatbot-db-ca/ca.crt }
+                - { name: PGCONNECT_TIMEOUT, value: "15" }
+              volumeMounts:
+                - { name: dump, mountPath: /dump }
+                - { name: db-ca, mountPath: /etc/chatbot-db-ca, readOnly: true }
+              securityContext:
+                allowPrivilegeEscalation: false
+                readOnlyRootFilesystem: true
+                capabilities: { drop: [ALL] }
+              resources:
+                requests: { cpu: 50m, memory: 128Mi }
+                limits: { memory: 512Mi }
+          volumes:
+            - name: dump
+              persistentVolumeClaim:
+                claimName: database-dump
+            - name: db-ca
+              secret:
+                secretName: chatbot-db-ca
+                items: [{ key: ca.crt, path: ca.crt }]

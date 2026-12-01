@@ -1,0 +1,57 @@
+﻿...........................x............................................ [ 11%]
+...................................................x.................... [ 23%]
+........................................................................ [ 34%]
+.................xxxxx..................sssss..sssss.................... [ 46%]
+...................sssssssssssssxxxxxxxxxxxxxxxxx....................... [ 57%]
+........................................................................ [ 69%]
+........................................................................ [ 80%]
+........................................................................ [ 92%]
+.......................xxx........................                       [100%]
+=========================== short test summary info ===========================
+XFAIL tests/test_chunking_edges.py::test_a_passage_never_exceeds_the_limit_by_more_than_a_short_label - DEFECT (minor): the title-and-heading label is not counted, so a long heading makes a passage far larger than the limit
+XFAIL tests/test_html_reader_edges.py::test_list_item_text_after_a_nested_paragraph_is_kept - DEFECT (minor): text after a nested block inside a list item is dropped
+XFAIL tests/test_reader_and_crawler_more.py::test_the_lines_of_a_command_block_stay_separate - DEFECT (minor): the lines of a <pre> block are joined into one, so three commands read as one
+XFAIL tests/test_reader_and_crawler_more.py::test_content_the_page_hides_is_not_read - DEFECT (minor): content the page itself hides (the hidden attribute, <template>) is stored and searchable
+XFAIL tests/test_reader_and_crawler_more.py::test_text_written_directly_in_a_div_is_kept - DEFECT (minor): text not wrapped in a paragraph, list or table element is dropped; pages that put text straight in <div> lose it
+XFAIL tests/test_reader_and_crawler_more.py::test_a_redirected_page_is_stored_once - DEFECT (minor): a page reached through a redirect is stored under the old address as well as its own, so it is found twice
+XFAIL tests/test_reader_and_crawler_more.py::test_links_on_a_redirected_page_are_followed_from_where_it_landed - DEFECT (minor): links on a redirected page are resolved against the old address, so pages next to the new one are missed
+XFAIL tests/test_tickets_more.py::test_only_the_json_value_true_counts_as_agreeing_to_share_the_conversation[1] - include_conversation is a lax bool: 1, 'true', 'yes', 'on' and 1.0 count as agreement and the conversation is stored
+XFAIL tests/test_tickets_more.py::test_only_the_json_value_true_counts_as_agreeing_to_share_the_conversation['true'] - include_conversation is a lax bool: 1, 'true', 'yes', 'on' and 1.0 count as agreement and the conversation is stored
+XFAIL tests/test_tickets_more.py::test_only_the_json_value_true_counts_as_agreeing_to_share_the_conversation['yes'] - include_conversation is a lax bool: 1, 'true', 'yes', 'on' and 1.0 count as agreement and the conversation is stored
+XFAIL tests/test_tickets_more.py::test_only_the_json_value_true_counts_as_agreeing_to_share_the_conversation['on'] - include_conversation is a lax bool: 1, 'true', 'yes', 'on' and 1.0 count as agreement and the conversation is stored
+XFAIL tests/test_tickets_more.py::test_only_the_json_value_true_counts_as_agreeing_to_share_the_conversation[1.0] - include_conversation is a lax bool: 1, 'true', 'yes', 'on' and 1.0 count as agreement and the conversation is stored
+XFAIL tests/test_tickets_more.py::test_a_personal_detail_with_an_invisible_character_inside_is_still_refused[email+ZWSP] - an invisible character (zero-width space, soft hyphen) inside a personal detail hides it from privacy.py
+XFAIL tests/test_tickets_more.py::test_a_personal_detail_with_an_invisible_character_inside_is_still_refused[username+ZWSP] - an invisible character (zero-width space, soft hyphen) inside a personal detail hides it from privacy.py
+XFAIL tests/test_tickets_more.py::test_a_personal_detail_with_an_invisible_character_inside_is_still_refused[username+soft-hyphen] - an invisible character (zero-width space, soft hyphen) inside a personal detail hides it from privacy.py
+XFAIL tests/test_tickets_more.py::test_a_personal_detail_with_an_invisible_character_inside_is_still_refused[password+ZWSP] - an invisible character (zero-width space, soft hyphen) inside a personal detail hides it from privacy.py
+XFAIL tests/test_tickets_more.py::test_a_summary_with_nothing_to_read_is_refused - a summary of ten zero-width spaces passes min_length=10 and is stored as a ticket that says nothing
+XFAIL tests/test_tickets_more.py::test_a_message_with_nothing_to_read_is_refused_in_a_ticket_as_in_a_chat - ticket messages are not checked like chat messages: one made only of spaces is stored
+XFAIL tests/test_tickets_more.py::test_an_overlong_summary_is_not_refused_with_the_message_length_rule - a 501-character summary is refused with 'Messages are limited to 2000 characters.', which is untrue
+XFAIL tests/test_tickets_more.py::test_show_does_not_pass_terminal_escape_sequences_to_the_staff_terminal - 'show' prints terminal escape sequences from the summary, steps and conversation to the staff member's terminal
+XFAIL tests/test_tickets_more.py::test_a_reference_followed_by_a_newline_is_not_a_reference - is_reference uses re.match with $, which also matches before a final newline, so 'IT-7K3F-Q9XD\n' passes
+XFAIL tests/test_tickets_more.py::test_list_prints_exactly_one_line_per_ticket - a newline in a summary lets one ticket print as two lines in 'list', so a forged ticket line can appear
+XFAIL tests/test_tickets_more.py::test_list_piped_to_a_file_on_windows_survives_an_emoji_in_a_ticket - on Windows, 'list' piped to a file or another program crashes with UnicodeEncodeError if any ticket holds an emoji
+XFAIL tests/test_tickets_more.py::test_a_burst_just_over_the_connection_limit_still_serves_most_students - past uvicorn's limit_concurrency (8 x max_in_flight = 64 connections) every request is refused, not only the excess, with plain-text 503s
+XFAIL tests/browser/test_hand_over_more.py::test_new_chat_while_a_ticket_is_sending_does_not_lose_the_reference[chromium] - New chat stays enabled while a ticket is sending; the card is removed and the reference is never shown
+XFAIL tests/browser/test_hand_over_more.py::test_keyboard_focus_is_not_lost_after_the_form_goes[chromium-sent] - After Send succeeds or No thanks is pressed the focused button is removed, and focus falls to the page body
+XFAIL tests/browser/test_hand_over_more.py::test_keyboard_focus_is_not_lost_after_the_form_goes[chromium-declined] - After Send succeeds or No thanks is pressed the focused button is removed, and focus falls to the page body
+SKIPPED [1] tests\test_store_database.py:65: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_store_database.py:75: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_store_database.py:86: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_store_database.py:96: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_store_database.py:105: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_store_failures.py:96: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_store_failures.py:105: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_store_failures.py:117: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_store_failures.py:129: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_store_failures.py:157: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_tickets_database.py:49: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_tickets_database.py:62: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_tickets_database.py:70: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_tickets_database.py:87: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_tickets_database.py:101: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_tickets_database.py:110: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_tickets_database.py:122: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [1] tests\test_tickets_database.py:126: needs DATABASE_URL (a tunnel to the real database)
+SKIPPED [5] tests\test_tickets_database.py:143: needs DATABASE_URL (a tunnel to the real database)
+576 passed, 23 skipped, 27 xfailed in 51.26s

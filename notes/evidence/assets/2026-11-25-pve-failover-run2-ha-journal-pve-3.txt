@@ -1,0 +1,65 @@
+﻿2026-11-25T10:24:09+00:00 pve-3 pve-ha-lrm[11978]: stopping service vm:103 (timeout=300)
+2026-11-25T10:24:09+00:00 pve-3 pve-ha-lrm[11978]: <root@pam> starting task UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:
+2026-11-25T10:24:09+00:00 pve-3 pve-ha-lrm[11979]: shutdown VM 103: UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:
+2026-11-25T10:24:14+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:24:19+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:24:24+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:24:29+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:24:34+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:24:39+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:24:44+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:24:49+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:24:54+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:24:59+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:25:04+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:25:09+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:25:14+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:25:19+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:25:24+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:25:29+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:25:34+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:25:39+00:00 pve-3 pve-ha-lrm[11978]: Task 'UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam:' still active, waiting
+2026-11-25T10:25:40+00:00 pve-3 pve-ha-lrm[11978]: <root@pam> end task UPID:pve-3:00002ECB:000271E6:6B06B749:qmshutdown:103:root@pam: OK
+2026-11-25T10:25:40+00:00 pve-3 pve-ha-lrm[11978]: service status vm:103 stopped
+2026-11-25T10:25:49+00:00 pve-3 systemd[1]: Stopping pve-ha-lrm.service - PVE Local HA Resource Manager Daemon...
+2026-11-25T10:25:50+00:00 pve-3 pve-ha-lrm[1094]: received signal TERM
+2026-11-25T10:25:50+00:00 pve-3 pve-ha-lrm[1094]: got shutdown request with shutdown policy 'conditional'
+2026-11-25T10:25:50+00:00 pve-3 pve-ha-lrm[1094]: shutdown LRM, stop all services
+2026-11-25T10:25:55+00:00 pve-3 pve-ha-crm[1072]: successfully acquired lock 'ha_manager_lock'
+2026-11-25T10:25:55+00:00 pve-3 pve-ha-crm[1072]: watchdog active
+2026-11-25T10:25:55+00:00 pve-3 pve-ha-crm[1072]: status change slave => master
+2026-11-25T10:25:55+00:00 pve-3 pve-ha-crm[1072]: using scheduler mode 'static'
+2026-11-25T10:25:59+00:00 pve-3 pve-ha-lrm[1094]: watchdog closed (disabled)
+2026-11-25T10:25:59+00:00 pve-3 pve-ha-lrm[1094]: server stopped
+2026-11-25T10:26:00+00:00 pve-3 systemd[1]: pve-ha-lrm.service: Deactivated successfully.
+2026-11-25T10:26:00+00:00 pve-3 systemd[1]: Stopped pve-ha-lrm.service - PVE Local HA Resource Manager Daemon.
+2026-11-25T10:26:00+00:00 pve-3 systemd[1]: pve-ha-lrm.service: Consumed 3.368s CPU time, 238.8M memory peak.
+2026-11-25T10:26:00+00:00 pve-3 systemd[1]: Stopping pve-ha-crm.service - PVE Cluster HA Resource Manager Daemon...
+2026-11-25T10:26:00+00:00 pve-3 pve-ha-crm[1072]: received signal TERM
+2026-11-25T10:26:00+00:00 pve-3 pve-ha-crm[1072]: server received shutdown request
+2026-11-25T10:26:05+00:00 pve-3 pve-ha-crm[1072]: lost lock 'ha_manager_lock - cfs lock update failed - Permission denied
+2026-11-25T10:26:10+00:00 pve-3 pve-ha-crm[1072]: status change master => lost_manager_lock
+2026-11-25T10:26:10+00:00 pve-3 pve-ha-crm[1072]: watchdog closed (disabled)
+2026-11-25T10:26:10+00:00 pve-3 pve-ha-crm[1072]: server stopped
+2026-11-25T10:26:11+00:00 pve-3 systemd[1]: pve-ha-crm.service: Deactivated successfully.
+2026-11-25T10:26:11+00:00 pve-3 systemd[1]: Stopped pve-ha-crm.service - PVE Cluster HA Resource Manager Daemon.
+2026-11-25T10:26:11+00:00 pve-3 systemd[1]: pve-ha-crm.service: Consumed 1.553s CPU time, 235.5M memory peak.
+-- Boot 167e8fb62e1d4173b740239f3b133f77 --
+2026-11-25T10:28:44+00:00 pve-3 systemd[1]: Starting pve-ha-crm.service - PVE Cluster HA Resource Manager Daemon...
+2026-11-25T10:28:44+00:00 pve-3 pve-ha-crm[1099]: starting server
+2026-11-25T10:28:44+00:00 pve-3 pve-ha-crm[1099]: status change startup => wait_for_quorum
+2026-11-25T10:28:44+00:00 pve-3 systemd[1]: Started pve-ha-crm.service - PVE Cluster HA Resource Manager Daemon.
+2026-11-25T10:28:49+00:00 pve-3 systemd[1]: Starting pve-ha-lrm.service - PVE Local HA Resource Manager Daemon...
+2026-11-25T10:28:49+00:00 pve-3 pve-ha-lrm[1121]: starting server
+2026-11-25T10:28:49+00:00 pve-3 pve-ha-lrm[1121]: status change startup => wait_for_agent_lock
+2026-11-25T10:28:49+00:00 pve-3 systemd[1]: Started pve-ha-lrm.service - PVE Local HA Resource Manager Daemon.
+2026-11-25T10:28:54+00:00 pve-3 pve-ha-crm[1099]: status change wait_for_quorum => slave
+2026-11-25T10:29:05+00:00 pve-3 pve-ha-lrm[1121]: successfully acquired lock 'ha_agent_pve-3_lock'
+2026-11-25T10:29:05+00:00 pve-3 pve-ha-lrm[1121]: watchdog active
+2026-11-25T10:29:05+00:00 pve-3 pve-ha-lrm[1121]: status change wait_for_agent_lock => active
+2026-11-25T10:29:05+00:00 pve-3 pve-ha-lrm[1341]: starting service vm:103
+2026-11-25T10:29:05+00:00 pve-3 pve-ha-lrm[1342]: start VM 103: UPID:pve-3:0000053E:00000ADC:6B06B871:qmstart:103:root@pam:
+2026-11-25T10:29:05+00:00 pve-3 pve-ha-lrm[1341]: <root@pam> starting task UPID:pve-3:0000053E:00000ADC:6B06B871:qmstart:103:root@pam:
+2026-11-25T10:29:06+00:00 pve-3 pve-ha-lrm[1342]: VM 103 started with PID 1398.
+2026-11-25T10:29:06+00:00 pve-3 pve-ha-lrm[1341]: <root@pam> end task UPID:pve-3:0000053E:00000ADC:6B06B871:qmstart:103:root@pam: OK
+2026-11-25T10:29:06+00:00 pve-3 pve-ha-lrm[1341]: service status vm:103 started

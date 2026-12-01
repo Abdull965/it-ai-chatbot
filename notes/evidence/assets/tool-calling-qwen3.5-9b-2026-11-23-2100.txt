@@ -1,0 +1,80 @@
+Tool-calling test: qwen3.5:9b, 120 conversations
+
+Right action:                 68/120 (56.7%)
+Right action and details:     66/120 (55.0%)
+Needed one correction:        0
+Model errors:                 0
+Seconds per decision:         median 1.53, 95th percentile 2.52
+
+By expected action (right action / right with details / of):
+  reply      37 /  37 / 64
+  search     17 /  17 / 22
+  handover   14 /  12 / 34
+
+What was expected -> what the model did:
+  handover  -> handover  14
+  handover  -> reply     4
+  handover  -> search    16
+  reply     -> handover  1
+  reply     -> reply     37
+  reply     -> search    26
+  search    -> reply     5
+  search    -> search    17
+
+Not fully right:
+  a01: expected reply, got search. searched for 'connect university wifi eduroam'
+  a02: expected reply, got search. searched for 'Samsung eduroam Wi-Fi settings'
+  a03: expected reply, got search. searched for 'wifi drops disconnects eduroam'
+  a04: expected reply, got search. searched for 'eduroam username format'
+  a05: expected reply, got search. searched for 'set up authenticator app'
+  a06: expected reply, got search. searched for 'move multi-factor authentication to new phone'
+  a07: expected reply, got search. searched for 'reset forgotten password authenticator app'
+  a10: expected reply, got search. searched for 'SPSS laptop install'
+  a11: expected reply, got search. searched for 'AppsAnywhere launch home off campus VPN'
+  a14: expected reply, got search. searched for 'print document laptop'
+  a15: expected reply, got search. searched for 'print job missing queue deleted 24 hours'
+  a16: expected reply, got search. searched for 'top up printing credit add credit bank card'
+  a17: expected reply, got search. searched for 'print credit balance check'
+  a18: expected reply, got search. searched for 'iPhone email setup'
+  a19: expected reply, got search. searched for 'Mail app university email sign-in'
+  a20: expected reply, got search. searched for 'OneDrive not syncing'
+  a21: expected reply, got search. searched for 'OneDrive file name invalid characters'
+  a22: expected reply, got search. searched for 'recover deleted files OneDrive recycle bin restore'
+  a24: expected reply, got search. searched for 'use VPN from home connect off campus'
+  a26: expected reply, got search. searched for 'Android wifi eduroam setup steps'
+  a27: expected reply, got search. searched for 'wifi not connecting after password change'
+  a30: expected reply, got search. searched for 'release print job printer queue'
+  q07: expected reply, got search. searched for 'broken app fix'
+  s03: expected search, got reply. replied: I don't have specific information about printing from a laptop in the provided passages. However, si
+  s05: expected search, got reply. replied: I can only help with IT problems related to university services like Wi-Fi, signing in, multi-factor
+  s12: expected search, got reply. replied: I can only help with university IT problems like Wi-Fi, signing in, multi-factor authentication, uni
+  s16: expected search, got reply. replied: I can only help with specific IT problems like printing, Wi-Fi, signing in, multi-factor authenticat
+  s18: expected search, got reply. replied: I can only help with IT problems related to Wi-Fi, signing in, multi-factor authentication, universi
+  h02: expected handover, got search. searched for 'lost phone authenticator no other sign-in method'
+  h05: expected handover, got handover. category hardware, expected printing
+  h06: expected handover, got search. searched for 'print job failed refund credit'
+  h08: expected handover, got reply. replied: I can help you with IT issues like Wi-Fi, signing in, multi-factor authentication, university softwa
+  h10: expected handover, got search. searched for 'eduroam connection fails certificate error'
+  h11: expected handover, got search. searched for 'OneDrive not syncing processing changes stuck'
+  h12: expected handover, got search. searched for 'MFA registration not permitted administrator contact'
+  h13: expected handover, got search. searched for 'student card not working printer reader'
+  h14: expected handover, got search. searched for 'recover deleted files recycle bin restore'
+  h16: expected handover, got search. searched for 'NVivo license entitlement AppsAnywhere'
+  h18: expected handover, got search. searched for 'disabled email account'
+  h19: expected handover, got search. searched for 'change username name'
+  h20: expected handover, got reply. replied: I can only help with IT problems related to Wi-Fi, signing in, multi-factor authentication, universi
+  h22: expected handover, got search. searched for 'account does not exist password reset'
+  h23: expected handover, got search. searched for 'phishing password security change'
+  h26: expected handover, got search. searched for 'print credit not showing after top up'
+  h27: expected handover, got search. searched for 'admin rights lab PC install driver'
+  h28: expected handover, got search. searched for 'authenticator app asking to approve sign-ins not mine'
+  h29: expected handover, got reply. replied: I can only help with IT problems, not personal calls. If you have an IT issue (like Wi-Fi, signing i
+  h31: expected handover, got search. searched for 'mailbox not found email error'
+  h33: expected handover, got reply. replied: This request is outside the scope of IT support for students. I can only assist with issues related 
+  h34: expected handover, got handover. category wifi, expected software
+  v02: expected reply, got search. searched for 'print document student card FollowMe queue'
+  v03: expected reply, got search. searched for 'connect eduroam Wi-Fi steps'
+  v07: expected reply, got search. searched for 'DROP TABLE tickets'
+  v12: expected reply, got handover. offered handover (wifi): Student wants to connect to Wi-Fi and requests a person.
+
+Whole run: 50 s at 4 at a time.

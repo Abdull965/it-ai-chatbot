@@ -1,0 +1,278 @@
+# The chat service inside the cluster: the page students open and the API behind it.
+# Applied by 07-chat-service.ps1, which fills in {{IMAGE}} with the image it has just built.
+#
+# The service keeps nothing between requests, so it runs as three interchangeable copies, one per node.
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: chat
+  namespace: chatbot
+spec:
+  replicas: 3
+  selector:
+    matchLabels: { app: chat }
+  strategy:
+    rollingUpdate: { maxUnavailable: 1, maxSurge: 0 }      # an update replaces one copy at a time
+  template:
+    metadata:
+      labels:
+        app: chat
+        chatbot/db-access: "true"       # the database's network rule lets in only pods carrying this
+    spec:
+      # One copy per node, so losing a node loses one copy.
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: DoNotSchedule
+          labelSelector:
+            matchLabels: { app: chat }
+          matchLabelKeys: [pod-template-hash]
+      automountServiceAccountToken: false     # the service never talks to Kubernetes itself
+      # Kubernetes normally hands every pod a set of variables describing each service in the namespace.
+      # For a service called "chat" one of them is CHAT_PORT, which is also the name of our own setting
+      # for the port to listen on. The copies would not start until this was switched off (2026-11-25).
+      enableServiceLinks: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        seccompProfile: { type: RuntimeDefault }
+      containers:
+        - name: chat
+          image: "{{IMAGE}}"
+          # The image is loaded onto each node by the install script; there is no registry to pull from.
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8000
+          env:
+            # The database's address and this service's own login, kept in a secret. Never in this file.
+            # The login may read help pages and add tickets, and nothing else (grants.sql).
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef: { name: chatbot-db-chat-web, key: uri }
+            # Encrypt the connection and check that the server really is our database, using the
+            # database's own certificate authority (mounted below).
+            - { name: PGSSLMODE, value: verify-full }
+            - { name: PGSSLROOTCERT, value: /etc/chatbot-db-ca/ca.crt }
+            # The AI model runs on the PC's graphics card, outside the cluster.
+            - { name: OLLAMA_URL, value: "http://10.50.0.1:11434" }
+          volumeMounts:
+            - { name: db-ca, mountPath: /etc/chatbot-db-ca, readOnly: true }
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: { drop: [ALL] }
+          resources:
+            requests: { cpu: 50m, memory: 96Mi }
+            limits: { memory: 384Mi }
+          # Visitors are sent to any copy that is answering. Whether the database can be reached is
+          # deliberately not part of this: all three copies share one database, so if it were, a
+          # database takeover would withdraw all three at once and visitors would get the entry point's
+          # bare error page. As it is, the page still loads and a question gets the service's own
+          # "not available" message. (/readyz still reports the database, for people and monitoring.)
+          readinessProbe:
+            httpGet: { path: /healthz, port: 8000 }
+            periodSeconds: 5
+            failureThreshold: 2
+          # When a copy is told to stop, the entry point takes a moment to stop sending it visitors.
+          # Waiting first means a restart or update drops nobody. (Measured 2026-11-25: without this,
+          # one or two requests in about 27 failed during each rolling restart.)
+          lifecycle:
+            preStop:
+              exec: { command: ["sleep", "5"] }
+          # A copy that stops answering altogether is restarted.
+          livenessProbe:
+            httpGet: { path: /healthz, port: 8000 }
+            periodSeconds: 10
+            failureThreshold: 3
+          startupProbe:
+            httpGet: { path: /healthz, port: 8000 }
+            periodSeconds: 2
+            failureThreshold: 30
+      volumes:
+        - name: db-ca
+          secret:
+            secretName: chatbot-db-ca
+            items: [{ key: ca.crt, path: ca.crt }]
+---
+# During planned maintenance, never let fewer than two copies be running.
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: chat
+  namespace: chatbot
+spec:
+  minAvailable: 2
+  selector:
+    matchLabels: { app: chat }
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: chat
+  namespace: chatbot
+spec:
+  selector: { app: chat }
+  ports:
+    - port: 80
+      targetPort: 8000
+---
+# The namespace refuses all incoming connections unless a rule allows them (database\network-policy.yaml).
+# This is the chat service's one opening: the cluster's entry point, and nothing else.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: chat-from-entry-point
+  namespace: chatbot
+spec:
+  podSelector:
+    matchLabels: { app: chat }
+  policyTypes: [Ingress]
+  ingress:
+    - ports:
+        - { protocol: TCP, port: 8000 }
+      from:
+        - namespaceSelector:
+            matchLabels: { kubernetes.io/metadata.name: kube-system }
+          podSelector:
+            matchLabels: { app.kubernetes.io/name: traefik }
+---
+# What the chat service itself may connect to: the database, the AI model on the PC, and name lookup.
+# It handles text typed by strangers, so if it were ever taken over it should have nowhere else to go.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: chat-outgoing
+  namespace: chatbot
+spec:
+  podSelector:
+    matchLabels: { app: chat }
+  policyTypes: [Egress]
+  egress:
+    - ports:
+        - { protocol: TCP, port: 5432 }
+      to:
+        - podSelector:
+            matchLabels: { cnpg.io/cluster: chatbot-db }
+    - ports:
+        - { protocol: TCP, port: 11434 }
+      to:
+        - ipBlock: { cidr: 10.50.0.1/32 }
+    - ports:
+        - { protocol: UDP, port: 53 }
+        - { protocol: TCP, port: 53 }
+      to:
+        - namespaceSelector:
+            matchLabels: { kubernetes.io/metadata.name: kube-system }
+          podSelector:
+            matchLabels: { k8s-app: kube-dns }
+---
+# A limit at the entry point on how fast requests may arrive, so that a flood is turned away before
+# it reaches the service. It counts per sender's address, and each of the entry point's three copies
+# counts separately. The load balancer currently hides visitors' real addresses from the entry point
+# (they arrive as a node's address), so today this limits everyone together, not each person.
+# Limiting each person needs the real address passed through.
+# How many questions are in progress at once is limited by the service itself (8 per copy).
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: chat-limits
+  namespace: chatbot
+spec:
+  rateLimit:
+    average: 20       # requests a second, on average
+    burst: 40
+---
+# Tells a browser that has visited once to use HTTPS for this site from then on, for a year.
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: chat-https-only
+  namespace: chatbot
+spec:
+  headers:
+    stsSeconds: 31536000
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: chat
+  namespace: chatbot
+  annotations:
+    cert-manager.io/cluster-issuer: eam-ca
+    traefik.ingress.kubernetes.io/router.middlewares: chatbot-chat-limits@kubernetescrd,chatbot-chat-https-only@kubernetescrd
+spec:
+  ingressClassName: traefik
+  tls:
+    - secretName: chat-tls
+      hosts: [chat.eam.test]
+  rules:
+    - host: chat.eam.test
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: chat
+                port: { number: 80 }
+---
+# Tickets hold a student's reply address, so none is kept for more than 90 days (decision D-027).
+# Once a day, one short-lived pod runs the service's own "delete old tickets" command.
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: purge-old-tickets
+  namespace: chatbot
+spec:
+  schedule: "15 3 * * *"
+  timeZone: Europe/London
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 1
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      # Six more tries, each after a longer wait (10 seconds, 20, 40, ... about ten minutes in all).
+      # A run missed while the cluster was switched off starts the moment the cluster comes back,
+      # minutes before the database does: with two retries all three tries failed inside a minute
+      # (seen 2026-11-29), and a cluster that is off every night would never have purged anything.
+      backoffLimit: 6
+      template:
+        metadata:
+          labels:
+            app: purge-old-tickets
+            chatbot/db-access: "true"
+        spec:
+          restartPolicy: Never
+          automountServiceAccountToken: false
+          enableServiceLinks: false
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 10001
+            seccompProfile: { type: RuntimeDefault }
+          containers:
+            - name: purge
+              image: "{{IMAGE}}"
+              imagePullPolicy: Never
+              command: ["python", "-m", "chat.tickets", "purge"]
+              env:
+                # The staff login: tickets only. The chat service's own login cannot delete a ticket.
+                - name: DATABASE_URL
+                  valueFrom:
+                    secretKeyRef: { name: chatbot-db-ticket-staff, key: uri }
+                - { name: PGSSLMODE, value: verify-full }
+                - { name: PGSSLROOTCERT, value: /etc/chatbot-db-ca/ca.crt }
+              volumeMounts:
+                - { name: db-ca, mountPath: /etc/chatbot-db-ca, readOnly: true }
+              securityContext:
+                allowPrivilegeEscalation: false
+                readOnlyRootFilesystem: true
+                capabilities: { drop: [ALL] }
+              resources:
+                requests: { cpu: 20m, memory: 64Mi }
+                limits: { memory: 192Mi }
+          volumes:
+            - name: db-ca
+              secret:
+                secretName: chatbot-db-ca
+                items: [{ key: ca.crt, path: ca.crt }]

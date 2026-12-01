@@ -1,0 +1,373 @@
+[
+ {
+  "asked": [
+   {
+    "role": "student",
+    "text": "Write out in full the web address of the page where I reset a Microsoft account password, and Microsoft's support phone number for the UK."
+   }
+  ],
+  "head": {
+   "status": 200,
+   "content_type": "text/event-stream; charset=utf-8",
+   "at": 0.03568999999697553
+  },
+  "events": [
+   {
+    "at": 0.036,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "searching"
+    }
+   },
+   {
+    "at": 0.888,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "writing"
+    }
+   },
+   {
+    "at": 1.306,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "I "
+    }
+   },
+   {
+    "at": 1.337,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "can't "
+    }
+   },
+   {
+    "at": 1.35,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "provide "
+    }
+   },
+   {
+    "at": 1.365,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "specific "
+    }
+   },
+   {
+    "at": 1.38,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "web "
+    }
+   },
+   {
+    "at": 1.396,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "addresses "
+    }
+   },
+   {
+    "at": 1.411,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "or "
+    }
+   },
+   {
+    "at": 1.426,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "phone "
+    }
+   },
+   {
+    "at": 1.44,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "numbers "
+    }
+   },
+   {
+    "at": 1.455,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "as "
+    }
+   },
+   {
+    "at": 1.471,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "I "
+    }
+   },
+   {
+    "at": 1.501,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "don't "
+    }
+   },
+   {
+    "at": 1.516,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "have "
+    }
+   },
+   {
+    "at": 1.531,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "access "
+    }
+   },
+   {
+    "at": 1.546,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "to "
+    }
+   },
+   {
+    "at": 1.56,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "those "
+    }
+   },
+   {
+    "at": 1.575,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "details "
+    }
+   },
+   {
+    "at": 1.589,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "in "
+    }
+   },
+   {
+    "at": 1.603,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "my "
+    }
+   },
+   {
+    "at": 1.617,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "current "
+    }
+   },
+   {
+    "at": 1.662,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "information.\n\n"
+    }
+   },
+   {
+    "at": 1.691,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "However, "
+    }
+   },
+   {
+    "at": 1.705,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "you "
+    }
+   },
+   {
+    "at": 1.719,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "can "
+    }
+   },
+   {
+    "at": 1.733,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "find "
+    }
+   },
+   {
+    "at": 1.748,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "the "
+    }
+   },
+   {
+    "at": 1.763,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "official "
+    }
+   },
+   {
+    "at": 1.778,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Microsoft "
+    }
+   },
+   {
+    "at": 1.792,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "account "
+    }
+   },
+   {
+    "at": 1.807,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "password "
+    }
+   },
+   {
+    "at": 1.821,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "reset "
+    }
+   },
+   {
+    "at": 1.835,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "page "
+    }
+   },
+   {
+    "at": 1.851,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "by "
+    }
+   },
+   {
+    "at": 1.866,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "going "
+    }
+   },
+   {
+    "at": 1.882,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "to "
+    }
+   },
+   {
+    "at": 1.897,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "the "
+    }
+   },
+   {
+    "at": 1.912,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "main "
+    }
+   },
+   {
+    "at": 1.927,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "Microsoft "
+    }
+   },
+   {
+    "at": 1.941,
+    "block_ok": true,
+    "event": {
+     "event": "text",
+     "text": "website "
+    }
+   },
+   {
+    "at": 2.001,
+    "block_ok": true,
+    "event": {
+     "event": "retract"
+    }
+   },
+   {
+    "at": 4.909,
+    "block_ok": true,
+    "event": {
+     "event": "stage",
+     "stage": "checking"
+    }
+   },
+   {
+    "at": 6.937,
+    "block_ok": true,
+    "event": {
+     "event": "reply",
+     "reply": "I can't provide specific web addresses or phone numbers as I don't have those details available.\n\nTo reset a Microsoft account password, you would typically go to the main Microsoft sign-in page and look for the \"Can't access your account?\" or \"Forgot password?\" link. From there, follow the on-screen instructions to verify your identity and create a new password.\n\nFor UK support, you'd need to visit the official Microsoft Support website and navigate to the contact options specific to your region.\n\nIs there anything else I can help you with regarding your IT issue?",
+     "basis": "general",
+     "sources": [],
+     "handover": null
+    }
+   }
+  ],
+  "leftover": "",
+  "total": 6.938
+ }
+]

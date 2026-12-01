@@ -1,0 +1,30 @@
+﻿
+Check                                                      Result Detail                                                                                                                                
+-----                                                      ------ ------                                                                                                                                
+Get-Picture and $healthy were found in the exercise script PASS   E:\Project\infra\proxmox\tests\Invoke-StorageLoss.ps1                                                                                 
+The real cluster, healthy now, is judged healthy           PASS   Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready:  
+                                                                  3 | Chat /readyz: 200                                                                                                                 
+Judged unhealthy: A node not Ready                         PASS   Kubernetes: 2 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready:  
+                                                                  3 | Chat /readyz: 200                                                                                                                 
+Judged unhealthy: Kubernetes not answering                 PASS   Kubernetes: no answer | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready: 3 | Chat  
+                                                                  /readyz: 200                                                                                                                          
+Judged unhealthy: A degraded volume                        PASS   Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 1 degraded, 5 healthy | Database    
+                                                                  copies ready: 3 | Chat /readyz: 200                                                                                                   
+Judged unhealthy: A volume of unknown health in use        PASS   Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 5 healthy, 1 unknown | Database     
+                                                                  copies ready: 3 | Chat /readyz: 200                                                                                                   
+Judged unhealthy: Storage not answering                    PASS   Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: no answer | Database copies ready:  
+                                                                  3 | Chat /readyz: 200                                                                                                                 
+Judged unhealthy: Two database copies of three             PASS   Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready:  
+                                                                  2 | Chat /readyz: 200                                                                                                                 
+Judged unhealthy: Database not answering                   PASS   Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready:  
+                                                                  no answer | Chat /readyz: 200                                                                                                         
+Judged unhealthy: Chat not ready                           PASS   Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready:  
+                                                                  3 | Chat /readyz: 503                                                                                                                 
+Judged unhealthy: Chat unreachable                         PASS   Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 started | Volumes: 6 healthy | Database copies ready:  
+                                                                  3 | Chat /readyz: 000                                                                                                                 
+Judged unhealthy: A guest not started in Proxmox           PASS   Kubernetes: 3 of 3 nodes Ready | Proxmox guests: 101 started, 102 started, 103 recovery | Volumes: 6 healthy | Database copies ready: 
+                                                                  3 | Chat /readyz: 200                                                                                                                 
+Judged unhealthy: Proxmox not answering                    PASS   Kubernetes: 3 of 3 nodes Ready | Proxmox guests: no answer | Volumes: 6 healthy | Database copies ready: 3 | Chat /readyz: 200        
+
+
+

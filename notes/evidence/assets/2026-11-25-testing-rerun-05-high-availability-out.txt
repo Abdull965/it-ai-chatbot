@@ -1,0 +1,18 @@
+┌──────────┐
+│ rule     │
+╞══════════╡
+│ home-101 │
+├──────────┤
+│ home-102 │
+├──────────┤
+│ home-103 │
+└──────────┘
+quorum OK
+master pve-2 (active, Wed Nov 25 09:53:10 2026) - static load CRS
+fencing armed (CRM watchdog active)
+lrm pve-1 (active, watchdog active, Wed Nov 25 09:53:10 2026)
+lrm pve-2 (active, watchdog active, Wed Nov 25 09:53:11 2026)
+lrm pve-3 (active, watchdog active, Wed Nov 25 09:53:05 2026)
+service vm:101 (pve-1, started)
+service vm:102 (pve-2, started)
+service vm:103 (pve-3, started)

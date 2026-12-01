@@ -1,0 +1,23 @@
+﻿23:42:18  Watching for the cluster. The clean-up job is started by hand the moment Kubernetes answers, before the database is up, as a missed run would be.
+23:45:52  Job created. Database copies ready at that moment: '3'
+23:45:53  pods failed 0, succeeded 0, active 0; database copies ready '3'
+23:46:19  pods failed 0, succeeded 0, active 1; database copies ready '3'
+23:46:24  pods failed 0, succeeded 0, active 1; database copies ready ''
+23:46:29  pods failed 1, succeeded 0, active 0; database copies ready ''
+23:46:34  pods failed 1, succeeded 0, active 1; database copies ready ''
+23:46:44  pods failed 2, succeeded 0, active 0; database copies ready ''
+23:47:00  pods failed 2, succeeded 0, active 1; database copies ready ''
+23:47:10  pods failed 3, succeeded 0, active 0; database copies ready ''
+23:47:46  pods failed 3, succeeded 0, active 1; database copies ready ''
+23:47:51  pods failed 4, succeeded 0, active 0; database copies ready ''
+23:47:57  pods failed 4, succeeded 0, active 0; database copies ready '1'
+23:48:22  pods failed 4, succeeded 0, active 0; database copies ready '2'
+23:48:39  pods failed 4, succeeded 0, active 0; database copies ready '3'
+23:49:10  pods failed 4, succeeded 1, active 0; database copies ready '3'
+23:49:10  ENDED: Complete
+23:49:10  Last pod's output: error connecting in 'pool-1': connection timeout expired | The database did not carry out the request. The database did not answer: pool initialization incomplete after 5 sec
+purge-cold-start-6ghfn   0/1   Completed   0     4s
+purge-cold-start-frzqz   0/1   Error       0     89s
+purge-cold-start-nwfqc   0/1   Error       0     2m39s
+purge-cold-start-qrm66   0/1   Error       0     2m14s
+purge-cold-start-w5n25   0/1   Error       0     2m55s

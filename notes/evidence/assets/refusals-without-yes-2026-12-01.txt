@@ -1,0 +1,10 @@
+﻿Before: pve-1=Running/00:19 pve-2=Running/00:18 pve-3=Running/00:17 storage-1=Running/00:19 images,iso,pve-1,pve-2,pve-3,storage-1
+Command: powershell -NoProfile -ExecutionPolicy Bypass -File E:\Project\infra\proxmox\99-remove-everything.ps1
+  exit=1  ms=265  stdout=[]
+  stderr first line: powershell : This deletes every virtual machine of the platform and all their disks. Run it again with -Yes if that is 
+Command: powershell -NoProfile -ExecutionPolicy Bypass -File E:\Project\infra\proxmox\tests\Invoke-StorageLoss.ps1
+  exit=1  ms=252  stdout=[]
+  stderr first line: powershell : This cuts the power to storage-1, which holds the disk of every Kubernetes machine. Run again with -Yes 
+After:  pve-1=Running/00:19 pve-2=Running/00:18 pve-3=Running/00:17 storage-1=Running/00:19 images,iso,pve-1,pve-2,pve-3,storage-1
+Unchanged: True
+storage-loss files in assets: storage-loss-2026-11-29-2251-events.txt, storage-loss-2026-11-29-2251.csv

@@ -1,0 +1,24 @@
+﻿== 10.50.0.12
+bd90fef1b328c2cf size=1320672 mtime=2026-04-07 13:09:53 zero4kBlocks=0 /var/lib/rancher/k3s/agent/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/231/fs/usr/sbin/nginx
+== 10.50.0.13
+f94c1612e0e8f75a size=1162800 mtime=2026-07-30 07:21:24 zero4kBlocks=0 /var/lib/rancher/k3s/agent/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/55/fs/usr/sbin/nginx
+bd90fef1b328c2cf size=1320672 mtime=2026-04-07 13:09:53 zero4kBlocks=0 /var/lib/rancher/k3s/agent/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/231/fs/usr/sbin/nginx
+== 10.50.0.12
+b737ff6c1e585ba6 size=4989712 blocks=9752 /var/lib/rancher/k3s/agent/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/179/fs/usr/lib/libcrypto.so.3
+d2c0916f1e948ba3 size=4985616 blocks=9744 /var/lib/rancher/k3s/agent/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/230/fs/usr/lib/libcrypto.so.3
+sha256sum: /var/ size=0 blocks=0 /var/lib/rancher/k3s/agent/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/180/fs/usr/lib/libcrypto.so.3
+0
+== 10.50.0.13
+b13df6bdae34ae03 size=4194304 blocks=8192 /var/lib/rancher/k3s/agent/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/230/fs/usr/lib/libcrypto.so.3
+b737ff6c1e585ba6 size=4989712 blocks=9752 /var/lib/rancher/k3s/agent/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/189/fs/usr/lib/libcrypto.so.3
+0
+birth=2026-11-25 09:43:58.644628555 +0000 change=2026-11-25 09:43:58.644628555 +0000
+birth=2026-11-25 09:44:01.093591135 +0000 change=2026-11-25 09:44:01.116590803 +0000
+snapshot 230 unpacked 09:43:58 files=84
+snapshot 231 unpacked 09:44:01 files=636
+snapshot 232 unpacked 09:44:01 files=1
+snapshot 233 unpacked 09:44:01 files=1
+snapshot 234 unpacked 09:44:01 files=1
+snapshot 235 unpacked 09:44:01 files=1
+snapshot 236 unpacked 09:44:01 files=1
+snapshot 237 unpacked 09:44:01 files=543

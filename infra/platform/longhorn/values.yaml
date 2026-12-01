@@ -1,0 +1,21 @@
+# Longhorn keeps several copies of each storage volume on different nodes,
+# so the data is still there when a node is lost.
+
+defaultSettings:
+  defaultReplicaCount: 3            # one copy per node; any single node can fail
+  # If a node dies, do not leave its pods stuck holding a volume: release it so they can restart elsewhere.
+  nodeDownPodDeletionPolicy: delete-both-statefulset-and-deployment-pod
+
+# Let Prometheus read Longhorn's own figures. Kubernetes can report a volume as fine while Longhorn
+# knows it has no healthy copy, so storage health has to be watched at this level.
+metrics:
+  serviceMonitor:
+    enabled: true
+    additionalLabels:
+      release: monitoring      # the label Prometheus looks for when deciding what to scrape
+
+persistence:
+  defaultClassReplicaCount: 3
+  # Longhorn is the cluster's default storage, so a volume requested without naming a storage class
+  # still gets three copies. k3s's own single-node storage is switched off in k3s\install-node.sh.
+  defaultClass: true

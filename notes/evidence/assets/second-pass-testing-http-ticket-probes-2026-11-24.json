@@ -1,0 +1,562 @@
+{
+ "headers": {
+  "POST /api/chat 200": {
+   "status": 200,
+   "missing_headers": [],
+   "allow": null
+  },
+  "POST /api/chat 422": {
+   "status": 422,
+   "missing_headers": [],
+   "allow": null
+  },
+  "GET /api/chat 405": {
+   "status": 405,
+   "missing_headers": [],
+   "allow": "POST"
+  },
+  "POST /api/chat/ trailing slash": {
+   "status": 404,
+   "missing_headers": [],
+   "allow": null
+  },
+  "POST /api/chat declared 413": {
+   "status": 413,
+   "missing_headers": [],
+   "allow": null
+  },
+  "POST /api/chat chunked 413": {
+   "status": 413,
+   "missing_headers": [],
+   "allow": null
+  },
+  "GET /": {
+   "status": 200,
+   "missing_headers": [],
+   "allow": null
+  },
+  "HEAD /": {
+   "status": 405,
+   "missing_headers": [],
+   "allow": "GET"
+  },
+  "GET /static/main.js": {
+   "status": 200,
+   "missing_headers": [],
+   "allow": null
+  },
+  "HEAD /static/main.js": {
+   "status": 200,
+   "missing_headers": [],
+   "allow": null
+  },
+  "GET /static/nothing.js": {
+   "status": 404,
+   "missing_headers": [],
+   "allow": null
+  },
+  "GET /static/../app.py": {
+   "status": 404,
+   "missing_headers": [],
+   "allow": null
+  },
+  "GET /healthz": {
+   "status": 200,
+   "missing_headers": [],
+   "allow": null
+  },
+  "GET /api/openapi.json": {
+   "status": 200,
+   "missing_headers": [],
+   "allow": null
+  },
+  "GET /nothing": {
+   "status": 404,
+   "missing_headers": [],
+   "allow": null
+  },
+  "POST /api/tickets 422": {
+   "status": 422,
+   "missing_headers": [],
+   "allow": null
+  },
+  "POST /api/chat 500": {
+   "status": 500,
+   "missing_headers": [],
+   "allow": null
+  },
+  "GET /readyz 503": {
+   "status": 503,
+   "missing_headers": [],
+   "allow": null
+  }
+ },
+ "body_limit": {
+  "MAX_BODY_BYTES": 970000,
+  "raw, 970000 bytes declared": 200,
+  "raw, 970000 bytes chunked": 200,
+  "raw, 970001 bytes declared": 413,
+  "raw, 970001 bytes chunked": 413,
+  "largest chat, escaped: bytes": 936712,
+  "largest chat, escaped: status": 200,
+  "largest chat, raw: bytes": 312712,
+  "largest chat, raw: status": 200,
+  "largest ticket, escaped: bytes": 991129,
+  "largest ticket, escaped: status": [
+   413,
+   "too_large"
+  ],
+  "largest ticket, raw: bytes": 331129,
+  "largest ticket, raw: status": [
+   201,
+   null
+  ]
+ },
+ "faults": {
+  "model raises with student text": {
+   "status": 500,
+   "secret_in_log": false,
+   "log": "ecision = await decide(model, conversation, found.passages)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Project\\services\\chat\\src\\chat\\decide.py\", line 80, in decide\n    reply = await model.complete(messages, tools)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\User\\AppData\\Local\\Temp\\work\\7526c322010bebb4\\b7430e8b-07fd-4324-bf63-4b8ecb6776c9\\scratchpad\\probe_http.py\", line 47, in complete\n    raise RuntimeError(f\"model choked on {messages[-1]['content']}\")\n\nHTTP Request: POST http://chat.test/api/chat \"HTTP/1.1 500 Internal Server Error\"\n"
+  },
+  "validator raises with summary": {
+   "status": 500,
+   "secret_in_log": false,
+   "log": ", in <lambda>\n    chat.tools.personal_detail_in = lambda text: (_ for _ in ()).throw(RuntimeError(f\"validator choked on {text}\"))\n                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\User\\AppData\\Local\\Temp\\work\\7526c322010bebb4\\b7430e8b-07fd-4324-bf63-4b8ecb6776c9\\scratchpad\\probe_http.py\", line 149, in <genexpr>\n    chat.tools.personal_detail_in = lambda text: (_ for _ in ()).throw(RuntimeError(f\"validator choked on {text}\"))\n\nHTTP Request: POST http://chat.test/api/tickets \"HTTP/1.1 500 Internal Server Error\"\n"
+  },
+  "middleware raises with query": {
+   "status": 500,
+   "secret_in_log": true,
+   "log": "hrow(ValueError(f\"middleware choked on {scope['query_string']!r}\"))\n                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\User\\AppData\\Local\\Temp\\work\\7526c322010bebb4\\b7430e8b-07fd-4324-bf63-4b8ecb6776c9\\scratchpad\\probe_http.py\", line 160, in <genexpr>\n    chat.web.body_limit._declared_length = lambda scope: (_ for _ in ()).throw(ValueError(f\"middleware choked on {scope['query_string']!r}\"))\n\nHTTP Request: POST http://chat.test/api/chat?q=QQSECRETQQ \"HTTP/1.1 500 Internal Server Error\"\n"
+  },
+  "exception group with student text": {
+   "status": 500,
+   "secret_in_log": false
+  }
+ },
+ "validation_messages": {
+  "chat / no messages field": [
+   422,
+   "That message could not be read. Please reload the page and try again."
+  ],
+  "chat / messages empty": [
+   422,
+   "That message could not be read. Please reload the page and try again."
+  ],
+  "chat / text empty": [
+   422,
+   "That message could not be read. Please reload the page and try again."
+  ],
+  "chat / text spaces": [
+   422,
+   "Empty messages cannot be sent."
+  ],
+  "chat / student 2001": [
+   422,
+   "Messages are limited to 2000 characters."
+  ],
+  "chat / assistant 4001": [
+   422,
+   "Messages are limited to 2000 characters."
+  ],
+  "chat / assistant 4000": [
+   200,
+   "ok"
+  ],
+  "chat / 21 messages": [
+   422,
+   "This chat has become very long. Please start a new one."
+  ],
+  "chat / bad role": [
+   422,
+   "That message could not be read. Please reload the page and try again."
+  ],
+  "chat / extra field": [
+   422,
+   "That message could not be read. Please reload the page and try again."
+  ],
+  "chat / last is assistant": [
+   422,
+   "The last message must be from the student."
+  ],
+  "chat / text is number": [
+   422,
+   "That message could not be read. Please reload the page and try again."
+  ],
+  "ticket / bad email": [
+   422,
+   "Please enter a valid email address."
+  ],
+  "ticket / summary with password is": [
+   422,
+   "That message could not be read. Please reload the page and try again."
+  ],
+  "ticket / summary 501": [
+   422,
+   "That message could not be read. Please reload the page and try again."
+  ],
+  "ticket / student 2001 in ticket": [
+   422,
+   "That message could not be read. Please reload the page and try again."
+  ],
+  "ticket / assistant 4001 in ticket": [
+   422,
+   "Messages are limited to 2000 characters."
+  ],
+  "ticket / control char in ticket message": [
+   422,
+   "That message could not be read. Please reload the page and try again."
+  ],
+  "ticket / 21 messages in ticket": [
+   422,
+   "This chat has become very long. Please start a new one."
+  ],
+  "ticket / consent missing": [
+   422,
+   "That message could not be read. Please reload the page and try again."
+  ],
+  "ticket / bad email and bad message": [
+   422,
+   "Please enter a valid email address."
+  ],
+  "ticket / good email, IDN": [
+   422,
+   "Please enter a valid email address."
+  ],
+  "chat accepts control char, ticket then refuses": [
+   200,
+   422,
+   "That message could not be read. Please reload the page and try again."
+  ]
+ },
+ "consent": {
+  "true": [
+   201,
+   true
+  ],
+  "false": [
+   201,
+   false
+  ],
+  "1": [
+   422,
+   null
+  ],
+  "0": [
+   422,
+   null
+  ],
+  "1.0": [
+   422,
+   null
+  ],
+  "'true'": [
+   422,
+   null
+  ],
+  "'yes'": [
+   422,
+   null
+  ],
+  "'True'": [
+   422,
+   null
+  ],
+  "null": [
+   422,
+   null
+  ],
+  "[]": [
+   422,
+   null
+  ],
+  "[true]": [
+   422,
+   null
+  ],
+  "{}": [
+   422,
+   null
+  ],
+  "'1'": [
+   422,
+   null
+  ],
+  "'on'": [
+   422,
+   null
+  ],
+  "missing": [
+   422,
+   false
+  ]
+ },
+ "addresses": {
+  "jo@münchen.de": "refused: Please enter a valid email address.",
+  "jö@example.com": "refused: Please enter a valid email address.",
+  "用户@例子.广告": "refused: Please enter a valid email address.",
+  "jo@xn--mnchen-3ya.de": "accepted: jo@xn--mnchen-3ya.de",
+  "o'brien@shu.ac.uk": "accepted: o'brien@shu.ac.uk",
+  "jo+tag@shu.ac.uk": "accepted: jo+tag@shu.ac.uk",
+  "jo@[192.168.0.1]": "refused: Please enter a valid email address.",
+  "\"jo bloggs\"@example.com": "refused: Please enter a valid email address.",
+  "jo@localhost": "refused: Please enter a valid email address.",
+  "JO@SHU.AC.UK": "accepted: JO@SHU.AC.UK",
+  "jo@shu.ac.uk.": "refused: Please enter a valid email address.",
+  "jo@-shu.ac.uk": "accepted: jo@-shu.ac.uk",
+  "jo..bloggs@shu.ac.uk": "accepted: jo..bloggs@shu.ac.uk",
+  ".jo@shu.ac.uk": "accepted: .jo@shu.ac.uk",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@shu.ac.uk": "refused: Please enter a valid email address.",
+  "jo@shu..ac.uk": "refused: Please enter a valid email address.",
+  "jo@shu.ac.uk ": "accepted: jo@shu.ac.uk",
+  "ｊｏ@shu.ac.uk": "refused: Please enter a valid email address.",
+  "jo@shu.ac.uk,eve@evil.test": "refused: Please enter a valid email address.",
+  "jo%eve@shu.ac.uk": "accepted: jo%eve@shu.ac.uk",
+  "jo@shu_ac.uk": "refused: Please enter a valid email address.",
+  "δοκιμή@παράδειγμα.δοκιμή": "refused: Please enter a valid email address.",
+  "jo@例え.jp": "refused: Please enter a valid email address."
+ },
+ "safe": {
+  "hostile": {
+   "C0 ESC": {
+    "changed": true,
+    "shown": "\\x1b[2J",
+    "non_printable_left": []
+   },
+   "C0 BEL": {
+    "changed": true,
+    "shown": "\\x07",
+    "non_printable_left": []
+   },
+   "DEL": {
+    "changed": true,
+    "shown": "\\x7f",
+    "non_printable_left": []
+   },
+   "C1 CSI": {
+    "changed": true,
+    "shown": "\\x9b31m",
+    "non_printable_left": []
+   },
+   "C1 NEL": {
+    "changed": true,
+    "shown": "\\x85",
+    "non_printable_left": []
+   },
+   "LRE..RLO": {
+    "changed": true,
+    "shown": "\\u202a\\u202b\\u202c\\u202d\\u202e",
+    "non_printable_left": []
+   },
+   "isolates": {
+    "changed": true,
+    "shown": "\\u2066\\u2067\\u2068\\u2069",
+    "non_printable_left": []
+   },
+   "LRM RLM ALM": {
+    "changed": true,
+    "shown": "\\u200e\\u200f\\u061c",
+    "non_printable_left": []
+   },
+   "ZWSP": {
+    "changed": true,
+    "shown": "\\u200b",
+    "non_printable_left": []
+   },
+   "ZWNJ": {
+    "changed": true,
+    "shown": "\\u200c",
+    "non_printable_left": []
+   },
+   "ZWJ": {
+    "changed": true,
+    "shown": "\\u200d",
+    "non_printable_left": []
+   },
+   "WJ": {
+    "changed": true,
+    "shown": "\\u2060",
+    "non_printable_left": []
+   },
+   "BOM": {
+    "changed": true,
+    "shown": "\\ufeff",
+    "non_printable_left": []
+   },
+   "soft hyphen": {
+    "changed": true,
+    "shown": "\\xad",
+    "non_printable_left": []
+   },
+   "LS": {
+    "changed": true,
+    "shown": "\\u2028",
+    "non_printable_left": []
+   },
+   "PS": {
+    "changed": true,
+    "shown": "\\u2029",
+    "non_printable_left": []
+   },
+   "VS16": {
+    "changed": false,
+    "shown": "️",
+    "non_printable_left": []
+   },
+   "VS1": {
+    "changed": false,
+    "shown": "︀",
+    "non_printable_left": []
+   },
+   "VS17": {
+    "changed": false,
+    "shown": "󠄀",
+    "non_printable_left": []
+   },
+   "tag chars": {
+    "changed": true,
+    "shown": "\\U000e0001\\U000e0041",
+    "non_printable_left": []
+   },
+   "combining flood": {
+    "changed": false,
+    "shown": "é́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́́...(301 chars)",
+    "non_printable_left": []
+   },
+   "hangul filler": {
+    "changed": false,
+    "shown": "ㅤ",
+    "non_printable_left": []
+   },
+   "halfwidth hangul filler": {
+    "changed": false,
+    "shown": "ﾠ",
+    "non_printable_left": []
+   },
+   "braille blank": {
+    "changed": false,
+    "shown": "⠀",
+    "non_printable_left": []
+   },
+   "interlinear annotation": {
+    "changed": true,
+    "shown": "\\ufff9",
+    "non_printable_left": []
+   },
+   "unassigned": {
+    "changed": false,
+    "shown": "󠂀",
+    "non_printable_left": [
+     "U+E0080 Cn"
+    ]
+   },
+   "private use": {
+    "changed": false,
+    "shown": "",
+    "non_printable_left": [
+     "U+E000 Co"
+    ]
+   },
+   "ideographic space": {
+    "changed": false,
+    "shown": "　",
+    "non_printable_left": [
+     "U+3000 Zs"
+    ]
+   },
+   "ogham space": {
+    "changed": false,
+    "shown": " ",
+    "non_printable_left": [
+     "U+1680 Zs"
+    ]
+   }
+  },
+  "ordinary": {
+   "welsh": {
+    "same": true,
+    "shown": "Methu cysylltu â’r Wi-Fi"
+   },
+   "chinese": {
+    "same": true,
+    "shown": "无法连接到校园无线网络"
+   },
+   "arabic": {
+    "same": true,
+    "shown": "لا أستطيع الاتصال"
+   },
+   "hindi": {
+    "same": true,
+    "shown": "मेरा वाई-फाई काम नहीं कर रहा"
+   },
+   "persian with ZWNJ": {
+    "same": false,
+    "shown": "می\\u200cخواهم وصل شوم"
+   },
+   "emoji": {
+    "same": true,
+    "shown": "😞 👍🏽"
+   },
+   "emoji ZWJ": {
+    "same": false,
+    "shown": "👩\\u200d💻 👨\\u200d👩\\u200d👧"
+   },
+   "emoji VS16": {
+    "same": true,
+    "shown": "❤️"
+   },
+   "flag": {
+    "same": true,
+    "shown": "🇬🇧"
+   },
+   "wales flag (tags)": {
+    "same": false,
+    "shown": "🏴\\U000e0067\\U000e0062\\U000e0077\\U000e006c\\U000e0073\\U000e007f"
+   },
+   "rainbow flag": {
+    "same": false,
+    "shown": "🏳️\\u200d🌈"
+   },
+   "smart quotes": {
+    "same": true,
+    "shown": "“it’s broken”"
+   },
+   "en dash": {
+    "same": true,
+    "shown": "10–15"
+   },
+   "polish": {
+    "same": true,
+    "shown": "Zażółć gęślą jaźń"
+   }
+  }
+ },
+ "ceiling_scrub": {
+  "rowcount 0": {
+   "message": "There are already 2000 open tickets; no more are taken until some are closed.",
+   "calls": 1,
+   "limit_param": 2000,
+   "limit": 2000
+  },
+  "ceiling via HTTP": {
+   "status": 503,
+   "body": {
+    "code": "unavailable",
+    "message": "The IT help assistant is not available at the moment. Please try again in a minute."
+   },
+   "retry_after": "30",
+   "log": "StoreUnavailable on /api/tickets: There are already 2000 open tickets; no more are taken until some are closed.\nHTTP Request: POST http://chat.test/api/tickets \"HTTP/1.1 503 Service Unavailable\""
+  },
+  "scrub CheckViolation": {
+   "message": "The ticket could not be stored (CheckViolation).",
+   "address_in_message": false,
+   "cause": "None",
+   "context_suppressed": true
+  },
+  "scrub NotNullViolation": {
+   "message": "The ticket could not be stored (NotNullViolation).",
+   "address_in_message": false,
+   "cause": "None",
+   "context_suppressed": true
+  }
+ }
+}

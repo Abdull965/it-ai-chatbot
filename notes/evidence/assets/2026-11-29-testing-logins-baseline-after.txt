@@ -1,0 +1,82 @@
+﻿                                         Access privileges
+ Schema |       Name       |   Type   |    Access privileges     |  Column privileges   | Policies 
+--------+------------------+----------+--------------------------+----------------------+----------
+ public | documents        | table    | chatbot=arwdDxtm/chatbot+|                      | 
+        |                  |          | chat_web=r/chatbot       |                      | 
+ public | documents_id_seq | sequence |                          |                      | 
+ public | passages         | table    | chatbot=arwdDxtm/chatbot+|                      | 
+        |                  |          | chat_web=r/chatbot       |                      | 
+ public | passages_id_seq  | sequence |                          |                      | 
+ public | tickets          | table    | chatbot=arwdDxtm/chatbot+| closed_at:          +| 
+        |                  |          | chat_web=a/chatbot      +|   chat_web=r/chatbot | 
+        |                  |          | ticket_staff=rwd/chatbot |                      | 
+ public | tickets_id_seq   | sequence |                          |                      | 
+(6 rows)
+
+                                       List of schemas
+  Name  |       Owner       |           Access privileges            |      Description       
+--------+-------------------+----------------------------------------+------------------------
+ public | pg_database_owner | pg_database_owner=UC/pg_database_owner+| standard public schema
+        |                   | =U/pg_database_owner                   | 
+(1 row)
+
+                                              List of databases
+  Name   |  Owner  | Encoding | Locale Provider | Collate | Ctype | Locale | ICU Rules |  Access privileges  
+---------+---------+----------+-----------------+---------+-------+--------+-----------+---------------------
+ chatbot | chatbot | UTF8     | libc            | C       | C     |        |           | =c/chatbot         +
+         |         |          |                 |         |       |        |           | chatbot=CTc/chatbot
+(1 row)
+
+                                              List of databases
+   Name   |  Owner   | Encoding | Locale Provider | Collate | Ctype | Locale | ICU Rules | Access privileges 
+----------+----------+----------+-----------------+---------+-------+--------+-----------+-------------------
+ postgres | postgres | UTF8     | libc            | C       | C     |        |           | 
+(1 row)
+
+               List of sequences
+ Schema |       Name       |   Type   |  Owner  
+--------+------------------+----------+---------
+ public | documents_id_seq | sequence | chatbot
+ public | passages_id_seq  | sequence | chatbot
+ public | tickets_id_seq   | sequence | chatbot
+(3 rows)
+
+    rolname    | rolsuper | rolcreaterole | rolcreatedb | rolcanlogin | rolconnlimit | rolconfig 
+---------------+----------+---------------+-------------+-------------+--------------+-----------
+ backup_reader | f        | f             | f           | t           |           -1 | 
+ chat_web      | f        | f             | f           | t           |           -1 | 
+ chatbot       | f        | f             | f           | t           |           -1 | 
+ ticket_staff  | f        | f             | f           | t           |           -1 | 
+(4 rows)
+
+    member     |     role_of      
+---------------+------------------
+ backup_reader | pg_read_all_data
+(1 row)
+
+ tickets_total | open 
+---------------+------
+           253 |    0
+(1 row)
+
+ statement_timeout 
+-------------------
+ 0
+(1 row)
+
+0
+backup_reader|1508
+chat_web|1537
+ticket_staff|1507
+{"backup_reader":{"resourceVersion":"173785","transactionID":1508},"chat_web":{"resourceVersion":"185118","transactionID":1537},"ticket_staff":{"resourceVersion":"173780","transactionID":1507}}
+NAME                               READY   STATUS    RESTARTS   AGE     IP            NODE    NOMINATED NODE   READINESS GATES
+chat-7bfcfb87c4-5jndm              1/1     Running   0          3m34s   10.42.2.137   k3s-3   <none>           <none>
+chat-7bfcfb87c4-hdkvt              1/1     Running   0          3m36s   10.42.1.16    k3s-2   <none>           <none>
+chat-7bfcfb87c4-v2mmv              1/1     Running   0          3m31s   10.42.0.199   k3s-1   <none>           <none>
+chatbot-db-1                       1/1     Running   0          125m    10.42.0.195   k3s-1   <none>           <none>
+chatbot-db-2                       1/1     Running   0          112m    10.42.1.192   k3s-2   <none>           <none>
+chatbot-db-3                       1/1     Running   0          133m    10.42.2.133   k3s-3   <none>           <none>
+purge-old-tickets-29932035-cfrt5   0/1     Error     0          134m    <none>        k3s-2   <none>           <none>
+purge-old-tickets-29932035-dv4vs   0/1     Error     0          135m    <none>        k3s-2   <none>           <none>
+purge-old-tickets-29932035-rgmdg   0/1     Error     0          135m    <none>        k3s-1   <none>           <none>
+localhost/eam/chat:2fbedb1f45c2

@@ -1,0 +1,40 @@
+﻿== 269 'encrypt': 
+== 269 'master': 
+== 256 'spy': 
+== 256 'network': #1 #3
+   [#1] ...Smart devices: using them safely in your home - Introduction Smart devices are electrical items that connect to the internet (or to your home network), usually via Wi-Fi. They include 'hi-tech' devices (think smart speakers, fitness trackers and security cameras) and also standard household items (such as fridges, thermostats, kettles and washing machines). Unlike conventional electrical items, you can't just switch 
+   [#3] ...evice becomes easier to hack. Your device is not secure if a criminal can guess the password used to access your smart device. This would allow them to log into your device, and use it to access your network, or to conduct cyber attacks. Some recent incidents involving smart devices are described in the following articles: Security gadgets 'making people more vulnerable' from hackers (BBC News) Gadget-makers face ban
+== 255 'back of': 
+== 255 'block': #7
+   [#7] ...t Fraud (for England, Wales and Northern Ireland) or Police Scotland (for Scotland). If you think your credit or debit card has been used by someone else, let your bank know straight away so they can block anyone using it. Always contact your bank directly using the official website, app or phone number. If you don't receive an item you’ve purchased (or it doesn't match the description given), Citizens Advice has som
+== 248 'panic': #6
+   [#6] ...h speak', designed to sound more convincing being urged to act immediately or within a limited timeframe 3. If you receive a suspicious message that includes a password you've used in the past, don't panic: if this is a password that you still use, you should change it as soon as you can if any of your other accounts use the same password, you should change them as well when changing passwords, refer to our guidance 
+== 284 'Password1': #311 #313
+   [#311] ...pond in very predictable ways to the requirements imposed by composition rules [Policies]. For example, a user who might have chosen “password” as their password would be relatively likely to choose “Password1” if required to include an uppercase letter and a number or “Password1!” if a symbol is also required.
+   [#313] ...ssword choices are often predictable, attackers are likely to guess passwords that have previously proven successful. These include dictionary words and passwords from previous breaches, such as the “Password1!” example above. For this reason, passwords chosen by users should be compared against a blocklist of unacceptable passwords. This list should include passwords from previous breach corpuses, dictionary words u
+== 284 'predictable': #311 #313 #366
+   [#311] ...nticator Management - Complexity Composition rules are commonly used in an attempt to increase the difficulty of guessing user-chosen passwords. However, research has shown that users respond in very predictable ways to the requirements imposed by composition rules [Policies]. For example, a user who might have chosen “password” as their password would be relatively likely to choose “Password1” if required to include
+   [#313] ...NIST Special Publication 800-63B: Digital Identity Guidelines, Authentication and Authenticator Management - Complexity Since users’ password choices are often predictable, attackers are likely to guess passwords that have previously proven successful. These include dictionary words and passwords from previous breaches, such as the “Password1!” example above. For this reason, passwords chosen by users should be compa
+== 268 'random words': #0 #1 #2 #3 #4
+   [#0] ...Top tips for staying secure online: Three random words - Top tips for staying secure online Top tips to ensure you are doing all you can to secure you and your family online
+   [#1] ...Top tips for staying secure online: Three random words - Three random words Combine three random words to create a password that’s ‘long enough and strong enough’. Weak passwords can be cracked in seconds. The longer and more unusual your password is, the harder it is for a cyber criminal to crack. A good way to make your password difficult to crack is by combining three random words to create a password (for example
+== 250 'backup codes': #6 #7
+   [#6] ...e this as an option. These apps offer lots of advantages over text messages, such as not needing a mobile signal, or having to wait for a text message to arrive. Some accounts also give you a list of backup codes when you switch on 2SV. When asked for a code you can use one of these, but each code will only work once, so you'll need to create more when you've used them all. Backup codes are really useful if you need 
+   [#7] ...backup plan, in case you haven't got access to your usual second step(for example, if the battery on your mobile phone has run out). Many services let you set up more than one option for this reason. Backup codes are ideal for this, since they can be used even if you lose your phone.
+== 250 'more than one': #7
+   [#7] ...teps. It's also a good idea to have a backup plan, in case you haven't got access to your usual second step(for example, if the battery on your mobile phone has run out). Many services let you set up more than one option for this reason. Backup codes are ideal for this, since they can be used even if you lose your phone.
+== 250 'another device': 
+== 254 'report@phishing': #2
+   [#2] ...Sextortion emails: how to protect yourself - What to do As with other phishes, our advice is not to engage with the phisher, forward the email to report@phishing.gov.uk which is the NCSC's Suspicious Email Reporting Service (SERS), and then delete it. If you are tempted to pay the BitCoin ransom, you should be aware that doing so will likely encourage more scams as the phisher will know they have a ‘willing’ customer
+== 260 'urgen': #5
+   [#5] ...Phishing scams: how to spot and report them: How to spot a scam email, text message or call - Urgency Are you told you have a limited time to respond (such as 'within 24 hours' or 'immediately')? Criminals often threaten you with fines or other negative consequences.
+== 260 'official': #4 #9
+   [#4] ...Phishing scams: how to spot and report them: How to spot a scam email, text message or call - Authority Is the message claiming to be from someone official? For example, your bank, doctor, a solicitor, or a government department. Criminals often pretend to be important people or organisations to trick you into doing what they want.
+   [#9] ... or call - How to check if a message is genuine If you have any doubts about a message, contact the organisation directly. Don’t use the numbers or address in the message – use the details from their official website. Remember, your bank (or any other official source) will never ask you to supply personal information via email, or call and ask you to confirm your bank account details. If you suspect someone is not wh
+== 262 'delete': 
+== 268#1 full
+Top tips for staying secure online: Three random words - Three random words
+Combine three random words to create a password that’s ‘long enough and strong enough’.
+Weak passwords can be cracked in seconds. The longer and more unusual your password is, the harder it is for a cyber criminal to crack.
+A good way to make your password difficult to crack is by combining three random words to create a password (for example applenemobiro). Or you could use a password manager, which can create strong passwords for you (and remember them).
+Avoid the most common passwords that criminals can easily guess (like ‘password’). You should also avoid creating passwords from significant dates (like your birthday, or a loved one’s), or from your favourite sports team, or by using family and pet names. Most of these details can be found within your social media profile.

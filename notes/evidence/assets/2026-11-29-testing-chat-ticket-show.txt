@@ -1,0 +1,9 @@
+﻿Reference: IT-V4SQ-2R45
+Opened:    2026-11-29 11:05 UTC
+Status:    open
+Category:  account_sign_in
+Problem:   The student's account is locked after multiple failed sign-in attempts and remains locked even after waiting 30 minutes.
+Tried:     Tried signing in five times
+Tried:     Waited 30 minutes
+Reply to:  tester@example.test
+Closed IT-V4SQ-2R45. Its contact address and conversation have been deleted.

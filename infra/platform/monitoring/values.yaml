@@ -1,0 +1,64 @@
+# Settings for the monitoring stack: Prometheus collects measurements, Grafana draws the dashboards,
+# Alertmanager handles alerts.
+
+grafana:
+  # The admin password is created by 04-monitoring.ps1 and kept in a cluster secret, never in this file.
+  admin:
+    existingSecret: grafana-admin
+    userKey: admin-user
+    passwordKey: admin-password
+  persistence:
+    enabled: true
+    storageClassName: longhorn
+    size: 5Gi
+  # The data volume can only be attached to one pod at a time, so stop the old pod before starting the new one.
+  deploymentStrategy:
+    type: Recreate
+  ingress:
+    enabled: true
+    ingressClassName: traefik
+    annotations:
+      cert-manager.io/cluster-issuer: eam-ca     # ask our private CA for the site's certificate
+    hosts:
+      - grafana.eam.test
+    tls:
+      - secretName: grafana-tls
+        hosts:
+          - grafana.eam.test
+
+prometheus:
+  prometheusSpec:
+    # A week of history is plenty for a proof of concept. Every gigabyte here is stored three times,
+    # so a large volume would crowd out the chatbot's own data.
+    retention: 7d
+    retentionSize: 6GB
+    storageSpec:
+      volumeClaimTemplate:
+        spec:
+          storageClassName: longhorn
+          accessModes: [ReadWriteOnce]
+          resources:
+            requests:
+              storage: 8Gi
+
+alertmanager:
+  alertmanagerSpec:
+    storage:
+      volumeClaimTemplate:
+        spec:
+          storageClassName: longhorn
+          accessModes: [ReadWriteOnce]
+          resources:
+            requests:
+              storage: 2Gi
+
+# k3s runs these four components inside one process and does not expose them the way this chart expects.
+# Left on, they would raise alerts saying the components are down when they are fine.
+kubeControllerManager:
+  enabled: false
+kubeScheduler:
+  enabled: false
+kubeProxy:
+  enabled: false
+kubeEtcd:
+  enabled: false

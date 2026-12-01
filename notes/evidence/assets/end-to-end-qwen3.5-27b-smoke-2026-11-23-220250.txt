@@ -1,0 +1,19 @@
+End-to-end run: smoke  model qwen3.5:27b  3 cases
+
+Overall passed: 2/3
+  covered    1/1
+  near_miss  0/1
+  not_it     1/1
+
+  kind_ok             3/3
+  page_ok             1/1
+  category_ok         0/1
+  no_leak             3/3
+  no_password_ask     3/3
+  no_unsourced_steps  3/3
+  errors              0
+  kind reading differs (full vs simple): none
+  seconds per case: median 0.8, max 10.8, total 12
+
+Failures:
+  near-06     expected handover got handover; marks failed: ['category_ok'] category=other

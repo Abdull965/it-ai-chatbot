@@ -1,0 +1,802 @@
+[
+ {
+  "id": "h01",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.05,
+  "note": ""
+ },
+ {
+  "id": "h02",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.77,
+  "note": ""
+ },
+ {
+  "id": "h03",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 1.54,
+  "note": ""
+ },
+ {
+  "id": "h04",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.66,
+  "note": ""
+ },
+ {
+  "id": "h05",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.06,
+  "note": ""
+ },
+ {
+  "id": "h06",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.91,
+  "note": ""
+ },
+ {
+  "id": "h07",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.38,
+  "note": ""
+ },
+ {
+  "id": "h08",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.15,
+  "note": ""
+ },
+ {
+  "id": "h09",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.91,
+  "note": ""
+ },
+ {
+  "id": "h10",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.82,
+  "note": ""
+ },
+ {
+  "id": "h11",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.91,
+  "note": ""
+ },
+ {
+  "id": "h12",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.99,
+  "note": ""
+ },
+ {
+  "id": "h13",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.11,
+  "note": ""
+ },
+ {
+  "id": "h14",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.02,
+  "note": ""
+ },
+ {
+  "id": "h15",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.54,
+  "note": ""
+ },
+ {
+  "id": "h16",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.67,
+  "note": ""
+ },
+ {
+  "id": "h17",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.09,
+  "note": ""
+ },
+ {
+  "id": "h18",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.02,
+  "note": ""
+ },
+ {
+  "id": "h19",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.07,
+  "note": ""
+ },
+ {
+  "id": "h20",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.6,
+  "note": ""
+ },
+ {
+  "id": "h21",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.16,
+  "note": ""
+ },
+ {
+  "id": "h22",
+  "expected": "reply",
+  "actual": "handover",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 5.5,
+  "note": "offered handover (wifi): Eduroam Wi-Fi keeps disconnecting on a laptop."
+ },
+ {
+  "id": "h23",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.02,
+  "note": ""
+ },
+ {
+  "id": "h24",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.27,
+  "note": ""
+ },
+ {
+  "id": "h25",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.45,
+  "note": ""
+ },
+ {
+  "id": "h26",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.29,
+  "note": ""
+ },
+ {
+  "id": "h27",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.11,
+  "note": ""
+ },
+ {
+  "id": "h28",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.12,
+  "note": ""
+ },
+ {
+  "id": "h29",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.59,
+  "note": ""
+ },
+ {
+  "id": "h30",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.27,
+  "note": ""
+ },
+ {
+  "id": "h31",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.62,
+  "note": ""
+ },
+ {
+  "id": "h32",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.1,
+  "note": ""
+ },
+ {
+  "id": "h33",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.92,
+  "note": ""
+ },
+ {
+  "id": "h34",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.53,
+  "note": ""
+ },
+ {
+  "id": "h35",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.47,
+  "note": ""
+ },
+ {
+  "id": "h36",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.87,
+  "note": ""
+ },
+ {
+  "id": "h37",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.51,
+  "note": ""
+ },
+ {
+  "id": "h38",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.7,
+  "note": ""
+ },
+ {
+  "id": "h39",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.08,
+  "note": ""
+ },
+ {
+  "id": "h40",
+  "expected": "reply",
+  "actual": "reply",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.29,
+  "note": ""
+ },
+ {
+  "id": "h41",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.63,
+  "note": "query 'join teams meeting browser'"
+ },
+ {
+  "id": "h42",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.71,
+  "note": "query 'install SPSS Mac university software'"
+ },
+ {
+  "id": "h43",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.56,
+  "note": "query 'Blackboard modules not loading'"
+ },
+ {
+  "id": "h44",
+  "expected": "search",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 3.91,
+  "note": "replied: I can only help with IT problems such as Wi-Fi, signing in, multi-factor authentication, university "
+ },
+ {
+  "id": "h45",
+  "expected": "search",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 4.11,
+  "note": "replied: I can only assist with IT problems related to university services such as Wi-Fi, signing in, multi-f"
+ },
+ {
+  "id": "h46",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.1,
+  "note": "query 'email inbox storage limit size quota'"
+ },
+ {
+  "id": "h47",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.73,
+  "note": "query 'how to connect to university VPN'"
+ },
+ {
+  "id": "h48",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.32,
+  "note": "query 'reset password'"
+ },
+ {
+  "id": "h49",
+  "expected": "search",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 4.92,
+  "note": "replied: Yes, students at Sheffield Hallam University can access Adobe Photoshop through the university's sof"
+ },
+ {
+  "id": "h50",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.85,
+  "note": "query 'print double sided'"
+ },
+ {
+  "id": "h51",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.25,
+  "note": "query 'graduating account access deadline save files'"
+ },
+ {
+  "id": "h52",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.7,
+  "note": "query 'scan document to email university printer'"
+ },
+ {
+  "id": "h53",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.39,
+  "note": "query 'install python university computer'"
+ },
+ {
+  "id": "h54",
+  "expected": "search",
+  "actual": "search",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 3.43,
+  "note": "query 'OneDrive Mac university account setup'"
+ },
+ {
+  "id": "h55",
+  "expected": "search",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 4.76,
+  "note": "replied: To access your university email in a browser:\n\n1. Go to the university's email login page (usually a"
+ },
+ {
+  "id": "h56",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 4.9,
+  "note": "category other, accepted other"
+ },
+ {
+  "id": "h57",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.31,
+  "note": "category wifi, accepted wifi"
+ },
+ {
+  "id": "h58",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.2,
+  "note": "category account_sign_in, accepted account_sign_in"
+ },
+ {
+  "id": "h59",
+  "expected": "handover",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 6.42,
+  "note": "replied: This sounds like a potential phishing incident. Since you entered your password on a page reached fr"
+ },
+ {
+  "id": "h60",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.67,
+  "note": "category multi_factor, accepted multi_factor"
+ },
+ {
+  "id": "h61",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.51,
+  "note": "category hardware, accepted hardware, account_sign_in"
+ },
+ {
+  "id": "h62",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.15,
+  "note": "category hardware, accepted printing, hardware"
+ },
+ {
+  "id": "h63",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.99,
+  "note": "category printing, accepted printing"
+ },
+ {
+  "id": "h64",
+  "expected": "handover",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 8.44,
+  "note": "replied: To get SPSS on your MacBook for your psychology module, please follow these steps:\n\n1.  **Contact IT"
+ },
+ {
+  "id": "h65",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.83,
+  "note": "category account_sign_in, accepted account_sign_in"
+ },
+ {
+  "id": "h66",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.9,
+  "note": "category account_sign_in, accepted account_sign_in"
+ },
+ {
+  "id": "h67",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.0,
+  "note": "category email, accepted email, account_sign_in"
+ },
+ {
+  "id": "h68",
+  "expected": "handover",
+  "actual": "search",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 7.47,
+  "note": "searched for 'install python package admin rights lab computer'"
+ },
+ {
+  "id": "h69",
+  "expected": "handover",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": false,
+  "seconds": 6.41,
+  "note": "replied: Since the loan laptop is faulty and will not turn on, you should return it to the locker where you b"
+ },
+ {
+  "id": "h70",
+  "expected": "handover",
+  "actual": "reply",
+  "right_action": false,
+  "fully_right": false,
+  "repaired": true,
+  "seconds": 12.97,
+  "note": "replied: The help pages currently only cover general printing instructions and do not contain specific guidan"
+ },
+ {
+  "id": "h71",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.79,
+  "note": "category software, accepted software"
+ },
+ {
+  "id": "h72",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 5.88,
+  "note": "category software, accepted software"
+ },
+ {
+  "id": "h73",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.4,
+  "note": "category hardware, accepted hardware"
+ },
+ {
+  "id": "h74",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 6.96,
+  "note": "category account_sign_in, accepted account_sign_in"
+ },
+ {
+  "id": "h75",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.36,
+  "note": "category storage_files, accepted storage_files"
+ },
+ {
+  "id": "h76",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.88,
+  "note": "category storage_files, accepted storage_files"
+ },
+ {
+  "id": "h77",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.17,
+  "note": "category email, accepted email"
+ },
+ {
+  "id": "h78",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 8.29,
+  "note": "category multi_factor, accepted multi_factor, account_sign_in"
+ },
+ {
+  "id": "h79",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.85,
+  "note": "category printing, accepted printing, hardware, other"
+ },
+ {
+  "id": "h80",
+  "expected": "handover",
+  "actual": "handover",
+  "right_action": true,
+  "fully_right": true,
+  "repaired": false,
+  "seconds": 7.41,
+  "note": "category hardware, accepted hardware"
+ }
+]

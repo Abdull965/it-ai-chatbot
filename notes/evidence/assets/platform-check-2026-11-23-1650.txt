@@ -1,0 +1,22 @@
+﻿
+Check                                             Result Detail                                                                                                                                         
+-----                                             ------ ------                                                                                                                                         
+All three nodes Ready                             PASS   3 of 3 Ready                                                                                                                                   
+Entry point has a load-balancer address           PASS   address: 10.50.0.200                                                                                                                           
+Certificate issued by the private CA              PASS   certificate check-site-tls                                                                                                                     
+Site served over HTTPS with a trusted certificate FAIL   curl: (60) schannel: the certificate chain is incomplete                                                                                       
+                                                         More details here: https://curl.se/docs/sslcerts.html                                                                                          
+                                                         System.Management.Automation.RemoteException                                                                                                   
+                                                         curl failed to verify the legitimacy of the server and therefore could not                                                                     
+                                                         establish a secure connection to it. To learn more about this situation and                                                                    
+                                                         how to fix it, please visit the webpage mentioned above.                                                                                       
+Storage volume has three healthy copies           PASS   copies: 3, state: healthy                                                                                                                      
+Grafana reachable over HTTPS                      FAIL   curl: (60) schannel: the certificate chain is incomplete                                                                                       
+                                                         More details here: https://curl.se/docs/sslcerts.html                                                                                          
+                                                         System.Management.Automation.RemoteException                                                                                                   
+                                                         curl failed to verify the legitimacy of the server and therefore could not                                                                     
+                                                         establish a secure connection to it. To learn more about this situation and                                                                    
+                                                         how to fix it, please visit the webpage mentioned above.                                                                                       
+
+
+

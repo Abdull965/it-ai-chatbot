@@ -1,0 +1,21 @@
+{
+  "questions": 50,
+  "ended_with_a_reply": 50,
+  "words_shown_before_the_reply_finished": 50,
+  "replies_with_words_taken_back": 2,
+  "seconds_to_first_words": {
+    "median": 0.27,
+    "slowest": 10.89,
+    "fastest": 0.21
+  },
+  "seconds_to_finished_reply": {
+    "median": 4.09,
+    "slowest": 14.34,
+    "fastest": 2.15
+  },
+  "seconds_first_words_came_before_the_finished_reply": {
+    "median": 3.0,
+    "slowest": 5.56,
+    "fastest": 1.9
+  }
+}

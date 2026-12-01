@@ -1,0 +1,36 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261123155750
+Username: DESKTOP-K92PP5L\User
+RunAs User: DESKTOP-K92PP5L\User
+Configuration Name: 
+Machine: DESKTOP-K92PP5L (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File E:\Project\infra\hyperv\01-network.ps1
+Process ID: 11764
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Already in Hyper-V Administrators: DESKTOP-K92PP5L\User
+Created switch: eam-cluster
+Set host address: 10.50.0.1/24
+Created NAT for 10.50.0.0/24
+
+Network ready:
+
+Name        SwitchType
+----        ----------
+eam-cluster   Internal
+
+Name            InternalIPInterfaceAddressPrefix Active
+----            -------------------------------- ------
+eam-cluster-nat 10.50.0.0/24                       True
+**********************
+Windows PowerShell transcript end
+End time: 20261123155753
+**********************

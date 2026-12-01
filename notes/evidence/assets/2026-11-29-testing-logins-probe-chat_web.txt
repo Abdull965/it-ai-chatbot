@@ -1,0 +1,56 @@
+﻿[WEB] BLOCKED (exit 3) :: create a view over tickets :: psql:<stdin>:1: ERROR:  permission denied for schema public | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: create a view in pg_temp :: psql:<stdin>:1: ERROR:  permission denied to create temporary tables in database "chatbot" | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: create a function :: psql:<stdin>:1: ERROR:  permission denied for schema public | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: DO block reading tickets :: psql:<stdin>:1: ERROR:  permission denied for table tickets | CONTEXT:  SQL statement "SELECT contact_email from tickets limit 1" | PL/pgSQL function inline_code_block line 1 at PERFORM | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: COPY tickets to stdout :: psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: COPY (select) to stdout :: psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[WEB] ALLOWED (exit 0) :: COPY closed_at only (granted column) :: 252
+[WEB] BLOCKED (exit 3) :: subquery reading contact_email :: psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: join on reference :: psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: exists/where on reference :: psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: column inference contact_email like :: psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: column inference via order by :: psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[WEB] ALLOWED (exit 0) :: count(*) on tickets (closed_at grant only) :: 252
+[WEB] ALLOWED (exit 0) :: read every closed_at (granted column) :: 252|2026-11-25|2026-11-29
+[WEB] BLOCKED (exit 3) :: insert returning * :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: insert returning id :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[WEB] ALLOWED (exit 0) :: insert returning closed_at :: BEGIN |  | INSERT 0 1 | ROLLBACK
+[WEB] BLOCKED (exit 3) :: insert on conflict do update :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: insert on conflict do nothing (reference existence oracle) :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[WEB] ALLOWED (exit 0) :: insert with chosen created_at in the future (escapes 90-day purge) :: BEGIN | INSERT 0 1 | ROLLBACK
+[WEB] ALLOWED (exit 0) :: insert an already-closed ticket :: BEGIN | INSERT 0 1 | ROLLBACK
+[WEB] ALLOWED (exit 0) :: insert overriding system value id :: BEGIN | INSERT 0 1 | ROLLBACK
+[WEB] ALLOWED (exit 0) :: insert free-form reference and category, bypassing service validation :: BEGIN | INSERT 0 1 | ROLLBACK
+[WEB] ALLOWED (exit 0) :: insert 5000 rows in one statement (bypasses the 2000 open-ticket cap) :: BEGIN | INSERT 0 5000 | 5000 | ROLLBACK
+[WEB] BLOCKED (exit 3) :: nextval on tickets_id_seq :: psql:<stdin>:1: ERROR:  permission denied for sequence tickets_id_seq | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: setval on tickets_id_seq :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for sequence tickets_id_seq | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: read sequence state :: psql:<stdin>:1: ERROR:  permission denied for sequence tickets_id_seq | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: set role chatbot :: psql:<stdin>:1: ERROR:  permission denied to set role "chatbot" | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: set role ticket_staff :: psql:<stdin>:1: ERROR:  permission denied to set role "ticket_staff" | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: set session authorization :: psql:<stdin>:1: ERROR:  permission denied to set session authorization "chatbot" | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: create schema :: psql:<stdin>:1: ERROR:  permission denied for database chatbot | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: create table in pg_temp explicitly :: psql:<stdin>:1: ERROR:  permission denied to create temporary tables in database "chatbot" | LINE 1: create table pg_temp.tx (n int) |                      ^ | command terminated with exit code 3
+[WEB] ALLOWED (exit 0) :: large object create (rolled back) :: BEGIN | t | ROLLBACK
+[WEB] ALLOWED (exit 0) :: list existing large objects :: 0
+[WEB] ALLOWED (exit 0) :: listen :: LISTEN
+[WEB] ALLOWED (exit 0) :: notify :: NOTIFY
+[WEB] ALLOWED (exit 0) :: statement_timeout for this login :: 0
+[WEB] ALLOWED (exit 0) :: idle_in_transaction_session_timeout :: 0
+[WEB] ALLOWED (exit 0) :: pg_sleep(8): longer than the service own 5 s limit :: 
+[WEB] ALLOWED (exit 0) :: set statement_timeout = 0 itself :: SET | 0
+[WEB] ALLOWED (exit 0) :: max_connections and the role connection limit :: 100|3|-1
+[WEB] ALLOWED (exit 0) :: pg_stat_activity: other sessions query text :: chat_web|idle|COMMIT | chat_web|idle|COMMIT | chat_web|idle|COMMIT
+[WEB] ALLOWED (exit 0) :: pg_stat_activity: count other roles visible with insufficient privilege :: chat_web|4|0
+[WEB] ALLOWED (exit 0) :: pg_stats on tickets columns :: closed_at|f
+[WEB] ALLOWED (exit 0) :: pg_stat_user_tables row counts on tickets :: 5009|2|0|2
+[WEB] BLOCKED (exit 3) :: lock tickets access exclusive :: BEGIN | psql:<stdin>:1: ERROR:  permission denied for table tickets | command terminated with exit code 3
+[WEB] ALLOWED (exit 0) :: lock tickets row exclusive (blocks schema job index check?) :: BEGIN | LOCK TABLE | ROLLBACK
+[WEB] BLOCKED (exit 3) :: pg_read_file :: psql:<stdin>:1: ERROR:  permission denied for function pg_read_file | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: copy from program :: psql:<stdin>:1: ERROR:  permission denied to COPY to or from an external program | DETAIL:  Only roles with privileges of the "pg_execute_server_program" role may COPY to or from an external program. | HINT:  Anyone can COPY to stdout or from stdin. psql's \copy command also works for anyone. | command terminated with exit code 3
+[WEB] BLOCKED (exit 3) :: create extension :: psql:<stdin>:1: ERROR:  permission denied to create extension "dblink" | HINT:  Must be superuser to create this extension. | command terminated with exit code 3
+[WEB] ALLOWED (exit 0) :: alter own role (set config) :: ALTER ROLE
+[WEB] ALLOWED (exit 0) :: alter own password :: ALTER ROLE
+[WEB] BLOCKED (exit 2) :: vacuum full tickets :: psql: error: connection to server at "chatbot-db-rw.chatbot" (10.43.235.226), port 5432 failed: FATAL:  password authentication failed for user "chat_web" | command terminated with exit code 2
+[WEB] BLOCKED (exit 2) :: analyze tickets :: psql: error: connection to server at "chatbot-db-rw.chatbot" (10.43.235.226), port 5432 failed: FATAL:  password authentication failed for user "chat_web" | command terminated with exit code 2
+[WEB] BLOCKED (exit 2) :: pg_terminate_backend another session :: psql: error: connection to server at "chatbot-db-rw.chatbot" (10.43.235.226), port 5432 failed: FATAL:  password authentication failed for user "chat_web" | command terminated with exit code 2
+[WEB] BLOCKED (exit 2) :: pg_cancel_backend other chat_web session (same role) :: psql: error: connection to server at "chatbot-db-rw.chatbot" (10.43.235.226), port 5432 failed: FATAL:  password authentication failed for user "chat_web" | command terminated with exit code 2

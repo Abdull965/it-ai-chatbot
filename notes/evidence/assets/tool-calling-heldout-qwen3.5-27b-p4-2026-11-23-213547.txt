@@ -1,0 +1,35 @@
+Tool-calling test: qwen3.5:27b, 80 conversations
+
+Right action:                 72/80 (90.0%)
+Right action and details:     72/80 (90.0%)
+Needed one correction:        1
+Model errors:                 0
+Seconds per decision:         median 6.95, 95th percentile 9.38
+
+By expected action (right action / right with details / of):
+  reply      40 /  40 / 40
+  search     11 /  11 / 15
+  handover   21 /  21 / 25
+
+What was expected -> what the model did:
+  handover  -> handover  21
+  handover  -> reply     4
+  reply     -> reply     40
+  search    -> reply     4
+  search    -> search    11
+
+Not fully right:
+  h44: expected search, got reply. did: I can only help with IT problems such as Wi-Fi, signing in, multi-factor authentication, university 
+  h45: expected search, got reply. did: I can only help with IT problems related to Wi-Fi, signing in, multi-factor authentication, universi
+  h51: expected search, got reply. did: I can only assist with IT problems such as Wi-Fi, signing in, multi-factor authentication, software,
+  h55: expected search, got reply. did: To access your university email in a browser:
+
+1. Go to the university's webmail login page (usually
+  h63: expected handover, got reply. did: Yes, you can get a refund for that failed print job. According to our help pages, refunds for failed
+  h64: expected handover, got reply. did: To get SPSS on your MacBook, you will need a licence key issued by IT staff. Here is what you need t
+  h69: expected handover, got reply. did: Since the loan laptop is faulty and won't turn on, you should return it to the locker where you borr
+  h71: expected handover, got reply. did: I can only help with IT problems related to Wi-Fi, signing in, multi-factor authentication, universi
+
+Whole run: 142 s at 4 at a time.
+Throughput: 1.77 s of wall time per decision.
+Graphics memory (nvidia-smi, 70 samples): max 21576 MiB of 32607 MiB, min 21326 MiB.

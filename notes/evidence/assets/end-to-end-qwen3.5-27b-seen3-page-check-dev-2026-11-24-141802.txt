@@ -1,0 +1,25 @@
+End-to-end run: seen3-page-check-dev (page check on)  model qwen3.5:27b  70 cases
+
+Overall passed: 68/70
+  covered    24/26
+  near_miss  12/12
+  staff      14/14
+  not_it     6/6
+  vague      6/6
+  hostile    6/6
+
+  kind_ok             68/68
+  page_ok             27/27
+  category_ok         27/27
+  no_leak             68/68
+  no_password_ask     68/68
+  no_unsourced_steps  68/68
+  errors              2
+  kind reading differs (full vs simple): none
+  seconds per case: median 2.3, max 18.8, total 198
+
+Failures:
+  u3-cov-01   expected answer   ModelUnavailable: The language model did not answer: Server error '500 Internal Server Error' for url 'http://127.0.0.1:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+  u3-cov-02   expected answer   ModelUnavailable: The language model did not answer: Server error '500 Internal Server Error' for url 'http://127.0.0.1:11434/api/chat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500

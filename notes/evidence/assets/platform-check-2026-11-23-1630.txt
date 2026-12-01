@@ -1,0 +1,12 @@
+﻿
+Check                                             Result Detail                             
+-----                                             ------ ------                             
+All three nodes Ready                             PASS   3 of 3 Ready                       
+Entry point has a load-balancer address           PASS   address: 10.50.0.200               
+Certificate issued by the private CA              PASS   certificate check-site-tls         
+Site served over HTTPS with a trusted certificate PASS   page says: platform-check-ok       
+Storage volume has three healthy copies           PASS   copies: 3, state: healthy          
+Grafana reachable over HTTPS                      PASS   health endpoint reports database ok
+
+
+

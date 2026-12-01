@@ -1,0 +1,10 @@
+﻿
+Check                                             Result Detail                                      
+-----                                             ------ ------                                      
+New service gets an address from the pool         PASS   address: '10.50.0.201'                      
+Address differs from the entry point              PASS   service 10.50.0.201, entry point 10.50.0.200
+Address answers from this PC                      PASS   http status 200                             
+Address outside the pool (10.50.0.250) is refused PASS   assigned: '', events: AllocationFailed      
+
+
+

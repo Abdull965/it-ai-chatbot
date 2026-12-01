@@ -1,0 +1,43 @@
+INFO:     Started server process [5548]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8011 (Press CTRL+C to quit)
+2026-11-24 08:31:46,483 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:31:49,911 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:31:49,914 INFO chat.web chat kind=answer searches=1 seconds=3.5
+2026-11-24 08:31:49,957 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:31:50,524 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:31:50,994 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:31:50,996 INFO chat.web chat kind=reply searches=1 seconds=1.1
+2026-11-24 08:31:51,015 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:31:51,713 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:31:51,726 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:31:54,633 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:31:54,636 INFO chat.web chat kind=answer searches=2 seconds=3.6
+2026-11-24 08:31:54,651 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:31:55,919 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:31:56,392 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:31:56,394 INFO chat.web chat kind=reply searches=1 seconds=1.8
+2026-11-24 08:32:03,908 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 08:32:03,908 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 08:32:03,909 ERROR chat.web StoreUnavailable on /readyz: The database did not answer: couldn't get a connection after 5.00 sec
+2026-11-24 08:32:04,851 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 08:32:08,916 ERROR chat.web StoreUnavailable on /readyz: The database did not answer: couldn't get a connection after 5.00 sec
+2026-11-24 08:32:09,874 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 08:32:09,905 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 08:32:10,878 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 08:32:13,918 ERROR chat.web StoreUnavailable on /readyz: The database did not answer: couldn't get a connection after 5.00 sec
+2026-11-24 08:32:13,957 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:32:16,759 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 08:32:16,898 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 08:32:17,919 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 08:32:18,970 ERROR chat.web StoreUnavailable on /api/chat: The database did not answer: couldn't get a connection after 5.00 sec
+2026-11-24 08:32:18,995 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:32:23,993 ERROR chat.web StoreUnavailable on /api/chat: The database did not answer: couldn't get a connection after 5.00 sec
+2026-11-24 08:32:25,526 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 08:32:25,866 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 08:32:26,981 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 08:32:30,143 ERROR chat.web StoreUnavailable on /readyz: The database did not answer: couldn't get a connection after 5.00 sec
+2026-11-24 08:32:33,103 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:32:36,917 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:32:36,919 INFO chat.web chat kind=answer searches=1 seconds=3.8

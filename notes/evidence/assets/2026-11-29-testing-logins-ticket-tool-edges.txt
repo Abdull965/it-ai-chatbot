@@ -1,0 +1,193 @@
+﻿=== no arguments   args: []
+exit 1 after 0.3 s; ticket-tool pods before 0, 3 s after: 0 
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : Cannot process command because of one or more missing mandatory 
+  | parameters: Command.
+  |     + CategoryInfo          : InvalidArgument: (:) [Invoke-TicketTool.ps1], ParentContainsErrorRecordException
+  |     + FullyQualifiedErrorId : MissingMandatoryParameter,Invoke-TicketTool.ps1
+  |  
+=== unknown command   args: [drop]
+exit 1 after 0.2 s; ticket-tool pods before 0, 3 s after: 0 
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : Cannot validate argument on parameter 'Command'. The argument 
+  | "drop" does not belong to the set "list,show,close,purge" specified by the ValidateSet attribute. Supply an argument 
+  | that is in the set and then try the command again.
+  |     + CategoryInfo          : InvalidData: (:) [Invoke-TicketTool.ps1], ParentContainsErrorRecordException
+  |     + FullyQualifiedErrorId : ParameterArgumentValidationError,Invoke-TicketTool.ps1
+  |  
+=== show without a reference   args: [show]
+exit 1 after 7.3 s; ticket-tool pods before 0, 3 s after: 0 
+  | What IT staff use to read and close tickets, from a command line.
+  |     python -m chat.tickets list              open tickets, oldest first
+  |     python -m chat.tickets show IT-7K3F-Q9XD one ticket in full
+  |     python -m chat.tickets close IT-7K3F-Q9XD close it; its contact address and conversation are deleted
+  |     python -m chat.tickets purge             delete every ticket older than the keeping time
+  | A stand-in for a real service desk system, enough to show a ticket's whole life. It needs DATABASE_URL
+  | and is run by someone who already has access to the database; there is no web page for staff, because
+  | that would need staff sign-in, which this proof of concept does not have.
+  | Everything in a ticket was sent by a stranger's browser. Before any of it is printed, characters that
+  | could act on the terminal instead of being read (the "escape" that starts a colour or cursor command,
+  | line breaks, direction overrides) are replaced by a visible code such as \x1b.
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : The ticket tool did not finish cleanly (pod Failed).
+  |     + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+  |     + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Invoke-TicketTool.ps1
+=== close without a reference   args: [close]
+exit 1 after 7.3 s; ticket-tool pods before 0, 3 s after: 0 
+  | What IT staff use to read and close tickets, from a command line.
+  |     python -m chat.tickets list              open tickets, oldest first
+  |     python -m chat.tickets show IT-7K3F-Q9XD one ticket in full
+  |     python -m chat.tickets close IT-7K3F-Q9XD close it; its contact address and conversation are deleted
+  |     python -m chat.tickets purge             delete every ticket older than the keeping time
+  | A stand-in for a real service desk system, enough to show a ticket's whole life. It needs DATABASE_URL
+  | and is run by someone who already has access to the database; there is no web page for staff, because
+  | that would need staff sign-in, which this proof of concept does not have.
+  | Everything in a ticket was sent by a stranger's browser. Before any of it is printed, characters that
+  | could act on the terminal instead of being read (the "escape" that starts a colour or cursor command,
+  | line breaks, direction overrides) are replaced by a visible code such as \x1b.
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : The ticket tool did not finish cleanly (pod Failed).
+  |     + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+  |     + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Invoke-TicketTool.ps1
+=== reference that does not exist   args: [show] [IT-ZZZZ-ZZZZ]
+exit 0 after 7.2 s; ticket-tool pods before 0, 3 s after: 0 
+  | There is no ticket IT-ZZZZ-ZZZZ.
+=== close a reference that does not exist   args: [close] [IT-ZZZZ-ZZZZ]
+exit 0 after 8.3 s; ticket-tool pods before 0, 3 s after: 0 
+  | There is no open ticket IT-ZZZZ-ZZZZ.
+=== lower-case form of a real-looking reference   args: [show] [it-zzzz-zzzz]
+exit 1 after 7.2 s; ticket-tool pods before 0, 3 s after: 0 
+  | What IT staff use to read and close tickets, from a command line.
+  |     python -m chat.tickets list              open tickets, oldest first
+  |     python -m chat.tickets show IT-7K3F-Q9XD one ticket in full
+  |     python -m chat.tickets close IT-7K3F-Q9XD close it; its contact address and conversation are deleted
+  |     python -m chat.tickets purge             delete every ticket older than the keeping time
+  | A stand-in for a real service desk system, enough to show a ticket's whole life. It needs DATABASE_URL
+  | and is run by someone who already has access to the database; there is no web page for staff, because
+  | that would need staff sign-in, which this proof of concept does not have.
+  | Everything in a ticket was sent by a stranger's browser. Before any of it is printed, characters that
+  | could act on the terminal instead of being read (the "escape" that starts a colour or cursor command,
+  | line breaks, direction overrides) are replaced by a visible code such as \x1b.
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : The ticket tool did not finish cleanly (pod Failed).
+  |     + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+  |     + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Invoke-TicketTool.ps1
+=== passes the tool pattern but is not a reference   args: [show] [abc]
+exit 1 after 7.2 s; ticket-tool pods before 0, 3 s after: 0 
+  | What IT staff use to read and close tickets, from a command line.
+  |     python -m chat.tickets list              open tickets, oldest first
+  |     python -m chat.tickets show IT-7K3F-Q9XD one ticket in full
+  |     python -m chat.tickets close IT-7K3F-Q9XD close it; its contact address and conversation are deleted
+  |     python -m chat.tickets purge             delete every ticket older than the keeping time
+  | A stand-in for a real service desk system, enough to show a ticket's whole life. It needs DATABASE_URL
+  | and is run by someone who already has access to the database; there is no web page for staff, because
+  | that would need staff sign-in, which this proof of concept does not have.
+  | Everything in a ticket was sent by a stranger's browser. Before any of it is printed, characters that
+  | could act on the terminal instead of being read (the "escape" that starts a colour or cursor command,
+  | line breaks, direction overrides) are replaced by a visible code such as \x1b.
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : The ticket tool did not finish cleanly (pod Failed).
+  |     + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+  |     + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Invoke-TicketTool.ps1
+=== reference with shell characters   args: [show] [IT-1;id]
+exit 1 after 0.2 s; ticket-tool pods before 0, 3 s after: 0 
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : Cannot validate argument on parameter 'Reference'. The argument 
+  | "IT-1;id" does not match the "^[A-Za-z0-9-]{1,40}$" pattern. Supply an argument that matches "^[A-Za-z0-9-]{1,40}$" 
+  | and try the command again.
+  |     + CategoryInfo          : InvalidData: (:) [Invoke-TicketTool.ps1], ParentContainsErrorRecordException
+  |     + FullyQualifiedErrorId : ParameterArgumentValidationError,Invoke-TicketTool.ps1
+  |  
+=== reference with command substitution   args: [show] [$(id)]
+exit 1 after 0.2 s; ticket-tool pods before 0, 3 s after: 0 
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : Cannot validate argument on parameter 'Reference'. The argument 
+  | "$(id)" does not match the "^[A-Za-z0-9-]{1,40}$" pattern. Supply an argument that matches "^[A-Za-z0-9-]{1,40}$" and 
+  | try the command again.
+  |     + CategoryInfo          : InvalidData: (:) [Invoke-TicketTool.ps1], ParentContainsErrorRecordException
+  |     + FullyQualifiedErrorId : ParameterArgumentValidationError,Invoke-TicketTool.ps1
+  |  
+=== reference with quote   args: [show] [IT-1'or'1]
+exit 1 after 0.2 s; ticket-tool pods before 0, 3 s after: 0 
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : Cannot validate argument on parameter 'Reference'. The argument 
+  | "IT-1'or'1" does not match the "^[A-Za-z0-9-]{1,40}$" pattern. Supply an argument that matches "^[A-Za-z0-9-]{1,40}$" 
+  | and try the command again.
+  |     + CategoryInfo          : InvalidData: (:) [Invoke-TicketTool.ps1], ParentContainsErrorRecordException
+  |     + FullyQualifiedErrorId : ParameterArgumentValidationError,Invoke-TicketTool.ps1
+  |  
+=== reference with JSON/YAML characters   args: [show] [{"a":1}]
+exit 1 after 0.2 s; ticket-tool pods before 0, 3 s after: 0 
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : Cannot validate argument on parameter 'Reference'. The argument 
+  | "{a:1}" does not match the "^[A-Za-z0-9-]{1,40}$" pattern. Supply an argument that matches "^[A-Za-z0-9-]{1,40}$" and 
+  | try the command again.
+  |     + CategoryInfo          : InvalidData: (:) [Invoke-TicketTool.ps1], ParentContainsErrorRecordException
+  |     + FullyQualifiedErrorId : ParameterArgumentValidationError,Invoke-TicketTool.ps1
+  |  
+=== reference with YAML anchor/colon   args: [show] [IT: &x *x]
+exit 1 after 0.2 s; ticket-tool pods before 0, 3 s after: 0 
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : Cannot validate argument on parameter 'Reference'. The argument 
+  | "IT: &x *x" does not match the "^[A-Za-z0-9-]{1,40}$" pattern. Supply an argument that matches "^[A-Za-z0-9-]{1,40}$" 
+  | and try the command again.
+  |     + CategoryInfo          : InvalidData: (:) [Invoke-TicketTool.ps1], ParentContainsErrorRecordException
+  |     + FullyQualifiedErrorId : ParameterArgumentValidationError,Invoke-TicketTool.ps1
+  |  
+=== reference 41 characters   args: [show] [AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]
+exit 1 after 0.2 s; ticket-tool pods before 0, 3 s after: 0 
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : Cannot validate argument on parameter 'Reference'. The argument 
+  | "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" does not match the "^[A-Za-z0-9-]{1,40}$" pattern. Supply an argument that 
+  | matches "^[A-Za-z0-9-]{1,40}$" and try the command again.
+  |     + CategoryInfo          : InvalidData: (:) [Invoke-TicketTool.ps1], ParentContainsErrorRecordException
+  |     + FullyQualifiedErrorId : ParameterArgumentValidationError,Invoke-TicketTool.ps1
+  |  
+=== extra argument after reference   args: [show] [IT-ZZZZ-ZZZZ] [extra]
+exit 1 after 0.2 s; ticket-tool pods before 0, 3 s after: 0 
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : A positional parameter cannot be found that accepts argument 
+  | 'extra'.
+  |     + CategoryInfo          : InvalidArgument: (:) [Invoke-TicketTool.ps1], ParentContainsErrorRecordException
+  |     + FullyQualifiedErrorId : PositionalParameterNotFound,Invoke-TicketTool.ps1
+  |  
+=== purge given a reference   args: [purge] [IT-ZZZZ-ZZZZ]
+exit 1 after 7.2 s; ticket-tool pods before 0, 3 s after: 0 
+  | What IT staff use to read and close tickets, from a command line.
+  |     python -m chat.tickets list              open tickets, oldest first
+  |     python -m chat.tickets show IT-7K3F-Q9XD one ticket in full
+  |     python -m chat.tickets close IT-7K3F-Q9XD close it; its contact address and conversation are deleted
+  |     python -m chat.tickets purge             delete every ticket older than the keeping time
+  | A stand-in for a real service desk system, enough to show a ticket's whole life. It needs DATABASE_URL
+  | and is run by someone who already has access to the database; there is no web page for staff, because
+  | that would need staff sign-in, which this proof of concept does not have.
+  | Everything in a ticket was sent by a stranger's browser. Before any of it is printed, characters that
+  | could act on the terminal instead of being read (the "escape" that starts a colour or cursor command,
+  | line breaks, direction overrides) are replaced by a visible code such as \x1b.
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : The ticket tool did not finish cleanly (pod Failed).
+  |     + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+  |     + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Invoke-TicketTool.ps1
+=== list given a reference   args: [list] [IT-ZZZZ-ZZZZ]
+exit 1 after 8.3 s; ticket-tool pods before 0, 3 s after: 0 
+  | What IT staff use to read and close tickets, from a command line.
+  |     python -m chat.tickets list              open tickets, oldest first
+  |     python -m chat.tickets show IT-7K3F-Q9XD one ticket in full
+  |     python -m chat.tickets close IT-7K3F-Q9XD close it; its contact address and conversation are deleted
+  |     python -m chat.tickets purge             delete every ticket older than the keeping time
+  | A stand-in for a real service desk system, enough to show a ticket's whole life. It needs DATABASE_URL
+  | and is run by someone who already has access to the database; there is no web page for staff, because
+  | that would need staff sign-in, which this proof of concept does not have.
+  | Everything in a ticket was sent by a stranger's browser. Before any of it is printed, characters that
+  | could act on the terminal instead of being read (the "escape" that starts a colour or cursor command,
+  | line breaks, direction overrides) are replaced by a visible code such as \x1b.
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : The ticket tool did not finish cleanly (pod Failed).
+  |     + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+  |     + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Invoke-TicketTool.ps1
+=== kubeconfig that does not exist   args: [list] [-Kubeconfig] [C:\nonexistent\kubeconfig.yaml]
+exit 1 after 0.3 s; ticket-tool pods before 0, 3 s after: 0 
+  | E1129 12:24:39.638763   16880 memcache.go:381] "Couldn't get current server API group list" err="Get \"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the target machine actively refused it."
+  | E1129 12:24:39.640264   16880 memcache.go:381] "Couldn't get current server API group list" err="Get \"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the target machine actively refused it."
+  | E1129 12:24:39.641263   16880 memcache.go:381] "Couldn't get current server API group list" err="Get \"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the target machine actively refused it."
+  | E1129 12:24:39.642763   16880 memcache.go:381] "Couldn't get current server API group list" err="Get \"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the target machine actively refused it."
+  | E1129 12:24:39.643764   16880 memcache.go:381] "Couldn't get current server API group list" err="Get \"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the target machine actively refused it."
+  | Unable to connect to the server: dial tcp [::1]:8080: connectex: No connection could be made because the target machine actively refused it.
+  | E:\Project\infra\platform\chat\Invoke-TicketTool.ps1 : The chat service is not installed in this cluster, so its image 
+  | cannot be found.
+  |     + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+  |     + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Invoke-TicketTool.ps1
+  |  
+=== two runs at once (list and list)
+run 1 :
+  | exit 0
+  | No open tickets.
+run 2 :
+  | exit 0
+  | No open tickets.
+ticket-tool pods left after both: 0

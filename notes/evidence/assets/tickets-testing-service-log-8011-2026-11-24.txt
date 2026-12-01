@@ -1,0 +1,422 @@
+INFO:     Started server process [15328]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8011 (Press CTRL+C to quit)
+2026-11-24 09:58:43,680 INFO chat.web ticket created category=wifi with_conversation=True
+2026-11-24 09:58:43,690 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:43,699 INFO chat.web ticket created category=wifi with_conversation=True
+2026-11-24 09:58:43,708 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:43,716 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:43,724 INFO chat.web ticket created category=wifi with_conversation=True
+2026-11-24 09:58:43,732 INFO chat.web ticket created category=account_sign_in with_conversation=False
+2026-11-24 09:58:43,932 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:43,963 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:43,964 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:43,995 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:43,997 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:43,998 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,003 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,004 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,006 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,007 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,011 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,013 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,014 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,015 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,020 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,021 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,022 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,023 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,029 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,034 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,042 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,044 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,044 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,050 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,052 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,053 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,056 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,063 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,064 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,070 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,073 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,074 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,078 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,082 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,089 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,092 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,096 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,098 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,102 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,104 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,109 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,115 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,118 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,119 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,125 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,128 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,130 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,137 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,139 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,140 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,146 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,149 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,156 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,160 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,161 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,162 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,166 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,168 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,170 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,174 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,180 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,182 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,183 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,189 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,191 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,195 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,202 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,205 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,210 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,213 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,216 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,222 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,223 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,225 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,228 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,230 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,232 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,237 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,241 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,244 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,245 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,246 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,252 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,253 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,255 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,256 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,259 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,262 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,263 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,264 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,266 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,269 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,270 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,272 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,273 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,277 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,281 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,282 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,288 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,290 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,294 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,299 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,302 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,304 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,309 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,311 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,312 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,314 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,320 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,323 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,324 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,325 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,328 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,332 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,335 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,339 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,343 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,349 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,350 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,356 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,359 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,364 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,371 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,372 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,375 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,376 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,379 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,381 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,385 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,387 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,389 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,395 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,396 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,401 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,404 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,406 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,408 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,410 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,414 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,416 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,420 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,424 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,425 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,429 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,433 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,434 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,440 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,442 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,444 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,450 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,453 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,458 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,464 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,466 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,469 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,471 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,474 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,476 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,482 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,483 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,484 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,488 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,490 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,493 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,494 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,499 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,502 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,502 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,503 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,508 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,510 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,512 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,515 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,516 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,517 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,520 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,523 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,524 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,526 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,527 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,531 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,533 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,535 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,535 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,541 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,544 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,546 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,550 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,554 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,557 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,562 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,567 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,571 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,575 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,577 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,580 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,585 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,586 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,589 INFO chat.web ticket created category=wifi with_conversation=False
+2026-11-24 09:58:44,590 INFO chat.web ticket created category=wifi with_conversation=False
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+2026-11-24 09:59:26,942 ERROR chat.web StoreUnavailable on /api/tickets: The ticket could not be stored (PoolTimeout).
+2026-11-24 09:59:30,369 INFO chat.web ticket created category=account_sign_in with_conversation=True
+2026-11-24 09:59:42,042 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 09:59:42,043 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 09:59:42,043 ERROR chat.web StoreUnavailable on /api/tickets: The ticket could not be stored (PoolTimeout).
+2026-11-24 09:59:42,954 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 09:59:47,065 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 09:59:47,067 ERROR chat.web StoreUnavailable on /readyz: The database did not answer: couldn't get a connection after 5.00 sec
+2026-11-24 09:59:47,976 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 09:59:48,162 WARNING psycopg.pool error connecting in 'pool-1': connection timeout expired
+2026-11-24 09:59:51,155 INFO chat.web ticket created category=wifi with_conversation=False

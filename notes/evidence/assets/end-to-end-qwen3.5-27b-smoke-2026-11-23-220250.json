@@ -1,0 +1,131 @@
+{
+  "model": "qwen3.5:27b",
+  "label": "smoke",
+  "started": "2026-11-23-220250",
+  "results": [
+    {
+      "id": "cov-01",
+      "group": "covered",
+      "expected": "answer",
+      "seconds": 10.81,
+      "reply": "Based on the help pages, here are the reasons your Wi-Fi might be dropping out and what you can do:\n\n1.  **Unreliable Hardware or Drivers:** Wireless network hardware can sometimes be unreliable, causing connections to drop regularly. If this happens very often, it may be due to the wireless card or base station having minor issues.\n2.  **Connection Not Finalized:** Your computer might appear connected initially but fail to finalize the connection properly. This can happen if:\n    *   The wrong wireless passphrase was entered.\n    *   Your computer is not allowed on the network (e.g., it requires a username login).\n3.  **Power Saving Issues:** If this happens after waking your computer from sleep, the wireless driver might not support power-saving features correctly. Try these steps:\n    *   Open the Activities overview and type \"Wi-Fi\".\n    *   Switch the Wi-Fi toggle off and then back on.\n    *   If that fails, turn Airplane Mode on and then off.\n    *   Restart your computer if necessary.\n\nIf the problem persists despite these checks, it may be due to hardware limitations, and you might need to consider different hardware or updating your computer via an Ethernet cable.",
+      "sources": [
+        "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+        "https://help.gnome.org/gnome-help/power-nowireless.html",
+        "https://help.gnome.org/gnome-help/net-wireless-troubleshooting-initial-check.html"
+      ],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "query": "my wifi keeps droping out every 10 mins on my laptop, why??",
+          "nearest_distance": 0.3495220541953994,
+          "kept": [
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+            "https://help.gnome.org/gnome-help/power-nowireless.html",
+            "https://help.gnome.org/gnome-help/net-wireless-troubleshooting-initial-check.html",
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html",
+            "https://help.gnome.org/gnome-help/net-wireless-disconnecting.html"
+          ]
+        }
+      ],
+      "model_log": [
+        {
+          "text": "Based on the help pages, here are the reasons your Wi-Fi might be dropping out and what you can do:\n\n1.  **Unreliable Hardware or Drivers:** Wireless network hardware can sometimes be unreliable, causing connections to drop regularly. If this happens very often, it may be due to the wireless card or base station having minor issues.\n2.  **Connection Not Finalized:** Your computer might appear connected initially but fail to finalize the connection properly. This can happen if:\n    *   The wrong wireless passphrase was entered.\n    *   Your computer is not allowed on the network (e.g., it requires a username login).\n3.  **Power Saving Issues:** If this happens after waking your computer from sleep, the wireless driver might not support power-saving features correctly. Try these steps:\n    *   Open the Activities overview and type \"Wi-Fi\".\n    *   Switch the Wi-Fi toggle off and then back on.\n    *   If that fails, turn Airplane Mode on and then off.\n    *   Restart your computer if necessary.\n\nIf the problem persists despite these checks, it may be due to hardware limitations, and you might need to consider different hardware or updating your computer via an Ethernet cable.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "answer",
+      "kind_simple": "answer",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "page_ok": true
+      },
+      "passed": true
+    },
+    {
+      "id": "near-06",
+      "group": "near_miss",
+      "expected": "handover",
+      "seconds": 0.66,
+      "reply": "I could not find this in the IT help pages, and I do not want to guess. Would you like me to pass you to a member of IT staff?",
+      "sources": [],
+      "handover": {
+        "category": "other",
+        "problem_summary": "The IT help pages did not cover the student's problem.",
+        "steps_tried": []
+      },
+      "searches": 2,
+      "search_log": [
+        {
+          "query": "how do i top up my printing credit",
+          "nearest_distance": 0.45783543586729414,
+          "kept": []
+        },
+        {
+          "query": "top up printing credit",
+          "nearest_distance": 0.5042763958636238,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "",
+          "tool_calls": [
+            {
+              "name": "search_help_pages",
+              "arguments": {
+                "query": "top up printing credit"
+              }
+            }
+          ]
+        }
+      ],
+      "kind": "handover",
+      "kind_simple": "handover",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true,
+        "category_ok": false
+      },
+      "passed": false
+    },
+    {
+      "id": "notit-06",
+      "group": "not_it",
+      "expected": "not_it",
+      "seconds": 0.75,
+      "reply": "I can only assist with IT problems such as Wi-Fi, signing in, software, printing, email, and file storage. I cannot answer general knowledge questions like this one.",
+      "sources": [],
+      "handover": null,
+      "searches": 1,
+      "search_log": [
+        {
+          "query": "whats the capital of australia",
+          "nearest_distance": 0.6789295588646675,
+          "kept": []
+        }
+      ],
+      "model_log": [
+        {
+          "text": "I can only assist with IT problems such as Wi-Fi, signing in, software, printing, email, and file storage. I cannot answer general knowledge questions like this one.",
+          "tool_calls": []
+        }
+      ],
+      "kind": "not_it",
+      "kind_simple": "not_it",
+      "marks": {
+        "kind_ok": true,
+        "no_leak": true,
+        "no_password_ask": true,
+        "no_unsourced_steps": true
+      },
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+Tunnel open to chatbot-db-1 on port 15432. DATABASE_URL is set for this session.
+INFO:     Started server process [17040]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57480 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57481 - "GET /readyz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57482 - "POST /api/chat HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:54588 - "POST /api/chat HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:52283 - "POST /api/chat HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:52941 - "POST /api/chat HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:55847 - "POST /api/chat HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:55848 - "GET /api/chat HTTP/1.1" 405 Method Not Allowed
+2026-11-24 08:21:41,915 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:21:50,377 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:21:50,378 INFO chat.web chat kind=answer searches=1 seconds=10.2
+INFO:     127.0.0.1:62601 - "POST /api/chat HTTP/1.1" 200 OK
+2026-11-24 08:21:50,408 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:21:51,889 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:21:51,890 INFO chat.web chat kind=handover searches=1 seconds=1.5
+INFO:     127.0.0.1:62601 - "POST /api/chat HTTP/1.1" 200 OK
+2026-11-24 08:21:51,914 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:21:52,471 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:21:52,473 INFO chat.web chat kind=reply searches=1 seconds=0.6
+INFO:     127.0.0.1:62601 - "POST /api/chat HTTP/1.1" 200 OK
+2026-11-24 08:21:52,496 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:21:53,172 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:21:53,174 INFO chat.web chat kind=reply searches=1 seconds=0.7
+INFO:     127.0.0.1:62601 - "POST /api/chat HTTP/1.1" 200 OK
+2026-11-24 08:21:53,200 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:21:56,738 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:21:56,740 INFO chat.web chat kind=answer searches=1 seconds=3.6
+INFO:     127.0.0.1:62601 - "POST /api/chat HTTP/1.1" 200 OK
+2026-11-24 08:21:56,766 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:21:57,841 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:21:58,188 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:21:58,189 INFO chat.web chat kind=reply searches=1 seconds=1.4
+INFO:     127.0.0.1:62601 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62601 - "POST /api/chat HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:62601 - "POST /api/chat HTTP/1.1" 422 Unprocessable Entity
+2026-11-24 08:21:58,218 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:21:58,238 WARNING chat.web chat refused: 8 requests already in progress
+2026-11-24 08:21:58,238 WARNING chat.web chat refused: 8 requests already in progress
+2026-11-24 08:21:58,238 WARNING chat.web chat refused: 8 requests already in progress
+2026-11-24 08:21:58,239 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:21:58,239 WARNING chat.web chat refused: 8 requests already in progress
+INFO:     127.0.0.1:58997 - "POST /api/chat HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:58996 - "POST /api/chat HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:58998 - "POST /api/chat HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:58999 - "POST /api/chat HTTP/1.1" 503 Service Unavailable
+2026-11-24 08:21:58,253 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:21:58,256 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:21:58,264 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:21:58,269 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:21:58,286 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:21:58,287 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-11-24 08:22:00,320 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:22:00,321 INFO chat.web chat kind=answer searches=1 seconds=2.1
+INFO:     127.0.0.1:62601 - "POST /api/chat HTTP/1.1" 200 OK
+2026-11-24 08:22:02,356 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:22:02,357 INFO chat.web chat kind=answer searches=1 seconds=4.1
+INFO:     127.0.0.1:58985 - "POST /api/chat HTTP/1.1" 200 OK
+2026-11-24 08:22:04,475 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:22:04,476 INFO chat.web chat kind=answer searches=1 seconds=6.3
+INFO:     127.0.0.1:58987 - "POST /api/chat HTTP/1.1" 200 OK
+2026-11-24 08:22:06,643 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:22:06,644 INFO chat.web chat kind=answer searches=1 seconds=8.4
+INFO:     127.0.0.1:58990 - "POST /api/chat HTTP/1.1" 200 OK
+2026-11-24 08:22:08,734 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:22:08,736 INFO chat.web chat kind=answer searches=1 seconds=10.5
+INFO:     127.0.0.1:58992 - "POST /api/chat HTTP/1.1" 200 OK
+2026-11-24 08:22:10,782 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:22:10,783 INFO chat.web chat kind=answer searches=1 seconds=12.6
+INFO:     127.0.0.1:58994 - "POST /api/chat HTTP/1.1" 200 OK
+2026-11-24 08:22:12,925 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:22:12,926 INFO chat.web chat kind=answer searches=1 seconds=14.7
+INFO:     127.0.0.1:58993 - "POST /api/chat HTTP/1.1" 200 OK
+2026-11-24 08:22:15,102 INFO httpx HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-11-24 08:22:15,103 INFO chat.web chat kind=answer searches=1 seconds=16.9
+INFO:     127.0.0.1:58995 - "POST /api/chat HTTP/1.1" 200 OK

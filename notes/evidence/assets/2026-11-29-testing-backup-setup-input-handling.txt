@@ -1,0 +1,47 @@
+﻿08-backup.ps1 input handling, 2026-11-29T11:34:55.1691944+03:00. Script hash 4F48D277048970F530ED35E234C7525C57B04C8967F01A23929D6C7C91192561. kubectl replaced on PATH by a recorder that logs its arguments and exits 1; -Kubeconfig points at a missing file. Fake key AKIAFAKEFAKEFAKEFAKE / fakeSECRET...
+
+=== missing.csv  (exit 1)
+message: No key file at C:\Users\User\AppData\Local\Temp\work\7526c322010bebb4\b7430e8b-07fd-4324-bf63-4b8ecb6776c9\scratchpad \keytest\missing.csv. Download it from the AWS console when creating the access key.
+kubectl calls: none
+fake key id anywhere in stdout/stderr: False   fake secret: False
+
+=== empty.csv  (exit 1)
+message: C:\Users\User\AppData\Local\Temp\work\7526c322010bebb4\b7430e8b-07fd-4324-bf63-4b8ecb6776c9\scratchpad\keytest\empty. csv is not an AWS access key file: expected the columns 'Access key ID' and 'Secret access key' and one line of values.
+kubectl calls: none
+fake key id anywhere in stdout/stderr: False   fake secret: False
+
+=== header-only.csv  (exit 1)
+message: C:\Users\User\AppData\Local\Temp\work\7526c322010bebb4\b7430e8b-07fd-4324-bf63-4b8ecb6776c9\scratchpad\keytest\header -only.csv is not an AWS access key file: expected the columns 'Access key ID' and 'Secret access key' and one line of 
+kubectl calls: none
+fake key id anywhere in stdout/stderr: False   fake secret: False
+
+=== binary.csv  (exit 1)
+message: C:\Users\User\AppData\Local\Temp\work\7526c322010bebb4\b7430e8b-07fd-4324-bf63-4b8ecb6776c9\scratchpad\keytest\binary .csv is not an AWS access key file: expected the columns 'Access key ID' and 'Secret access key' and one line of 
+kubectl calls: none
+fake key id anywhere in stdout/stderr: False   fake secret: False
+
+=== console-login.csv  (exit 1)
+message: C:\Users\User\AppData\Local\Temp\work\7526c322010bebb4\b7430e8b-07fd-4324-bf63-4b8ecb6776c9\scratchpad\keytest\consol e-login.csv is not an AWS access key file: expected the columns 'Access key ID' and 'Secret access key' and one line 
+kubectl calls: none
+fake key id anywhere in stdout/stderr: False   fake secret: False
+
+=== semicolon.csv  (exit 1)
+message: C:\Users\User\AppData\Local\Temp\work\7526c322010bebb4\b7430e8b-07fd-4324-bf63-4b8ecb6776c9\scratchpad\keytest\semico lon.csv is not an AWS access key file: expected the columns 'Access key ID' and 'Secret access key' and one line of 
+kubectl calls: none
+fake key id anywhere in stdout/stderr: False   fake secret: False
+
+=== no-secret.csv  (exit 1)
+message: C:\Users\User\AppData\Local\Temp\work\7526c322010bebb4\b7430e8b-07fd-4324-bf63-4b8ecb6776c9\scratchpad\keytest\no-sec ret.csv is not an AWS access key file: expected the columns 'Access key ID' and 'Secret access key' and one line of 
+kubectl calls: none
+fake key id anywhere in stdout/stderr: False   fake secret: False
+
+=== two-rows.csv  (exit 1)
+message: C:\Users\User\AppData\Local\Temp\work\7526c322010bebb4\b7430e8b-07fd-4324-bf63-4b8ecb6776c9\scratchpad\keytest\two-ro ws.csv is not an AWS access key file: expected the columns 'Access key ID' and 'Secret access key' and one line of 
+kubectl calls: none
+fake key id anywhere in stdout/stderr: False   fake secret: False
+
+=== fake-valid.csv  (exit 1)
+message: Storing the bucket key in the cluster failed (exit code 1). At E:\Project\infra\lib\Assert-Ok.ps1:4 char:32
+kubectl calls: KUBECTL-CALLED apply --server-side --force-conflicts -f - 
+fake key id anywhere in stdout/stderr: False   fake secret: False
+Leftover patch files in TEMP: eam-backup-setting.json, eam-backup-target.json

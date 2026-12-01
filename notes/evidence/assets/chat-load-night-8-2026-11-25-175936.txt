@@ -1,0 +1,3 @@
+8 student(s) for 180 s: 108 requests, 108 answered, 0 told 'busy', 0 failed
+  seconds to answer: median 12.7, nine in ten within 14.8, slowest 17.7
+  answers per minute: 36.0

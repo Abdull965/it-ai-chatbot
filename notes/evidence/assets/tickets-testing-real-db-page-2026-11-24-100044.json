@@ -1,0 +1,78 @@
+{
+ "stamp": "2026-11-24-100044",
+ "page_ticked": {
+  "shown": "Sent to IT staff. Your reference is IT-P8AC-ECRX.",
+  "attempts": [
+   "Sent to IT staff. Your reference is IT-P8AC-ECRX.\n\nThis is a pilot: requests sent here are not yet read by the university's IT Help Desk."
+  ],
+  "stored": {
+   "closed": false,
+   "category": "account_sign_in",
+   "summary": "TEST TICKET tester page: account locked after resets",
+   "contact_email": "tester-page-ticked@example.test",
+   "conversation": [
+    {
+     "role": "student",
+     "text": "TESTER-SECRET-page_ticked my account is locked"
+    },
+    {
+     "role": "assistant",
+     "text": "I can pass this to IT staff."
+    }
+   ]
+  }
+ },
+ "page_unticked": {
+  "shown": "Sent to IT staff. Your reference is IT-MRUZ-SMZX.",
+  "attempts": [
+   "Sent to IT staff. Your reference is IT-MRUZ-SMZX.\n\nThis is a pilot: requests sent here are not yet read by the university's IT Help Desk."
+  ],
+  "stored": {
+   "closed": false,
+   "category": "account_sign_in",
+   "summary": "TEST TICKET tester page: account locked after resets",
+   "contact_email": "tester-page-unticked@example.test",
+   "conversation": null
+  }
+ },
+ "request_bodies_message_counts": [
+  2,
+  0
+ ],
+ "request_bodies_include_flags": [
+  true,
+  false
+ ],
+ "bursts": [
+  {
+   "size": 32,
+   "seconds": 0.72,
+   "answers": {
+    "[201, \"application/json\", \"no-store\"]": 32
+   }
+  },
+  {
+   "size": 60,
+   "seconds": 0.25,
+   "answers": {
+    "[201, \"application/json\", \"no-store\"]": 60
+   }
+  },
+  {
+   "size": 70,
+   "seconds": 0.19,
+   "answers": {
+    "[\"ReadError\", null, null]": 1,
+    "[503, \"text/plain; charset=utf-8\", null]": 69
+   }
+  },
+  {
+   "size": 100,
+   "seconds": 0.26,
+   "answers": {
+    "[\"ReadError\", null, null]": 5,
+    "[503, \"text/plain; charset=utf-8\", null]": 95
+   }
+  }
+ ]
+}

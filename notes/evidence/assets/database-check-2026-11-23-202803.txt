@@ -1,0 +1,16 @@
+﻿
+Check                                                      Result Detail                                                                                      
+-----                                                      ------ ------                                                                                      
+Three ready database copies, one per node                  PASS   ready on: k3s-1, k3s-2, k3s-3                                                               
+Both followers attached and confirming changes             PASS   chatbot-db-1:quorum, chatbot-db-2:quorum                                                    
+Search by meaning returns the nearest item                 PASS   nearest: near                                                                               
+Change visible on follower chatbot-db-1                    PASS   rows seen: 3                                                                                
+Change visible on follower chatbot-db-2                    PASS   rows seen: 3                                                                                
+A follower refuses changes                                 PASS   ERROR:  cannot execute INSERT in a read-only transaction command terminated with exit code 1
+Application account exists without administrator rights    PASS   superuser,login = false,true                                                                
+A follower takes over when the primary is lost             PASS   primary moved from chatbot-db-3 to chatbot-db-1                                             
+New primary accepts changes within 60 seconds, data intact PASS   promoted after 1.8 s, accepting changes after 7.5 s                                         
+Database back to three healthy copies afterwards           PASS   after 21 s in total                                                                         
+
+
+

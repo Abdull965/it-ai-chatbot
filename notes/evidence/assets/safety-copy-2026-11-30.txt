@@ -1,0 +1,11 @@
+﻿Safety copy 2026-11-30T23:42:02.3163734+03:00
+Export of four machines took 45 s
+pve-3 before: pve-3 gen1 cpu6 nested=True memMB=11264 dyn=False mac=00155D500023 spoof=On switch=eam-cluster autostart=Nothing disks=E:\eam-vms\pve-3\disk.vhdx
+pve-3 after import: pve-3 gen1 cpu6 nested=True memMB=11264 dyn=False mac=00155D500023 spoof=On switch=eam-cluster autostart=Nothing disks=E:\eam-vms\pve-3\disk.vhdx
+disk SHA-256 before: 61293A5946FA24FAD25C46E77B78A43EE9CA7D434773A3CFEAC449E4F810D640
+disk SHA-256 after: 61293A5946FA24FAD25C46E77B78A43EE9CA7D434773A3CFEAC449E4F810D640
+5.94 GB E:\eam-safety\vms\pve-1\Virtual Hard Disks\disk.vhdx
+6.16 GB E:\eam-safety\vms\pve-2\Virtual Hard Disks\disk.vhdx
+6.16 GB E:\eam-safety\vms\pve-3\Virtual Hard Disks\disk.vhdx
+4.02 GB E:\eam-safety\vms\storage-1\Virtual Hard Disks\disk.vhdx
+41.75 GB E:\eam-safety\vms\storage-1\Virtual Hard Disks\shared.vhdx

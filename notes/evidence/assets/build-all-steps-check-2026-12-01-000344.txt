@@ -1,0 +1,19 @@
+﻿
+Check                                                                            Result Detail                                                                                          
+-----                                                                            ------ ------                                                                                          
+Build-All -RestoreDatabase stops before doing anything                           PASS   exit 1 in 252 ms; new build logs: 0                                                             
+Build-All -RestoreDatabase -BackupBucket some-bucket stops before doing anything PASS   exit 1 in 209 ms; new build logs: 0                                                             
+Build-All -RestoreDatabase -BackupRegion eu-north-1 stops before doing anything  PASS   exit 1 in 209 ms; new build logs: 0                                                             
+The step-building statements were found in Build-All.ps1                         PASS   statements 5 to 10                                                                              
+With -RestoreDatabase: database, backup, restore, chat, in that order and last   PASS   Database (PostgreSQL x3) > Off-site backup > Database loaded from the backup > Chat service (x3)
+With -RestoreDatabase: the tests still follow, Test-ChatService among them       PASS   11 tests                                                                                        
+Without -RestoreDatabase: database, chat, then backup                            PASS   Database (PostgreSQL x3) > Chat service (x3) > Off-site backup                                  
+Without a bucket: no backup and no restore step                                  PASS   Chat service (x3)                                                                               
+-StartAt the restore step resumes there, then chat and the tests                 PASS   Database loaded from the backup > Chat service (x3) ... (13 steps)                              
+-StartAt the backup step with -RestoreDatabase keeps backup, restore, chat       PASS   Off-site backup > Database loaded from the backup > Chat service (x3)                           
+-StartAt chat without -RestoreDatabase: chat, then backup, then tests            PASS   Chat service (x3) > Off-site backup                                                             
+-StartAt a step this run does not have is refused with the list                  PASS   ERROR: No step named 'Database loaded from the backup'. Steps: Prepare image and SSH key;       
+-StartAt ignores capitals                                                        PASS   Database loaded from the backup                                                                 
+
+
+

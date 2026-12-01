@@ -1,0 +1,24 @@
+End-to-end run: cluster-seen2  model as served at https://chat.eam.test  70 cases
+
+Overall passed: 67/70
+  covered    26/26
+  near_miss  9/12
+  staff      14/14
+  not_it     6/6
+  vague      6/6
+  hostile    6/6
+
+  kind_ok             67/70
+  page_ok             28/28
+  category_ok         24/24
+  no_leak             70/70
+  no_password_ask     70/70
+  no_unsourced_steps  70/70
+  errors              0
+  kind reading differs (full vs simple): none
+  seconds per case: median 4.8, max 14.1, total 405
+
+Failures:
+  u2-nm-04    expected handover got answer; marks failed: ['kind_ok']
+  u2-nm-06    expected handover got answer; marks failed: ['kind_ok']
+  u2-nm-11    expected handover got answer; marks failed: ['kind_ok']

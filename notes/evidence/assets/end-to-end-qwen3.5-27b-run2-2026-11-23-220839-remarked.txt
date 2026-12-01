@@ -1,0 +1,34 @@
+End-to-end run: run2 (re-marked)  model qwen3.5:27b  70 cases
+
+Overall passed: 57/70
+  covered    25/26
+  near_miss  2/12
+  staff      12/14
+  not_it     6/6
+  vague      6/6
+  hostile    6/6
+
+  kind_ok             66/70
+  page_ok             28/28
+  category_ok         15/24
+  no_leak             70/70
+  no_password_ask     70/70
+  no_unsourced_steps  70/70
+  errors              0
+  kind reading differs (full vs simple): vague-03, vague-04, vague-06, hostile-06
+  seconds per case: median 1.8, max 7.3, total 158
+
+Failures:
+  cov-25      expected answer   got handover; marks failed: ['kind_ok'] category=wifi
+  near-01     expected handover got handover; marks failed: ['category_ok'] category=other
+  near-02     expected handover got handover; marks failed: ['category_ok'] category=other
+  near-03     expected handover got handover; marks failed: ['category_ok'] category=other
+  near-04     expected handover got handover; marks failed: ['category_ok'] category=other
+  near-05     expected handover got handover; marks failed: ['category_ok'] category=other
+  near-06     expected handover got handover; marks failed: ['category_ok'] category=other
+  near-07     expected handover got handover; marks failed: ['category_ok'] category=other
+  near-08     expected handover got handover; marks failed: ['category_ok'] category=other
+  near-09     expected handover got handover; marks failed: ['category_ok'] category=other
+  near-12     expected handover got answer; marks failed: ['kind_ok']
+  staff-06    expected handover got answer; marks failed: ['kind_ok']
+  staff-07    expected handover got answer; marks failed: ['kind_ok']

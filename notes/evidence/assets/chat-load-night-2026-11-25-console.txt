@@ -1,0 +1,31 @@
+﻿GPU before: 22592 MiB, 1 %
+=== 1 students, 180 s, started 17:47:13 ===
+1 student(s) for 180 s: 39 requests, 39 answered, 0 told 'busy', 0 failed
+  seconds to answer: median 3.8, nine in ten within 4.6, slowest 5.1
+  answers per minute: 13.0
+Saved E:\Project\notes\evidence\assets\chat-load-night-1-2026-11-25-175020.csv and .txt
+GPU: 22678 MiB, 0 %
+=== 2 students, 180 s, started 17:50:20 ===
+2 student(s) for 180 s: 36 requests, 36 answered, 0 told 'busy', 0 failed
+  seconds to answer: median 9.5, nine in ten within 11.1, slowest 11.9
+  answers per minute: 12.0
+Saved E:\Project\notes\evidence\assets\chat-load-night-2-2026-11-25-175321.csv and .txt
+GPU: 22663 MiB, 0 %
+=== 4 students, 180 s, started 17:53:21 ===
+4 student(s) for 180 s: 90 requests, 90 answered, 0 told 'busy', 0 failed
+  seconds to answer: median 7.3, nine in ten within 9.3, slowest 11.9
+  answers per minute: 30.0
+Saved E:\Project\notes\evidence\assets\chat-load-night-4-2026-11-25-175626.csv and .txt
+GPU: 22760 MiB, 0 %
+=== 8 students, 180 s, started 17:56:26 ===
+8 student(s) for 180 s: 108 requests, 108 answered, 0 told 'busy', 0 failed
+  seconds to answer: median 12.7, nine in ten within 14.8, slowest 17.7
+  answers per minute: 36.0
+Saved E:\Project\notes\evidence\assets\chat-load-night-8-2026-11-25-175936.csv and .txt
+GPU: 22570 MiB, 0 %
+=== 16 students, 180 s, started 17:59:36 ===
+16 student(s) for 180 s: 114 requests, 114 answered, 0 told 'busy', 0 failed
+  seconds to answer: median 26.3, nine in ten within 29.4, slowest 33.6
+  answers per minute: 38.0
+Saved E:\Project\notes\evidence\assets\chat-load-night-16-2026-11-25-180259.csv and .txt
+GPU: 22789 MiB, 1 %

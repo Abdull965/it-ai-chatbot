@@ -1,0 +1,32 @@
+﻿=== BEFORE
+pod/chat-5fb58848b-jf5fv
+pod/chat-5fb58848b-lhhln
+pod/chat-5fb58848b-vv4r2
+
+=== RUN (3.8 s)
+Image for this version of the service: localhost/eam/chat:3b1b78c0e9f0
+Every node already has this image.
+deployment.apps/chat configured
+poddisruptionbudget.policy/chat configured
+service/chat unchanged
+networkpolicy.networking.k8s.io/chat-from-entry-point unchanged
+networkpolicy.networking.k8s.io/chat-outgoing unchanged
+middleware.traefik.io/chat-limits unchanged
+middleware.traefik.io/chat-in-flight unchanged
+ingress.networking.k8s.io/chat unchanged
+cronjob.batch/purge-old-tickets unchanged
+deployment "chat" successfully rolled out
+certificate.cert-manager.io/chat-tls condition met
+NAME                   READY   STATUS    RESTARTS   AGE     IP           NODE    NOMINATED NODE   READINESS GATES
+chat-5fb58848b-jf5fv   1/1     Running   0          7m43s   10.42.1.71   k3s-2   <none>           <none>
+chat-5fb58848b-lhhln   1/1     Running   0          7m46s   10.42.0.89   k3s-1   <none>           <none>
+chat-5fb58848b-vv4r2   1/1     Running   0          7m41s   10.42.2.84   k3s-3   <none>           <none>
+
+The chatbot is at https://chat.eam.test (entry point 10.50.0.200).
+
+=== AFTER
+pod/chat-5fb58848b-jf5fv
+pod/chat-5fb58848b-lhhln
+pod/chat-5fb58848b-vv4r2
+
+=== IDENTICAL: True

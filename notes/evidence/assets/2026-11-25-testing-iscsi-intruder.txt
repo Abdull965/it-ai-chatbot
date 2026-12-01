@@ -1,0 +1,17 @@
+﻿## discovery as iqn.2026-11.test.eam:tester-intruder
+127.0.0.1:3260,1 iqn.2026-11.test.eam:storage-1
+discovery exit=0
+## login as iqn.2026-11.test.eam:tester-intruder
+iscsiadm: Could not login to [iface: tester, target: iqn.2026-11.test.eam:storage-1, portal: 127.0.0.1,3260].
+iscsiadm: initiator reported error (24 - iSCSI login failed due to authorization failure)
+iscsiadm: Could not log into all portals
+Logging in to [iface: tester, target: iqn.2026-11.test.eam:storage-1, portal: 127.0.0.1,3260]
+login exit=24
+## sessions now
+iscsiadm: No active sessions.
+## target log
+[  934.471766] iSCSI Initiator Node: iqn.2026-11.test.eam:tester-intruder is not authorized to access iSCSI target portal group: 1.
+## after clean-up
+iscsiadm: No records found
+0
+iscsiadm: No active sessions.

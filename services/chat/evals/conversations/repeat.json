@@ -1,0 +1,16 @@
+[
+ {
+  "id": "s01-same",
+  "group": "repeat",
+  "turns": [
+   "my wifi keeps dropping out"
+  ]
+ },
+ {
+  "id": "s02-same-bt",
+  "group": "repeat",
+  "turns": [
+   "How do I pair my Bluetooth headphones with my Ubuntu laptop?"
+  ]
+ }
+]

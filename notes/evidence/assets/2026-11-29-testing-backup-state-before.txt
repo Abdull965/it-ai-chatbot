@@ -1,0 +1,41 @@
+﻿Taken 2026-11-29T11:26:23.7819603+03:00
+NAME      URL                                  CREDENTIAL           LASTBACKUPAT   AVAILABLE   LASTSYNCEDAT
+default   s3://eam-backup-7k3q9x@eu-north-1/   offsite-backup-key   5m0s           true        2026-11-29T08:26:06Z
+{"backupTargetURL":"s3://eam-backup-7k3q9x@eu-north-1/","credentialSecret":"offsite-backup-key","pollInterval":"5m0s","syncRequestedAt":"2026-11-29T08:26:06Z"}
+
+secret offsite-backup-key resourceVersion: 151238
+NAME              GROUPS        TASK     CRON         RETENTIONPOLICY   RETAINCOUNT   RETAINAGE   CONCURRENCY   AGE   LABELS
+offsite-nightly   ["offsite"]   backup   30 3 * * *   count-based       7             0s          1             15m   {}
+NAME              SCHEDULE     TIMEZONE   SUSPEND   ACTIVE   LAST SCHEDULE   AGE
+offsite-nightly   30 3 * * *   <none>     False     0        <none>          15m
+NAME                      SNAPSHOTNAME                                    SNAPSHOTSIZE   SNAPSHOTCREATEDAT      BACKUPTARGET   STATE       LASTSYNCEDAT
+backup-2d241c13dcd343c2   offsite--04124e5d-dd4c-4413-a84b-7343f5e7f31b   98566144       2026-11-29T08:23:13Z   default        Completed   2026-11-29T08:23:31Z
+backup-37e792425c684451   offsite--d9ea5be3-9894-4ab5-9e5a-728ff929c87b   92274688       2026-11-29T08:20:33Z   default        Completed   2026-11-29T08:20:52Z
+backup-eed14e8fc6094891   offsite--bdd3f67c-f792-4e1f-8718-b29d18e5ccd5   81788928       2026-11-29T08:17:24Z   default        Completed   2026-11-29T08:17:59Z
+NAME                 PROVISIONER          RECLAIMPOLICY   VOLUMEBINDINGMODE   ALLOWVOLUMEEXPANSION   AGE
+longhorn (default)   driver.longhorn.io   Delete          Immediate           true                   3d22h
+longhorn-encrypted   driver.longhorn.io   Delete          Immediate           true                   3d22h
+longhorn-static      driver.longhorn.io   Delete          Immediate           true                   3d22h
+NAME                              SCHEDULE     TIMEZONE        SUSPEND   ACTIVE   LAST SCHEDULE   AGE
+cronjob.batch/database-dump       30 2 * * *   Europe/London   False     0        <none>          15m
+cronjob.batch/purge-old-tickets   15 3 * * *   Europe/London   False     0        5h11m           3d21h
+
+NAME                                   STATUS   COMPLETIONS   DURATION   AGE
+job.batch/purge-old-tickets-29932035   Failed   0/1           70m        70m
+
+NAME                                   READY   STATUS    RESTARTS       AGE
+pod/chat-868f5c9f59-54qj2              1/1     Running   15 (48m ago)   3d20h
+pod/chat-868f5c9f59-6k5q8              1/1     Running   9 (68m ago)    3d20h
+pod/chat-868f5c9f59-kjbm2              1/1     Running   12 (61m ago)   3d20h
+pod/chatbot-db-1                       1/1     Running   0              60m
+pod/chatbot-db-2                       1/1     Running   0              46m
+pod/chatbot-db-3                       1/1     Running   0              68m
+pod/purge-old-tickets-29932035-cfrt5   0/1     Error     0              69m
+pod/purge-old-tickets-29932035-dv4vs   0/1     Error     0              70m
+pod/purge-old-tickets-29932035-rgmdg   0/1     Error     0              70m
+
+NAME                                  STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS         VOLUMEATTRIBUTESCLASS   AGE
+persistentvolumeclaim/chatbot-db-1    Bound    pvc-83c9ce98-b17f-44b0-b40b-1ceda90ea404   2Gi        RWO            longhorn-encrypted   <unset>                 3d22h
+persistentvolumeclaim/chatbot-db-2    Bound    pvc-ed2f5729-d30a-45e5-ae0a-be37b2429597   2Gi        RWO            longhorn-encrypted   <unset>                 3d22h
+persistentvolumeclaim/chatbot-db-3    Bound    pvc-4e81bf03-296a-446d-aa3e-99f063e8234b   2Gi        RWO            longhorn-encrypted   <unset>                 3d22h
+persistentvolumeclaim/database-dump   Bound    pvc-f045bb03-ecfa-4626-8ef9-218664723f01   1Gi        RWO            longhorn-encrypted   <unset>                 15m

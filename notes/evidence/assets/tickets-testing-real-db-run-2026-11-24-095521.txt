@@ -1,0 +1,8 @@
+﻿== tests/test_tickets_database.py (2026-11-24-095521)
+pytest exit 0; output in tickets-tester-database-tests-2026-11-24-095521.txt
+service 8011 healthy: True
+two copies: 8012 healthy=True readyz=200 exited=False; 8013 healthy=True readyz=200 exited=False
+tunnel port 15432 open after stopping: False
+{"label": "tunnel-stopped", "tickets": [{"status": 503, "seconds": 5.03, "body": {"code": "unavailable", "message": "The IT help assistant is not available at the moment. Please try again in a minute."}, "retry_after": "30", "cache_control": "no-store"}], "readyz": [{"status": 503, "seconds": 5.02}]
+{"label": "tunnel-back", "tickets": [{"status": 201, "seconds": 0.02, "body": {"reference": "IT-V2NA-SQG4"}, "retry_after": null, "cache_control": "no-store"}], "readyz": [{"status": 200, "seconds": 0.01}]}
+finished 09:57:47
